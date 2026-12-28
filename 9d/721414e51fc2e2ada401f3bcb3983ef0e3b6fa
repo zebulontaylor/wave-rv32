@@ -1,0 +1,34 @@
+rtl/sll.sv
+  s_44dbc98abbf8d8::t_49c7dd3acede20 1-50
+formal/check.ys
+  s_44dbc98abbf8d8::t_9d9b7ee9f11f56 1-12
+README.md
+  s_44dbc98abbf8d8::t_c90357f141c7fc 33-47
+  s_44dbc98abbf8d8::t_292b97eff8c6f3 1-32,48-104
+rtl/rv32_core.sv
+  s_44dbc98abbf8d8::t_f3752aff2d898d 1-132,138-143,155-244
+  s_44dbc98abbf8d8::t_c85bac45d45e5c 133-137,144-154
+tb/rv32_tb.sv
+  s_44dbc98abbf8d8::t_fd4f2f55c78857 6,20
+  s_44dbc98abbf8d8::t_1cf947c4813655 1-5,7-19,21-192
+.gitignore
+  s_44dbc98abbf8d8::t_292b97eff8c6f3 1
+formal/properties.sv
+  s_44dbc98abbf8d8::t_9d9b7ee9f11f56 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d721414e51fc2e2ada401f3bcb3983ef0e3b6fa",
+  "prompts": {},
+  "sessions": {
+    "s_44dbc98abbf8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2be01-af77-7bb3-8e8a-81b9dfc56ab0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
