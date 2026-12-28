@@ -1,0 +1,12 @@
+read_verilog -sv rtl/sll.sv rtl/rv32_core.sv formal/properties.sv
+prep -top shift_properties -flatten
+# Ignore uninitialized outputs until the first launch reaches both endpoints.
+sat -verify -seq 5 -prove-skip 3 -prove correct 1 -show-inputs
+
+design -reset
+read_verilog -sv rtl/sll.sv rtl/rv32_core.sv formal/properties.sv
+prep -top cpu_properties -flatten
+memory_map
+opt
+# One reset step followed by eight instruction pipeline steps.
+sat -verify -seq 9 -prove correct 1 -show-inputs
