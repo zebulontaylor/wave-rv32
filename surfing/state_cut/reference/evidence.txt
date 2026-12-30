@@ -1,0 +1,9 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+63466862173fbc37ba71f6b3593eebbe44ea0db8072c8ee188e69232f73d43f7 rtl/sll.sv
+b3f0052c9166c6a17f8abe263afb16987d32cbc32d7febc7424907f9169b28dc rtl/rv32_core.sv
+18059f8e51470e22442814028776ca4fab358b01fc77676f23b4c8cbeda436bc surfing/state_cut/step.sv
+99abd5b96aee7bd799c640de44a776a22f780517e0ce0e8f3c43d07e3fafda5c surfing/state_cut/reference/monitor.sv
+cef56a26372a5e332d2bf967b50666b2925087ace5ff26186c790370359ac8bd surfing/state_cut/reference/prove.py
+PASS extracted 1542 rising-edge state bits
+PASS reset, operands, fetch, redirect, memory, commit and full register file
+PASS detected missing JALR bit-zero mask

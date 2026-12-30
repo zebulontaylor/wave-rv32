@@ -1,0 +1,1952 @@
+{
+  "control_trace_sha256": "bdf2770d7d45807ab7d63f487c29a1370942f09e9be76a2188815dad6e6170d0",
+  "cpu_sha256": "dde89a453df62b1f8eeae9be6082a7e72d0fe884b32ac3c06bf912bf6e29570f",
+  "graph_sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+  "pair_trace_sha256": "d9c47119964a30a31727bab6bad85eae98068718e525774fc52ff647faca7da8",
+  "placement_sha256": "00c85afa22901c7dba3515d9479c49a887ce1d237da0db9dda89d29bc2642b83",
+  "probes": {
+    "rv32_feedback": {
+      "examples": {
+        "f29": [
+          751.789,
+          1002.117,
+          1.66796
+        ],
+        "f422": [
+          1439.16,
+          1695.559,
+          1.58955
+        ],
+        "f689": [
+          1745.912,
+          1993.541,
+          1.55633
+        ],
+        "f841": [
+          1852.822,
+          2112.77,
+          1.64199
+        ],
+        "t940": [
+          2131.038,
+          2497.149,
+          1.82371
+        ],
+        "t974": [
+          1820.435,
+          2486.4,
+          1.87754
+        ]
+      },
+      "expected_pairs": 1158,
+      "missing": [],
+      "sha256": "0ad55df04384c53ccedd0cea9f4486bed7c084925fec7dbb3101c33b8892876c",
+      "weak": {
+        "f1094": 1.45792,
+        "f1095": 1.45806,
+        "f1096": 1.45804,
+        "f1097": 1.45807,
+        "f1098": 1.45812,
+        "f1099": 1.45805,
+        "f1100": 1.45806,
+        "f1101": 1.45793,
+        "f1102": 1.54071,
+        "f1103": 1.5406,
+        "f1104": 1.54061,
+        "f1105": 1.54057,
+        "f1106": 1.54057,
+        "f1107": 1.54071,
+        "f1108": 1.54069,
+        "f1109": 1.54062,
+        "f417": 1.59187,
+        "f418": 1.59187,
+        "f419": 1.59184,
+        "f420": 1.59128,
+        "f421": 1.58948,
+        "f422": 1.58955,
+        "f423": 1.58949,
+        "f424": 1.58964,
+        "f590": 1.58476,
+        "f591": 1.58471,
+        "f592": 1.58469,
+        "f593": 1.58467,
+        "f594": 1.58468,
+        "f595": 1.58509,
+        "f596": 1.58508,
+        "f597": 1.58554,
+        "f687": 1.55631,
+        "f688": 1.55655,
+        "f689": 1.55633,
+        "f690": 1.55632,
+        "f691": 1.55654,
+        "f692": 1.55653,
+        "f693": 1.55647,
+        "f694": 1.5565,
+        "f738": 1.4151,
+        "f739": 1.4153,
+        "f740": 1.41537,
+        "f741": 1.41503,
+        "f742": 1.41471,
+        "f743": 1.41467,
+        "f744": 1.41472,
+        "f745": 1.41474,
+        "f746": 1.39086,
+        "f747": 1.39084,
+        "f748": 1.39084,
+        "f749": 1.39084,
+        "f750": 1.39083,
+        "f751": 1.39082,
+        "f752": 1.39084,
+        "f753": 1.39073,
+        "f754": 1.23297,
+        "f755": 1.23299,
+        "f756": 1.23297,
+        "f757": 1.23302,
+        "f758": 1.2332,
+        "f759": 1.23345,
+        "f760": 1.23346,
+        "f761": 1.23345,
+        "f762": 1.43751,
+        "f763": 1.43715,
+        "f764": 1.43729,
+        "f765": 1.43729,
+        "f766": 1.43751,
+        "f767": 1.43751,
+        "f937": 1.59234,
+        "f938": 1.5922,
+        "f939": 1.5922,
+        "f940": 1.59235,
+        "f941": 1.59228,
+        "f942": 1.59219,
+        "f943": 1.59236,
+        "f944": 1.59236,
+        "f962": 1.41529,
+        "f963": 1.41529,
+        "f964": 1.4153,
+        "f965": 1.41529,
+        "f966": 1.4153,
+        "f967": 1.41529,
+        "f968": 1.41529,
+        "f969": 1.41529,
+        "f970": 1.38043,
+        "f971": 1.38043,
+        "f972": 1.38061,
+        "f973": 1.38068,
+        "f974": 1.38074,
+        "f975": 1.38074,
+        "f976": 1.38078,
+        "f977": 1.38075,
+        "f978": 1.36201,
+        "f979": 1.36201,
+        "f980": 1.362,
+        "f981": 1.362,
+        "f982": 1.362,
+        "f983": 1.36201,
+        "f984": 1.36202,
+        "f985": 1.36201,
+        "f987": 1.61718,
+        "f988": 1.6172,
+        "f989": 1.61713,
+        "f990": 1.61703,
+        "f991": 1.61704,
+        "f992": 1.61693,
+        "f993": 1.61693,
+        "f994": 1.61697,
+        "t938": 1.57709
+      }
+    },
+    "rv32_guides": {
+      "examples": {
+        "f29": [
+          775.549,
+          1017.64,
+          1.59454
+        ],
+        "f422": [
+          1442.469,
+          1708.445,
+          1.59846
+        ],
+        "f689": [
+          1751.993,
+          1996.37,
+          1.55913
+        ],
+        "f841": [
+          1846.86,
+          2115.598,
+          1.65007
+        ],
+        "t940": [
+          2250.201,
+          2523.299,
+          1.42437
+        ],
+        "t974": [
+          1837.415,
+          2482.972,
+          1.86249
+        ]
+      },
+      "expected_pairs": 1158,
+      "missing": [],
+      "sha256": "3a8f426f80923d083e7c3bf695db70a31d9151f0a81b29267dca3399067bb557",
+      "weak": {
+        "f29": 1.59454,
+        "f30": 1.59459,
+        "f31": 1.59457,
+        "f32": 1.59756,
+        "f417": 1.59916,
+        "f418": 1.59916,
+        "f419": 1.59915,
+        "f420": 1.59889,
+        "f421": 1.59848,
+        "f422": 1.59846,
+        "f423": 1.59849,
+        "f424": 1.59848,
+        "f687": 1.55954,
+        "f688": 1.55931,
+        "f689": 1.55913,
+        "f690": 1.55913,
+        "f691": 1.55941,
+        "f692": 1.5594,
+        "f693": 1.55946,
+        "f694": 1.55922,
+        "t940": 1.42437
+      }
+    },
+    "rv32_increment": {
+      "expected_pairs": 813,
+      "graph_sha256": "0b1d535d279b96b55d2d3c9ce0625f82138cb13626a8ec43b473c01f3b2a14ac",
+      "missing": [],
+      "sha256": "c1e7de4d84e139c38d29b634bcee78094fe5ac6e3ca65ff454ff0cde44a149bc",
+      "timing_pins": 811,
+      "weak": {
+        "f412": 1.43151,
+        "f413": 1.43321,
+        "f414": 1.4336,
+        "f415": 1.43161,
+        "f416": 1.43161,
+        "f417": 1.43162,
+        "f418": 1.43167,
+        "f419": 1.43166,
+        "f420": 1.36504,
+        "f421": 1.36504,
+        "f422": 1.36496,
+        "f423": 1.36495,
+        "f424": 1.36467,
+        "f425": 1.36496,
+        "f426": 1.36496,
+        "f427": 1.36465,
+        "f444": 1.60365,
+        "f445": 1.60336,
+        "f446": 1.60335,
+        "f447": 1.60338,
+        "f448": 1.60356,
+        "f449": 1.60386,
+        "f450": 1.60381,
+        "f451": 1.60381,
+        "f777": 1.548,
+        "f778": 1.548,
+        "f779": 1.54621,
+        "f780": 1.54534,
+        "f781": 1.54798,
+        "f782": 1.54798,
+        "f783": 1.54798,
+        "f784": 1.54797
+      }
+    }
+  },
+  "route_sha256": "2825ab2f73b878a5eeb3217e9b1b7ed3e83c59b465746a0378bd16152e37d392",
+  "runs": {
+    "estimated-ff-530-106-challenge": {
+      "before_next_input_ramp_ps": 35.5,
+      "burst": "challenge",
+      "capture_margin_ps": {
+        "clock_slew": 3.958,
+        "data_slew": 4.908,
+        "high": 152.928,
+        "hold": 3.18,
+        "low": 108.054,
+        "setup": 225.32
+      },
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "pass",
+      "energy_pj": 2516.225346,
+      "errors": {},
+      "hashes": {
+        "pins.json": "acb9a80a88b15122e0c3982f0166ffe0e6305f82c98ed4998610df04d8a006ee",
+        "results.json": "753972e7f8ab521d9f0ce6afc19b41714d10af35497e79b8c126bc151edbdd28",
+        "timing.json": "d6b460293353dbf1f62831d944d25909894dd84370a5f7c4002e08947b2cf231"
+      },
+      "hold_challenge": {
+        "forecast_ps": -5.79,
+        "observed_D_ps": [
+          1244.072,
+          1279.45
+        ],
+        "observed_ps": 3.18,
+        "pin": "pin_xout2_d",
+        "predicted_D_ps": [
+          1233.531,
+          1268.934
+        ],
+        "sample_bounds_ps": [
+          1242.5,
+          1281.5
+        ],
+        "stream_cycle": 78
+      },
+      "launch_margin_ps": {
+        "ext_post": 307.9,
+        "ext_pre": 8.353,
+        "low": 31.797,
+        "tx_post": 155.072,
+        "tx_pre": 14.942
+      },
+      "next_root_margin_ps": [
+        181.5,
+        250.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 316.223
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1344.859,
+              1404.336
+            ],
+            "tx_ps": [
+              476.214,
+              527.521
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              1872.047,
+              1924.312
+            ],
+            "tx_ps": [
+              1005.835,
+              1057.465
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              2404.453,
+              2460.753
+            ],
+            "tx_ps": [
+              1535.875,
+              1587.482
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              2934.285,
+              2984.465
+            ],
+            "tx_ps": [
+              2065.879,
+              2117.468
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "n561",
+            "last_fall_ps": 1616.31,
+            "last_pin": "pin_xrx17_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 387,
+            "shared_ps": 28.828,
+            "time_ps": 1587.482
+          },
+          {
+            "gate": "n517",
+            "last_fall_ps": 2146.342,
+            "last_pin": "pin_xrx29_zero",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 383,
+            "shared_ps": 28.874,
+            "time_ps": 2117.468
+          }
+        ]
+      },
+      "pj_per_useful": 629.056,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 2252,
+      "samples_sha256": "189180524418b489e94088643748eecd35f8f303e3d4eed7c62958233073d0ee",
+      "settings": {
+        "corner": "ff",
+        "cycles": 3,
+        "data_offset_ps": -106,
+        "high_ps": 265,
+        "mode": "estimated",
+        "period_ps": 530,
+        "read_delay_ps": 662
+      },
+      "useful": 4
+    },
+    "estimated-ff-530-106-cpu": {
+      "before_next_input_ramp_ps": 35.5,
+      "burst": "cpu",
+      "capture_margin_ps": {
+        "clock_slew": 3.958,
+        "data_slew": 4.901,
+        "high": 152.927,
+        "hold": 6.186,
+        "low": 108.054,
+        "setup": 225.32
+      },
+      "clocks": 10,
+      "driver_events": 11580,
+      "electrical": "pass",
+      "energy_pj": 3152.237008,
+      "errors": {},
+      "hashes": {
+        "pins.json": "847c23fb6698131675e6dc9287c97957c216b41f9126f1c3614d62cf2744bd04",
+        "results.json": "6477cd0bf98fd9805d827f6a99d3e17968bffbd9b16adf9598bde80b89713129",
+        "timing.json": "25bfe4aa9e0631d41013dd6e2a97e819be1fea49017d18ee7e8e73da149ae449"
+      },
+      "launch_margin_ps": {
+        "ext_post": 307.87,
+        "ext_pre": 8.353,
+        "low": 31.797,
+        "tx_post": 155.169,
+        "tx_pre": 9.397
+      },
+      "next_root_margin_ps": [
+        181.5,
+        250.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 5,
+        "mean_pj": 318.787
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1348.508,
+              1414.284
+            ],
+            "tx_ps": [
+              475.839,
+              527.491
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              1875.248,
+              1956.938
+            ],
+            "tx_ps": [
+              1007.652,
+              1057.499
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              2404.463,
+              2483.939
+            ],
+            "tx_ps": [
+              1536.253,
+              1587.467
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              2936.568,
+              2971.971
+            ],
+            "tx_ps": [
+              2066.25,
+              2117.459
+            ]
+          },
+          {
+            "in_flight": [
+              3,
+              4
+            ],
+            "rx_ps": [
+              3462.965,
+              3508.391
+            ],
+            "tx_ps": [
+              2596.25,
+              2647.475
+            ]
+          },
+          {
+            "in_flight": [
+              4,
+              5
+            ],
+            "rx_ps": [
+              3994.432,
+              4073.669
+            ],
+            "tx_ps": [
+              3126.249,
+              3177.461
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "n561",
+            "last_fall_ps": 1618.212,
+            "last_pin": "pin_xrx29_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 384,
+            "shared_ps": 30.745,
+            "time_ps": 1587.467
+          },
+          {
+            "gate": "n561",
+            "last_fall_ps": 2141.113,
+            "last_pin": "pin_xrx29_one",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 378,
+            "shared_ps": 23.654,
+            "time_ps": 2117.459
+          },
+          {
+            "gate": "n514",
+            "last_fall_ps": 2675.346,
+            "last_pin": "pin_xrx31_zero",
+            "launch": 4,
+            "older_receiver_pins": 32,
+            "prior_gates": 396,
+            "shared_ps": 27.871,
+            "time_ps": 2647.475
+          },
+          {
+            "gate": "n514",
+            "last_fall_ps": 3206.328,
+            "last_pin": "pin_xrx29_zero",
+            "launch": 5,
+            "older_receiver_pins": 32,
+            "prior_gates": 390,
+            "shared_ps": 28.867,
+            "time_ps": 3177.461
+          }
+        ]
+      },
+      "pj_per_useful": 525.373,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 2252,
+      "samples_sha256": "ec5fb8134b17b1dde509a506492c7c08bdb3cc1e0a83cbca840d0552b6e1d6c1",
+      "settings": {
+        "corner": "ff",
+        "cycles": 3,
+        "data_offset_ps": -106,
+        "high_ps": 265,
+        "mode": "estimated",
+        "period_ps": 530,
+        "read_delay_ps": 662
+      },
+      "useful": 6
+    },
+    "estimated-ff-530-106-train": {
+      "before_next_input_ramp_ps": 35.5,
+      "burst": "train",
+      "capture_margin_ps": {
+        "clock_slew": 3.958,
+        "data_slew": 4.898,
+        "high": 152.928,
+        "hold": 6.18,
+        "low": 108.054,
+        "setup": 225.32
+      },
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "pass",
+      "energy_pj": 2517.974559,
+      "errors": {},
+      "hashes": {
+        "pins.json": "402505bf2f466096dba6be8391f6f61874f6c86ba0163691d1918266cad1d1e9",
+        "results.json": "76fdc7fe239a4165d0515052219e95c7a6be062ae3845e9829e6db7eaab473c7",
+        "timing.json": "e8dc7167b1a85939dc8293d8f2ecf407efbd8e2d0076f8352cf3b1fcd5e77be4"
+      },
+      "launch_margin_ps": {
+        "ext_post": 307.904,
+        "ext_pre": 8.353,
+        "low": 31.797,
+        "tx_post": 155.074,
+        "tx_pre": 9.38
+      },
+      "next_root_margin_ps": [
+        181.5,
+        250.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 319.523
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1348.561,
+              1415.473
+            ],
+            "tx_ps": [
+              475.839,
+              527.525
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              1875.314,
+              1958.211
+            ],
+            "tx_ps": [
+              1007.641,
+              1057.503
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              2406.544,
+              2472.934
+            ],
+            "tx_ps": [
+              1536.267,
+              1587.495
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              2932.173,
+              3017.416
+            ],
+            "tx_ps": [
+              2066.262,
+              2117.493
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "t565",
+            "last_fall_ps": 1618.751,
+            "last_pin": "pin_xrx29_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 381,
+            "shared_ps": 31.256,
+            "time_ps": 1587.495
+          },
+          {
+            "gate": "n565",
+            "last_fall_ps": 2141.236,
+            "last_pin": "pin_xrx29_one",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 381,
+            "shared_ps": 23.743,
+            "time_ps": 2117.493
+          }
+        ]
+      },
+      "phase_proposal_ps": {
+        "offset": -180,
+        "projected_margin": 81.074
+      },
+      "pj_per_useful": 629.494,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 2252,
+      "samples_sha256": "d8fd50270dad84acefaf868cec86b1e636daacbc3fec53e49e52d35b848a7f4f",
+      "settings": {
+        "corner": "ff",
+        "cycles": 3,
+        "data_offset_ps": -106,
+        "high_ps": 265,
+        "mode": "estimated",
+        "period_ps": 530,
+        "read_delay_ps": 662
+      },
+      "useful": 4
+    },
+    "estimated-ss-2650-960-train": {
+      "after_fill": {
+        "all_zero_by_ps": 2854.0,
+        "deadline_ps": 3975,
+        "failure": "bad D or Q at pin_xout2_d, clock 5",
+        "initial_between_rails": [
+          "out19",
+          "out22",
+          "out23",
+          "out28"
+        ],
+        "passed": false
+      },
+      "burst": "train",
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "fail",
+      "energy_pj": 1719.109042,
+      "errors": {
+        "capture": "out22 has extra or incomplete transitions at 0.9 VDD",
+        "input": "negative launch margin",
+        "launch": 56
+      },
+      "hashes": {
+        "results.json": "c2d733aa443b83634b83a1c1eadb2f01b134c4d005024eaf25d5889edccb830a",
+        "startup.json": "2c17d48023418462771af522bbcfb1856e1c3c0737147073d7b76f902f21c201",
+        "timing.json": "4943293791ada48337c7aff27fa0e0a3c8cdc5a159564242ebccb9dd19a9b4c7"
+      },
+      "launch_margin_ps": {
+        "ext_post": 1291.282,
+        "ext_pre": 172.333,
+        "low": 557.036,
+        "tx_post": 637.586,
+        "tx_pre": -153.413
+      },
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 216.03
+      },
+      "phase_proposal_ps": {
+        "offset": -1285,
+        "projected_margin": 171.587
+      },
+      "pj_per_useful": 429.777,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 11262,
+      "samples_sha256": "7cb1658ae2600b9e1cfc1ca65f8ed6fb96212a8038a7f2b00900e68dc7c09098",
+      "settings": {
+        "corner": "ss",
+        "cycles": 3,
+        "data_offset_ps": -960,
+        "high_ps": 1160,
+        "mode": "estimated",
+        "period_ps": 2650,
+        "read_delay_ps": 3312
+      },
+      "useful": 4
+    },
+    "estimated-ss-3800-1400-train": {
+      "after_fill": {
+        "all_zero_by_ps": 3439.0,
+        "common_ps": [
+          9783.0,
+          12791.0
+        ],
+        "deadline_ps": 5700,
+        "initial_between_rails": [
+          "out19",
+          "out22",
+          "out23",
+          "out28"
+        ],
+        "margin_ps": {
+          "clock_slew": 4.148,
+          "data_slew": 2.153,
+          "high": 498.715,
+          "hold": 1434.224,
+          "low": 1000.199,
+          "setup": 626.776
+        },
+        "passed": true
+      },
+      "burst": "train",
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "fail",
+      "energy_pj": 1721.722054,
+      "errors": {
+        "capture": "out22 has extra or incomplete transitions at 0.9 VDD"
+      },
+      "hashes": {
+        "results.json": "2611135f6b58c4c0bff31ad5116128162361284433d74f2d6b99a9e78abe3688",
+        "startup.json": "0a538763e2c9be32cb2031866145c3dfd635938b9735ddb482fc1455dfdd2691",
+        "timing.json": "fa9dda6790c203b11cd820d28b6ae0d2d7f624537aadd72cae803cdc72e4e7b8"
+      },
+      "launch_margin_ps": {
+        "ext_post": 2000.282,
+        "ext_pre": 611.344,
+        "low": 1417.048,
+        "tx_post": 1282.202,
+        "tx_pre": 380.604
+      },
+      "occupied": {
+        "first": 2,
+        "last": 3,
+        "mean_pj": 217.316
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              7311.914,
+              7808.09
+            ],
+            "tx_ps": [
+              3166.205,
+              3413.559
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              11085.918,
+              11724.067
+            ],
+            "tx_ps": [
+              6968.115,
+              7212.496
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              14894.978,
+              15342.522
+            ],
+            "tx_ps": [
+              10768.083,
+              11012.48
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              18659.866,
+              19292.608
+            ],
+            "tx_ps": [
+              14568.066,
+              14812.398
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": []
+      },
+      "phase_proposal_ps": {
+        "offset": -1850,
+        "projected_margin": 830.604
+      },
+      "pj_per_useful": 430.431,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 12350,
+      "samples_sha256": "f30e9452dfde34633229cae98c7777702d27c453c8550aa4bcfd1b5cac7395f5",
+      "settings": {
+        "corner": "ss",
+        "cycles": 2,
+        "data_offset_ps": -1400,
+        "high_ps": 1450,
+        "mode": "estimated",
+        "period_ps": 3800,
+        "read_delay_ps": 4750
+      },
+      "useful": 4
+    },
+    "estimated-tt-4600-255-pair": {
+      "before_next_input_ramp_ps": 3762.5,
+      "burst": "pair",
+      "capture_margin_ps": {
+        "clock_slew": 0.218,
+        "data_slew": 1.369,
+        "high": 166.314,
+        "hold": 1743.192,
+        "low": 3947.672,
+        "setup": 259.29
+      },
+      "clocks": 3,
+      "driver_events": 3474,
+      "electrical": "pass",
+      "energy_pj": 836.30196,
+      "errors": {},
+      "hashes": {
+        "pins.json": "0dd9623acd0f339549e92fcd29a6fa4dac4bb536afb12a39c2f27cdf1ba78c10",
+        "results.json": "ac218c68c0e4c59f521d67a890c9d982823ffcda9e97dbc0894307049a05e001",
+        "timing.json": "8834c82a6f27349028ca04ed17f887dae2ce37eece620fb4f7e8c2f657dea250"
+      },
+      "launch_margin_ps": {
+        "ext_post": 4192.941,
+        "ext_pre": 103.78,
+        "low": 3962.057,
+        "tx_post": 4019.844,
+        "tx_pre": 99.491
+      },
+      "next_root_margin_ps": [
+        4057.5,
+        200
+      ],
+      "occupied": {
+        "first": 1,
+        "last": 1,
+        "mean_pj": 283.23
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.524,
+              2118.849
+            ],
+            "tx_ps": [
+              629.231,
+              709.479
+            ]
+          },
+          {
+            "in_flight": [
+              1
+            ],
+            "rx_ps": [
+              6593.446,
+              6747.222
+            ],
+            "tx_ps": [
+              5229.794,
+              5309.306
+            ]
+          }
+        ],
+        "max_words": 1,
+        "simultaneous_three": []
+      },
+      "pj_per_useful": 418.151,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 5600,
+      "samples_sha256": "587ebbdcdb5f6dfa5a55809262c88ea21e2ef68051bc4e3c5f13621f692202a6",
+      "settings": {
+        "corner": "tt",
+        "cycles": 1,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 4600,
+        "read_delay_ps": 1000
+      },
+      "useful": 2
+    },
+    "estimated-tt-6200-255-control": {
+      "before_next_input_ramp_ps": 5362.5,
+      "burst": "control",
+      "capture_margin_ps": {
+        "clock_slew": 0.218,
+        "data_slew": 1.22,
+        "high": 165.313,
+        "hold": 1706.184,
+        "low": 5546.656,
+        "setup": 255.29
+      },
+      "clocks": 5,
+      "driver_events": 5790,
+      "electrical": "pass",
+      "energy_pj": 1406.765726,
+      "errors": {},
+      "hashes": {
+        "pins.json": "170ea9344d7fead262bd13e2108d60536a1a5bc65e10b4079dc21a952cf1c76c",
+        "results.json": "333f376f4fef2022ce004e7457c820f31c082a324dd2e9fdce324b709506a4b9",
+        "timing.json": "e1ee0e541ec5baf223b4e3414f74755e624fc21ce2d6b629200dc0be76531ee2"
+      },
+      "launch_margin_ps": {
+        "ext_post": 4628.447,
+        "ext_pre": 101.78,
+        "low": 5561.044,
+        "tx_post": 4054.948,
+        "tx_pre": 103.221
+      },
+      "next_root_margin_ps": [
+        5657.5,
+        -1400
+      ],
+      "occupied": {
+        "first": 1,
+        "last": 3,
+        "mean_pj": 282.853
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1991.361,
+              2122.655
+            ],
+            "tx_ps": [
+              629.775,
+              709.527
+            ]
+          },
+          {
+            "in_flight": [
+              1
+            ],
+            "rx_ps": [
+              8193.674,
+              8271.836
+            ],
+            "tx_ps": [
+              6829.774,
+              6909.307
+            ]
+          },
+          {
+            "in_flight": [
+              2
+            ],
+            "rx_ps": [
+              14381.159,
+              14532.326
+            ],
+            "tx_ps": [
+              13029.769,
+              13109.292
+            ]
+          },
+          {
+            "in_flight": [
+              3
+            ],
+            "rx_ps": [
+              20590.681,
+              20664.755
+            ],
+            "tx_ps": [
+              19229.767,
+              19309.302
+            ]
+          }
+        ],
+        "max_words": 1,
+        "simultaneous_three": []
+      },
+      "pj_per_useful": 351.691,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 7200,
+      "samples_sha256": "d9f831bd47c43e8b7d0e689918dd94fe2bd364d473a5195f30d152466654de10",
+      "settings": {
+        "corner": "tt",
+        "cycles": 1,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 6200,
+        "read_delay_ps": 1000
+      },
+      "useful": 4
+    },
+    "estimated-tt-6200-255-pair": {
+      "before_next_input_ramp_ps": 5362.5,
+      "burst": "pair",
+      "capture_margin_ps": {
+        "clock_slew": 0.218,
+        "data_slew": 1.37,
+        "high": 165.314,
+        "hold": 1741.192,
+        "low": 5546.672,
+        "setup": 255.29
+      },
+      "clocks": 3,
+      "driver_events": 3474,
+      "electrical": "pass",
+      "energy_pj": 836.30903,
+      "errors": {},
+      "hashes": {
+        "pins.json": "4e779c45d9c6823ae5911c3fc89cfbb4dd0a6d30a05463f2bdfbaed2dce3401a",
+        "results.json": "9bc70e0a858bb97bbc5ad41574a60c80989849ca69b5feb8d91594ea384d53a0",
+        "timing.json": "368f2543a3ca8e0efcc32b4155242b8e59f06a5d1cb8bf2cf24ef6c3410f04ac"
+      },
+      "launch_margin_ps": {
+        "ext_post": 4628.448,
+        "ext_pre": 101.78,
+        "low": 5561.057,
+        "tx_post": 4054.944,
+        "tx_pre": 99.491
+      },
+      "next_root_margin_ps": [
+        5657.5,
+        -1400
+      ],
+      "occupied": {
+        "first": 1,
+        "last": 1,
+        "mean_pj": 283.234
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.524,
+              2118.849
+            ],
+            "tx_ps": [
+              629.231,
+              709.479
+            ]
+          },
+          {
+            "in_flight": [
+              1
+            ],
+            "rx_ps": [
+              8193.446,
+              8347.224
+            ],
+            "tx_ps": [
+              6829.794,
+              6909.306
+            ]
+          }
+        ],
+        "max_words": 1,
+        "simultaneous_three": []
+      },
+      "pj_per_useful": 418.155,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 7200,
+      "samples_sha256": "1e6053c7f83132ddf72714a00894c9ac5f3b5f940b3edef82de6d70ea6083eac",
+      "settings": {
+        "corner": "tt",
+        "cycles": 1,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 6200,
+        "read_delay_ps": 1000
+      },
+      "useful": 2
+    },
+    "estimated-tt-6200-5700-pair": {
+      "before_next_input_ramp_ps": -82.5,
+      "burst": "pair",
+      "capture_margin_ps": {
+        "clock_slew": 0.219,
+        "data_slew": 1.371,
+        "high": 165.314,
+        "hold": 1741.193,
+        "low": 5546.673,
+        "setup": 255.29
+      },
+      "clocks": 3,
+      "driver_events": 3474,
+      "electrical": "pass",
+      "energy_pj": 836.28567,
+      "errors": {},
+      "hashes": {
+        "pins.json": "f2b1bb4cce09fdc911139c933ad0f5e51189003da4cf02e2c4519e34890871ed",
+        "results.json": "5af89dbae6e4fd047d1c68a908e0c4191577f22c45cdcb1b808f78930eaf6cc3",
+        "timing.json": "3669e17956bfe93eb2137793a210404b7c9c2bfb135b46521d84ae6768f2dc6f"
+      },
+      "launch_margin_ps": {
+        "ext_post": 345.941,
+        "ext_pre": 101.78,
+        "low": 5561.05,
+        "tx_post": 167.871,
+        "tx_pre": 527.003
+      },
+      "next_root_margin_ps": [
+        5657.5,
+        -1400
+      ],
+      "occupied": {
+        "first": 1,
+        "last": 1,
+        "mean_pj": 277.185
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.515,
+              2118.84
+            ],
+            "tx_ps": [
+              629.231,
+              709.472
+            ]
+          },
+          {
+            "in_flight": [
+              1
+            ],
+            "rx_ps": [
+              8193.446,
+              8347.226
+            ],
+            "tx_ps": [
+              6829.692,
+              6909.304
+            ]
+          }
+        ],
+        "max_words": 1,
+        "simultaneous_three": []
+      },
+      "pj_per_useful": 418.143,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 7200,
+      "samples_sha256": "af1fb71c0a995a2a7d5ed0370b5a20e9e0bed07297647d06453fd31024fb5914",
+      "settings": {
+        "corner": "tt",
+        "cycles": 1,
+        "data_offset_ps": -5700,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 6200,
+        "read_delay_ps": 1000
+      },
+      "useful": 2
+    },
+    "estimated-tt-760-152-train": {
+      "before_next_input_ramp_ps": 25.5,
+      "burst": "train",
+      "capture_margin_ps": {
+        "clock_slew": 0.207,
+        "data_slew": 1.03,
+        "high": 168.313,
+        "hold": 185.184,
+        "low": 109.636,
+        "setup": 132.815
+      },
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "fail",
+      "energy_pj": 2224.345386,
+      "errors": {
+        "input": "negative launch margin"
+      },
+      "hashes": {
+        "pins.json": "9f2e6b0c498081855579824970ef27dde727d9fb734079dd23bf60a1bc064739",
+        "results.json": "ae0b29f4990376503ce7826a47047ecdca93e37f15ebf2315e5a0ddc0ef85a91",
+        "timing.json": "64470c764feae2e21c3b79ad5948704f08e027fc6d9e82c41d3dcccd089ddd55"
+      },
+      "launch_margin_ps": {
+        "ext_post": 459.942,
+        "ext_pre": 7.285,
+        "low": 124.051,
+        "tx_post": 208.078,
+        "tx_pre": -1.292
+      },
+      "next_root_margin_ps": [
+        217.5,
+        392.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 281.404
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.439,
+              2120.502
+            ],
+            "tx_ps": [
+              629.231,
+              709.522
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              2752.403,
+              2908.311
+            ],
+            "tx_ps": [
+              1397.321,
+              1469.613
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              3516.96,
+              3634.089
+            ],
+            "tx_ps": [
+              2149.848,
+              2229.609
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              4267.699,
+              4424.729
+            ],
+            "tx_ps": [
+              2909.837,
+              2989.528
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "t526",
+            "last_fall_ps": 2428.539,
+            "last_pin": "pin_xrx19_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 325,
+            "shared_ps": 183.101,
+            "time_ps": 2229.609
+          },
+          {
+            "gate": "t526",
+            "last_fall_ps": 3176.793,
+            "last_pin": "pin_xrx19_one",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 322,
+            "shared_ps": 183.171,
+            "time_ps": 2989.528
+          }
+        ]
+      },
+      "phase_proposal_ps": {
+        "offset": -255,
+        "projected_margin": 101.708
+      },
+      "pj_per_useful": 556.086,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 3230,
+      "samples_sha256": "339b28940b892ba3e99a1d8cec3cfc98e4419bd78e709b4b2c4e1d884a8ee293",
+      "settings": {
+        "corner": "tt",
+        "cycles": 3,
+        "data_offset_ps": -152,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 760,
+        "read_delay_ps": 950
+      },
+      "useful": 4
+    },
+    "estimated-tt-760-255-cpu": {
+      "before_next_input_ramp_ps": -77.5,
+      "burst": "cpu",
+      "capture_margin_ps": {
+        "clock_slew": 0.206,
+        "data_slew": 1.035,
+        "high": 168.295,
+        "hold": 185.198,
+        "low": 109.652,
+        "setup": 132.816
+      },
+      "clocks": 10,
+      "driver_events": 11580,
+      "electrical": "pass",
+      "energy_pj": 2785.342545,
+      "errors": {},
+      "hashes": {
+        "pins.json": "bc7f0bdcd338489b71b48b9c0619f87dd609668a8b3aeb72e7f3c415174181dd",
+        "results.json": "124e34748ca01815f1ff16ed4305622acffbadce7e602c948f20ebdf89646045",
+        "timing.json": "efcc4bd0922e97c24bb821f3671a84e721607fa54d89664aaa349c55f9869997"
+      },
+      "launch_margin_ps": {
+        "ext_post": 356.941,
+        "ext_pre": 107.78,
+        "low": 124.047,
+        "tx_post": 134.253,
+        "tx_pre": 64.412
+      },
+      "next_root_margin_ps": [
+        217.5,
+        392.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 5,
+        "mean_pj": 281.174
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.433,
+              2118.778
+            ],
+            "tx_ps": [
+              629.231,
+              709.473
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              2752.573,
+              2906.377
+            ],
+            "tx_ps": [
+              1390.172,
+              1469.414
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              3511.219,
+              3660.563
+            ],
+            "tx_ps": [
+              2149.835,
+              2229.359
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              4276.269,
+              4337.797
+            ],
+            "tx_ps": [
+              2909.831,
+              2989.348
+            ]
+          },
+          {
+            "in_flight": [
+              3,
+              4
+            ],
+            "rx_ps": [
+              5029.973,
+              5105.951
+            ],
+            "tx_ps": [
+              3669.828,
+              3749.362
+            ]
+          },
+          {
+            "in_flight": [
+              4,
+              5
+            ],
+            "rx_ps": [
+              5791.35,
+              5940.051
+            ],
+            "tx_ps": [
+              4429.827,
+              4509.359
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "n526",
+            "last_fall_ps": 2427.811,
+            "last_pin": "pin_xrx19_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 327,
+            "shared_ps": 185.071,
+            "time_ps": 2229.359
+          },
+          {
+            "gate": "t526",
+            "last_fall_ps": 3176.711,
+            "last_pin": "pin_xrx19_one",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 325,
+            "shared_ps": 185.078,
+            "time_ps": 2989.348
+          },
+          {
+            "gate": "n428",
+            "last_fall_ps": 3943.034,
+            "last_pin": "pin_xrx31_zero",
+            "launch": 4,
+            "older_receiver_pins": 32,
+            "prior_gates": 336,
+            "shared_ps": 185.061,
+            "time_ps": 3749.362
+          },
+          {
+            "gate": "t526",
+            "last_fall_ps": 4704.019,
+            "last_pin": "pin_xrx19_zero",
+            "launch": 5,
+            "older_receiver_pins": 32,
+            "prior_gates": 336,
+            "shared_ps": 185.063,
+            "time_ps": 4509.359
+          }
+        ]
+      },
+      "pj_per_useful": 464.224,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 3230,
+      "samples_sha256": "1334ddb62097563abce345b6b89783c482a98323f1782bdc59588220591db651",
+      "settings": {
+        "corner": "tt",
+        "cycles": 3,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 760,
+        "read_delay_ps": 950
+      },
+      "useful": 6
+    },
+    "estimated-tt-760-255-train": {
+      "before_next_input_ramp_ps": -77.5,
+      "burst": "train",
+      "capture_margin_ps": {
+        "clock_slew": 0.207,
+        "data_slew": 1.031,
+        "high": 168.311,
+        "hold": 185.184,
+        "low": 109.636,
+        "setup": 132.815
+      },
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "pass",
+      "energy_pj": 2224.53651,
+      "errors": {},
+      "hashes": {
+        "pins.json": "e5df40aff4e9bc462fd614cf5bbe5bcda2c1061d6369e8f12229887746d24958",
+        "results.json": "8dccbdf7c9948518f9dad4adaea9cd0c0dc66112bf0a90194c99bacd62cebd4a",
+        "timing.json": "d56258cc914554f4bf3db1621e4826a2f8e9f46d647246c707846f78425b303e"
+      },
+      "launch_margin_ps": {
+        "ext_post": 356.942,
+        "ext_pre": 107.78,
+        "low": 124.047,
+        "tx_post": 133.155,
+        "tx_pre": 64.401
+      },
+      "next_root_margin_ps": [
+        217.5,
+        392.5
+      ],
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 281.489
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.46,
+              2120.526
+            ],
+            "tx_ps": [
+              629.231,
+              709.517
+            ]
+          },
+          {
+            "in_flight": [
+              0,
+              1
+            ],
+            "rx_ps": [
+              2752.451,
+              2908.333
+            ],
+            "tx_ps": [
+              1390.164,
+              1469.404
+            ]
+          },
+          {
+            "in_flight": [
+              1,
+              2
+            ],
+            "rx_ps": [
+              3516.767,
+              3633.761
+            ],
+            "tx_ps": [
+              2149.847,
+              2229.411
+            ]
+          },
+          {
+            "in_flight": [
+              2,
+              3
+            ],
+            "rx_ps": [
+              4267.726,
+              4424.754
+            ],
+            "tx_ps": [
+              2909.842,
+              2989.401
+            ]
+          }
+        ],
+        "max_words": 2,
+        "simultaneous_three": [
+          {
+            "gate": "t526",
+            "last_fall_ps": 2428.601,
+            "last_pin": "pin_xrx19_zero",
+            "launch": 2,
+            "older_receiver_pins": 32,
+            "prior_gates": 325,
+            "shared_ps": 185.03,
+            "time_ps": 2229.411
+          },
+          {
+            "gate": "t526",
+            "last_fall_ps": 3176.866,
+            "last_pin": "pin_xrx19_one",
+            "launch": 3,
+            "older_receiver_pins": 32,
+            "prior_gates": 322,
+            "shared_ps": 185.035,
+            "time_ps": 2989.401
+          }
+        ]
+      },
+      "phase_proposal_ps": {
+        "offset": -290,
+        "projected_margin": 98.155
+      },
+      "pj_per_useful": 556.134,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 3230,
+      "samples_sha256": "d329ce17fd84e36bae39b133c6ae0bac9a66fe596ee405274aaf5565985e88ad",
+      "settings": {
+        "corner": "tt",
+        "cycles": 3,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 760,
+        "read_delay_ps": 950
+      },
+      "useful": 4
+    },
+    "estimated-tt-8000-255-pair": {
+      "before_next_input_ramp_ps": 7162.5,
+      "burst": "pair",
+      "capture_margin_ps": {
+        "clock_slew": 0.218,
+        "data_slew": 1.372,
+        "high": 165.314,
+        "hold": 1740.192,
+        "low": 7346.672,
+        "setup": 253.29
+      },
+      "clocks": 3,
+      "driver_events": 3474,
+      "electrical": "pass",
+      "energy_pj": 836.316445,
+      "errors": {},
+      "hashes": {
+        "pins.json": "e67b867d81f337e78611ddd2aa7f2b1df2beea65809901877ed7ef8508bb8b1c",
+        "results.json": "990531227bd17b24ecb45423b0b8348c6e5dc7708383f5d0c6247561626a9d07",
+        "timing.json": "8a696ea7d0335c3578bede99bad8bda70359edcba4ce23cc124c983d0941672b"
+      },
+      "launch_margin_ps": {
+        "ext_post": 4627.448,
+        "ext_pre": 100.78,
+        "low": 7361.057,
+        "tx_post": 4053.944,
+        "tx_pre": 99.491
+      },
+      "next_root_margin_ps": [
+        7457.5,
+        -3200
+      ],
+      "occupied": {
+        "first": 1,
+        "last": 1,
+        "mean_pj": 283.239
+      },
+      "overlap": {
+        "launches": [
+          {
+            "in_flight": [
+              0
+            ],
+            "rx_ps": [
+              1998.524,
+              2118.849
+            ],
+            "tx_ps": [
+              629.231,
+              709.479
+            ]
+          },
+          {
+            "in_flight": [
+              1
+            ],
+            "rx_ps": [
+              9993.446,
+              10147.227
+            ],
+            "tx_ps": [
+              8629.794,
+              8709.306
+            ]
+          }
+        ],
+        "max_words": 1,
+        "simultaneous_three": []
+      },
+      "pj_per_useful": 418.158,
+      "port_errors": [
+        0,
+        0,
+        0
+      ],
+      "read_ps": 9000,
+      "samples_sha256": "c0476f649da96f248e2446581ba2c2aeb6a5a3a416ac9d2ff5b411070a14d3b5",
+      "settings": {
+        "corner": "tt",
+        "cycles": 1,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "estimated",
+        "period_ps": 8000,
+        "read_delay_ps": 1000
+      },
+      "useful": 2
+    },
+    "extracted-tt-760-255-train": {
+      "burst": "train",
+      "clocks": 8,
+      "driver_events": 9264,
+      "electrical": "fail",
+      "energy_pj": 2351.721791,
+      "errors": {
+        "capture": "out19 changed to 1 at 4462.257, expected 1 in (3454.009, 4190)",
+        "driver": 6,
+        "gates_pulse": "incomplete, weak or missing joint reset",
+        "input": "negative launch margin",
+        "launch": 7,
+        "logic_input": 9,
+        "logic_inputs_pulse": "incomplete, weak or missing joint reset",
+        "read": "wrong or unsettled registered output",
+        "timing": 44,
+        "timing_pulse": "incomplete, weak or missing joint reset"
+      },
+      "hashes": {
+        "pins.json": "9c48f710f81e7d487bf706de8d0bd6d9db47becbabfc73fd5188ffe405de244d",
+        "results.json": "720e9d2a4532778668bf5d490e61f6842b5830087c4cca3681104a8aa36655b5",
+        "timing.json": "c7165a6bfc40202713cd3b2f844bd2bcad28feaeaa459761f4fd93e2d64540ff"
+      },
+      "launch_margin_ps": {
+        "ext_post": 354.949,
+        "ext_pre": 116.315,
+        "low": 144.484,
+        "tx_post": -80.067,
+        "tx_pre": 146.933
+      },
+      "occupied": {
+        "first": 3,
+        "last": 3,
+        "mean_pj": 295.641
+      },
+      "phase_proposal_ps": {
+        "offset": -155,
+        "projected_margin": 16.315
+      },
+      "pj_per_useful": 587.93,
+      "port_errors": [
+        11,
+        11,
+        11
+      ],
+      "read_ps": 3230,
+      "samples_sha256": "5e2050a0f1fb6493a59f6a1745ea9fa2396db5561de863bc0aac4d1140928665",
+      "settings": {
+        "corner": "tt",
+        "cycles": 3,
+        "data_offset_ps": -255,
+        "high_ps": 380,
+        "mode": "extracted",
+        "period_ps": 760,
+        "read_delay_ps": 950
+      },
+      "tap_example": {
+        "delayed_end_ps": 1783.541,
+        "first_peak_v": {
+          "b2_10": 1.86534,
+          "f841": 1.1914,
+          "p2_10_l2": 1.19614
+        },
+        "first_rise_ps": 1538.433,
+        "gate": "f841",
+        "high_end_ps": 1928.467
+      },
+      "useful": 4
+    }
+  },
+  "spef_sha256": "f1a3d7509171b992536f83e245dc0aa5a63f48cf30d5e4cf7ca24ac60cece127",
+  "two_cycle_trace_sha256": "0ca2c1e2106cd087c28c038e17f060613f655dedcf65ab2f73c11547a9c7b281"
+}

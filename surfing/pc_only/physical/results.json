@@ -1,0 +1,4553 @@
+{
+  "sources": {
+    "wave-rv32/surfing/pc_only/physical/bench.py": "d98d9204c31372a7b2b9744ef1800f7a2767be65d9e4cc13f84a8f9225df0a82",
+    "wave-rv32/surfing/pc_only/physical/cases.py": "6fbc60dfdaf7561c239109f765f272e267eaeceab37724dd6de0b3f4e8000cee",
+    "wave-rv32/surfing/pc_only/physical/check.py": "a0756bfadb56d611976331d70f960620bc99ec51281bcf2701ff2206ab56e019",
+    "wave-rv32/surfing/pc_only/physical/measure.py": "8f162a98ea99fd90cd690a25534a5ffcdfe4a3d2b91f982fea91e5e2d8cc4017",
+    "wave-rv32/surfing/pc_only/physical/replay.py": "b6c8b7d59eccf3898a8a23b0402378e8fcf4c3fcb3661c869985ab9579247592",
+    "wave-rv32/surfing/pc_only/physical/tt.tsv": "204bf0f8c76854c16caaa09bb544ad47800c63d0b4ad730598215e10e38e7a76",
+    "wave-physical/surfing/reference/hd.py": "6ee78b68af96e2d90976f43e645b370d5a228d122303059bcd1326d6fe6cd934",
+    "wave-physical/surfing/reference/models.sha256": "5bd7eac6329c08e82c8b4ac11096d23cfa0d6d880d74a24a2d6cce5276cc8423",
+    "wave-physical/surfing/models.sha256": "7aaa2c2f1850fd6a4c860643b05bdc03aa5a54d5c37978c7efed476a8dad2a01",
+    "wave-physical/surfing/tile/shared.py": "5abe663e92be5ba0c17568825f1cf39492d42f73afad134d9c3178feda62405a",
+    "wave-physical/surfing/tile/trace.py": "09d0f098df6ddcaffce3d801d450e58ac6aaa8406004bb6166b6e4ebb77c1551"
+  },
+  "guard_ps": 20,
+  "corners": {
+    "tt": {
+      "loads": {
+        "lib_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+        "root": 1.462,
+        "data": 1.7910000000000001,
+        "row": 1.752,
+        "reset": 2.435,
+        "commit": 1.751,
+        "inv": 17.653
+      },
+      "models": {
+        "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+        "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+        "extra.spice": "08c0e76be86ad286f440471bd1850d1301ba7f45c61ded7c0b883c63767366b5"
+      },
+      "ngspice": "** ngspice-45.2 : Circuit level simulation program",
+      "trials": {
+        "wide": {
+          "settings": {
+            "phase": 16,
+            "width": 850
+          },
+          "deck_sha256": "5069c3dbb3740d58abd0be175d96bae50d056bdc6a4528c21774f8e261aac0f7",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.0,
+                "end_ps": 32650.0,
+                "width_ps": 850.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32302.078,
+                "end_ps": 33053.758,
+                "width_ps": 751.68,
+                "rise_ps": 85.935,
+                "fall_ps": 44.938,
+                "min_ps": 279.112
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32336.262,
+                "end_ps": 33168.801,
+                "width_ps": 832.539,
+                "rise_ps": 72.84,
+                "fall_ps": 38.239,
+                "min_ps": 265.415
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 472.568,
+            "cg_setup": 1075.662,
+            "cg_hold": 154.398,
+            "g_pulse": 567.124,
+            "recovery": 3447.79,
+            "g_setup": 458.12,
+            "clear_width": 1134.238
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1269.758,
+                194.096
+              ]
+            ],
+            "cg_hold": [
+              [
+                130.242,
+                -24.156
+              ]
+            ],
+            "g_setup": [
+              [
+                497.904,
+                39.784
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4356.507
+              ],
+              "fall_ps": [
+                7709.528
+              ],
+              "peak_v": [
+                1.84972
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4356.506
+              ],
+              "fall_ps": [
+                4588.321
+              ],
+              "peak_v": [
+                1.85387
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1475.693
+              ],
+              "fall_ps": [
+                7589.535
+              ],
+              "peak_v": [
+                1.84434
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "nominal": {
+          "settings": {},
+          "deck_sha256": "d7c3cd9e09ef4430340d531ae116990d7dfe48e4a3edca71b9bc6b650c00e9d3",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 32100.0,
+                "end_ps": 32800.0,
+                "width_ps": 700.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32602.613,
+                "end_ps": 33203.708,
+                "width_ps": 601.095,
+                "rise_ps": 85.831,
+                "fall_ps": 43.911,
+                "min_ps": 278.973
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32636.798,
+                "end_ps": 33318.437,
+                "width_ps": 681.639,
+                "rise_ps": 73.529,
+                "fall_ps": 39.417,
+                "min_ps": 266.331
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 322.122,
+            "cg_setup": 1225.427,
+            "cg_hold": 4.813,
+            "g_pulse": 415.308,
+            "recovery": 3597.825,
+            "g_setup": 307.449,
+            "clear_width": 1134.238
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1419.708,
+                194.281
+              ]
+            ],
+            "cg_hold": [
+              [
+                -19.708,
+                -24.521
+              ]
+            ],
+            "g_setup": [
+              [
+                346.833,
+                39.384
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4657.6
+              ],
+              "fall_ps": [
+                7709.527
+              ],
+              "peak_v": [
+                1.84972
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4657.599
+              ],
+              "fall_ps": [
+                4889.328
+              ],
+              "peak_v": [
+                1.85578
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1475.693
+              ],
+              "fall_ps": [
+                7589.535
+              ],
+              "peak_v": [
+                1.84434
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": [
+            "cg data band",
+            "cg_hold"
+          ]
+        },
+        "short": {
+          "settings": {
+            "phase": 116,
+            "width": 100,
+            "data": 270
+          },
+          "deck_sha256": "33ffefb8f73b68665029143babcf184171de3e6ef8e853ea285f3e4b19b0b235",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31900.0,
+                "end_ps": 32000.0,
+                "width_ps": 100.0
+              }
+            ],
+            "cg": [],
+            "g": []
+          },
+          "checks_ps": {
+            "clear_width": 1133.72
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1475.693
+              ],
+              "fall_ps": [
+                7589.497
+              ],
+              "peak_v": [
+                1.84431
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g pulse count",
+            "selected word"
+          ]
+        },
+        "generated": {
+          "settings": {
+            "guard": true
+          },
+          "deck_sha256": "b8a62c386e1db412d545b39980421a89dda79ad48dccea163049b756ab15d01a",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31802.953,
+                "end_ps": 32651.757,
+                "width_ps": 848.804
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32307.513,
+                "end_ps": 33050.916,
+                "width_ps": 743.403,
+                "rise_ps": 86.044,
+                "fall_ps": 44.029,
+                "min_ps": 279.258
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32341.786,
+                "end_ps": 33165.777,
+                "width_ps": 823.991,
+                "rise_ps": 73.369,
+                "fall_ps": 38.047,
+                "min_ps": 266.119
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 464.145,
+            "cg_setup": 1072.656,
+            "cg_hold": 157.563,
+            "g_pulse": 557.872,
+            "recovery": 3444.701,
+            "g_setup": 162.002,
+            "clear_width": 1134.238
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1266.916,
+                194.26
+              ]
+            ],
+            "cg_hold": [
+              [
+                133.084,
+                -24.479
+              ]
+            ],
+            "g_setup": [
+              [
+                391.122,
+                229.12
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4825.172
+              ],
+              "fall_ps": [
+                7709.528
+              ],
+              "peak_v": [
+                1.84972
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1475.693
+              ],
+              "fall_ps": [
+                7589.535
+              ],
+              "peak_v": [
+                1.84434
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "consecutive": {
+          "settings": {
+            "guard": true,
+            "feedback": true,
+            "slots": "10-1"
+          },
+          "deck_sha256": "6f23b277ad30a2ad3f8a1b224aec63441816b0e68346daa46e26790d20e5d504",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31802.953,
+                "end_ps": 32651.751,
+                "width_ps": 848.798
+              },
+              {
+                "start_ps": 31802.956,
+                "end_ps": 32651.749,
+                "width_ps": 848.793
+              },
+              {
+                "start_ps": 31803.009,
+                "end_ps": 32651.764,
+                "width_ps": 848.755
+              },
+              {
+                "start_ps": 31802.953,
+                "end_ps": 32651.751,
+                "width_ps": 848.798
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32307.512,
+                "end_ps": 33050.912,
+                "width_ps": 743.4,
+                "rise_ps": 86.044,
+                "fall_ps": 44.028,
+                "min_ps": 279.258
+              },
+              {
+                "start_ps": 32307.705,
+                "end_ps": 33050.911,
+                "width_ps": 743.206,
+                "rise_ps": 86.068,
+                "fall_ps": 44.028,
+                "min_ps": 279.29
+              },
+              {
+                "start_ps": 32307.512,
+                "end_ps": 33050.912,
+                "width_ps": 743.4,
+                "rise_ps": 86.057,
+                "fall_ps": 44.028,
+                "min_ps": 279.276
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32341.785,
+                "end_ps": 33165.772,
+                "width_ps": 823.987,
+                "rise_ps": 73.369,
+                "fall_ps": 38.048,
+                "min_ps": 266.119
+              },
+              {
+                "start_ps": 32341.974,
+                "end_ps": 33165.77,
+                "width_ps": 823.796,
+                "rise_ps": 73.725,
+                "fall_ps": 38.047,
+                "min_ps": 266.592
+              },
+              {
+                "start_ps": 32341.772,
+                "end_ps": 33165.771,
+                "width_ps": 823.999,
+                "rise_ps": 73.734,
+                "fall_ps": 38.047,
+                "min_ps": 266.604
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 463.916,
+            "cg_setup": 971.488,
+            "cg_hold": 280.17,
+            "g_pulse": 557.204,
+            "recovery": 3442.654,
+            "g_setup": 162.246,
+            "g_hold": 5538.972,
+            "clear_width": 1131.872
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1166.569,
+                195.081
+              ],
+              [
+                5741.016,
+                32.456
+              ],
+              [
+                1167.22,
+                195.088
+              ],
+              [
+                1167.461,
+                195.071
+              ],
+              [
+                11740.986,
+                32.469
+              ]
+            ],
+            "cg_hold": [
+              [
+                258.983,
+                -21.187
+              ],
+              [
+                4832.779,
+                -183.177
+              ],
+              [
+                4832.41,
+                -183.163
+              ],
+              [
+                259.015,
+                -21.2
+              ],
+              [
+                258.983,
+                -21.187
+              ]
+            ],
+            "g_setup": [
+              [
+                392.264,
+                229.106
+              ],
+              [
+                488.448,
+                39.878
+              ],
+              [
+                391.42,
+                229.174
+              ],
+              [
+                392.184,
+                229.107
+              ],
+              [
+                488.386,
+                39.957
+              ]
+            ],
+            "g_hold": [
+              [
+                5511.55,
+                -27.422
+              ],
+              [
+                5608.578,
+                -216.328
+              ],
+              [
+                11607.817,
+                -216.26
+              ],
+              [
+                11511.615,
+                -27.502
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555",
+            "0xaaaaaaaa",
+            "0xaaaaaaaa",
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4832.649,
+                22833.277
+              ],
+              "fall_ps": [
+                10602.3,
+                25714.957
+              ],
+              "peak_v": [
+                1.85778,
+                1.84834
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10825.672
+              ],
+              "fall_ps": [
+                22598.591
+              ],
+              "peak_v": [
+                1.86371
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1477.473
+              ],
+              "fall_ps": [
+                25590.437
+              ],
+              "peak_v": [
+                1.84375
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "early": {
+          "settings": {
+            "guard": true,
+            "skew": -80,
+            "wire": 0.95,
+            "full": false
+          },
+          "deck_sha256": "392932da19c4beb1cbe346f2883ca6398bb30228fa5b2500c6dc73f8fd8425b9",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31714.751,
+                "end_ps": 32559.686,
+                "width_ps": 844.935
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32218.922,
+                "end_ps": 32958.329,
+                "width_ps": 739.407,
+                "rise_ps": 85.724,
+                "fall_ps": 44.368,
+                "min_ps": 278.83
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32263.934,
+                "end_ps": 33081.364,
+                "width_ps": 817.43,
+                "rise_ps": 84.806,
+                "fall_ps": 44.896,
+                "min_ps": 281.324
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 460.577,
+            "cg_setup": 980.13,
+            "cg_hold": 250.03,
+            "g_pulse": 536.106,
+            "recovery": 3352.052,
+            "g_setup": 167.979,
+            "clear_width": 1117.009
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1174.329,
+                194.199
+              ]
+            ],
+            "cg_hold": [
+              [
+                225.671,
+                -24.359
+              ]
+            ],
+            "g_setup": [
+              [
+                395.675,
+                227.696
+              ]
+            ]
+          },
+          "reads": [
+            "0x1"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4735.949
+              ],
+              "fall_ps": [
+                7720.43
+              ],
+              "peak_v": [
+                1.85494
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1484.678
+              ],
+              "fall_ps": [
+                7598.902
+              ],
+              "peak_v": [
+                1.8377
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000398,
+          "clear_ok": true,
+          "faults": []
+        },
+        "late": {
+          "settings": {
+            "guard": true,
+            "skew": 80,
+            "wire": 1.05,
+            "full": false
+          },
+          "deck_sha256": "fda5eaa71139c5b0889a47f5de097bef11a382dbf4edd8371322ecc1a7d1205f",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31890.923,
+                "end_ps": 32742.888,
+                "width_ps": 851.965
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32396.626,
+                "end_ps": 33143.099,
+                "width_ps": 746.473,
+                "rise_ps": 86.139,
+                "fall_ps": 44.248,
+                "min_ps": 279.385
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32442.429,
+                "end_ps": 33266.561,
+                "width_ps": 824.132,
+                "rise_ps": 85.829,
+                "fall_ps": 44.502,
+                "min_ps": 282.684
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 467.088,
+            "cg_setup": 1164.879,
+            "cg_hold": 65.302,
+            "g_pulse": 541.448,
+            "recovery": 3536.063,
+            "g_setup": 173.597,
+            "clear_width": 1115.696
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1359.099,
+                194.22
+              ]
+            ],
+            "cg_hold": [
+              [
+                40.901,
+                -24.401
+              ]
+            ],
+            "g_setup": [
+              [
+                401.466,
+                227.869
+              ]
+            ]
+          },
+          "reads": [
+            "0x1"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4914.723
+              ],
+              "fall_ps": [
+                7721.543
+              ],
+              "peak_v": [
+                1.85351
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.624
+              ],
+              "fall_ps": [
+                7599.763
+              ],
+              "peak_v": [
+                1.83749
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000401,
+          "clear_ok": true,
+          "faults": [
+            "cg data band"
+          ]
+        },
+        "late_fail": {
+          "settings": {
+            "guard": true,
+            "skew": 200,
+            "wire": 1.05,
+            "full": false
+          },
+          "deck_sha256": "88496a926e39af0bbe0fad32e110985ec32bcf885ac2616b1771a5977eba6b0d",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 32011.205,
+                "end_ps": 32863.064,
+                "width_ps": 851.859
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32516.921,
+                "end_ps": 33262.836,
+                "width_ps": 745.915,
+                "rise_ps": 86.136,
+                "fall_ps": 44.239,
+                "min_ps": 279.381
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32562.716,
+                "end_ps": 33386.378,
+                "width_ps": 823.662,
+                "rise_ps": 85.828,
+                "fall_ps": 44.602,
+                "min_ps": 282.683
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 466.534,
+            "cg_setup": 1284.614,
+            "cg_hold": -54.432,
+            "g_pulse": 540.979,
+            "recovery": 3655.914,
+            "g_setup": 173.139,
+            "g_hold": 169.615,
+            "clear_width": 1115.696
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1478.836,
+                194.222
+              ]
+            ],
+            "cg_hold": [
+              [
+                -78.836,
+                -24.404
+              ]
+            ],
+            "g_setup": [
+              [
+                400.997,
+                227.858
+              ]
+            ],
+            "g_hold": [
+              [
+                144.329,
+                -25.286
+              ]
+            ]
+          },
+          "reads": [
+            "0x1"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                5035.319
+              ],
+              "fall_ps": [
+                7721.542
+              ],
+              "peak_v": [
+                1.85352
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.624
+              ],
+              "fall_ps": [
+                7599.763
+              ],
+              "peak_v": [
+                1.83749
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000401,
+          "clear_ok": true,
+          "faults": [
+            "cg data band",
+            "cg_hold",
+            "commit value"
+          ]
+        },
+        "nominal_pair": {
+          "settings": {
+            "slots": "10",
+            "full": false,
+            "step": 6
+          },
+          "deck_sha256": "d8560dffd12e81109e29d649dfbd1b40d8a03b0ea5e6f242ef4145cfe7cce0e7",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 32100.0,
+                "end_ps": 32800.0,
+                "width_ps": 700.0
+              },
+              {
+                "start_ps": 32100.0,
+                "end_ps": 32800.0,
+                "width_ps": 700.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32601.65,
+                "end_ps": 33203.441,
+                "width_ps": 601.791,
+                "rise_ps": 85.536,
+                "fall_ps": 43.216,
+                "min_ps": 278.578
+              },
+              {
+                "start_ps": 32601.781,
+                "end_ps": 33203.44,
+                "width_ps": 601.659,
+                "rise_ps": 85.517,
+                "fall_ps": 43.216,
+                "min_ps": 278.553
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32646.688,
+                "end_ps": 33326.477,
+                "width_ps": 679.789,
+                "rise_ps": 84.88,
+                "fall_ps": 43.25,
+                "min_ps": 281.423
+              },
+              {
+                "start_ps": 32646.803,
+                "end_ps": 33326.475,
+                "width_ps": 679.672,
+                "rise_ps": 84.903,
+                "fall_ps": 43.251,
+                "min_ps": 281.453
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 323.106,
+            "cg_setup": 1225.033,
+            "cg_hold": 5.327,
+            "g_pulse": 398.219,
+            "recovery": 3595.913,
+            "g_hold": 5669.236,
+            "g_setup": 30.675,
+            "clear_width": 1117.833
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1419.441,
+                194.407
+              ],
+              [
+                6019.44,
+                36.012
+              ],
+              [
+                1419.44,
+                194.407
+              ]
+            ],
+            "cg_hold": [
+              [
+                -19.441,
+                -24.768
+              ],
+              [
+                4580.559,
+                -182.5
+              ],
+              [
+                -19.44,
+                -24.768
+              ]
+            ],
+            "g_hold": [
+              [
+                5643.942,
+                -25.294
+              ],
+              [
+                5741.244,
+                -215.141
+              ]
+            ],
+            "g_setup": [
+              [
+                357.825,
+                37.802
+              ],
+              [
+                356.056,
+                37.75
+              ],
+              [
+                258.754,
+                228.079
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4669.083
+              ],
+              "fall_ps": [
+                10890.312
+              ],
+              "peak_v": [
+                1.8689
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4669.081,
+                11117.412
+              ],
+              "fall_ps": [
+                4884.71,
+                13720.655
+              ],
+              "peak_v": [
+                1.8616,
+                1.86039
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.358
+              ],
+              "fall_ps": [
+                13599.429
+              ],
+              "peak_v": [
+                1.83895
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000397,
+          "clear_ok": true,
+          "faults": [
+            "cg data band",
+            "cg_hold"
+          ]
+        },
+        "wide_pair": {
+          "settings": {
+            "slots": "10",
+            "phase": 16,
+            "width": 850,
+            "full": false,
+            "step": 6
+          },
+          "deck_sha256": "105cac28d306d271c1bf48bc1a43571b5ec612102870874c9d96053bfc4370f6",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.0,
+                "end_ps": 32650.0,
+                "width_ps": 850.0
+              },
+              {
+                "start_ps": 31800.0,
+                "end_ps": 32650.0,
+                "width_ps": 850.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32301.571,
+                "end_ps": 33053.519,
+                "width_ps": 751.948,
+                "rise_ps": 85.534,
+                "fall_ps": 43.332,
+                "min_ps": 278.576
+              },
+              {
+                "start_ps": 32301.735,
+                "end_ps": 33053.519,
+                "width_ps": 751.784,
+                "rise_ps": 85.515,
+                "fall_ps": 43.332,
+                "min_ps": 278.55
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32346.609,
+                "end_ps": 33176.515,
+                "width_ps": 829.906,
+                "rise_ps": 84.881,
+                "fall_ps": 43.318,
+                "min_ps": 281.424
+              },
+              {
+                "start_ps": 32346.757,
+                "end_ps": 33176.514,
+                "width_ps": 829.757,
+                "rise_ps": 84.904,
+                "fall_ps": 43.318,
+                "min_ps": 281.455
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 473.234,
+            "cg_setup": 1075.133,
+            "cg_hold": 155.207,
+            "g_pulse": 548.302,
+            "recovery": 3445.974,
+            "g_hold": 5519.446,
+            "g_setup": 180.583,
+            "clear_width": 1117.833
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1269.519,
+                194.386
+              ],
+              [
+                5869.519,
+                35.971
+              ],
+              [
+                1269.519,
+                194.386
+              ]
+            ],
+            "cg_hold": [
+              [
+                130.481,
+                -24.726
+              ],
+              [
+                4730.481,
+                -182.477
+              ],
+              [
+                130.481,
+                -24.726
+              ]
+            ],
+            "g_hold": [
+              [
+                5494.217,
+                -25.229
+              ],
+              [
+                5591.35,
+                -215.127
+              ]
+            ],
+            "g_setup": [
+              [
+                507.967,
+                37.749
+              ],
+              [
+                505.782,
+                37.687
+              ],
+              [
+                408.649,
+                228.066
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4369.006
+              ],
+              "fall_ps": [
+                10590.675
+              ],
+              "peak_v": [
+                1.86884
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4369.004,
+                10817.861
+              ],
+              "fall_ps": [
+                4584.596,
+                13720.657
+              ],
+              "peak_v": [
+                1.86169,
+                1.86039
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.358
+              ],
+              "fall_ps": [
+                13599.429
+              ],
+              "peak_v": [
+                1.83895
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000397,
+          "clear_ok": true,
+          "faults": []
+        },
+        "generated_pair": {
+          "settings": {
+            "slots": "10",
+            "guard": true,
+            "full": false,
+            "step": 6
+          },
+          "deck_sha256": "e0afc1a1532630a0306362f1b0ce75cac4de5e4085926499b08e16378a4f566b",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.136,
+                "end_ps": 32645.886,
+                "width_ps": 845.75
+              },
+              {
+                "start_ps": 31800.136,
+                "end_ps": 32645.885,
+                "width_ps": 845.749
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32304.33,
+                "end_ps": 33044.09,
+                "width_ps": 739.76,
+                "rise_ps": 85.519,
+                "fall_ps": 43.342,
+                "min_ps": 278.555
+              },
+              {
+                "start_ps": 32304.519,
+                "end_ps": 33044.089,
+                "width_ps": 739.57,
+                "rise_ps": 85.537,
+                "fall_ps": 43.342,
+                "min_ps": 278.58
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32349.367,
+                "end_ps": 33167.076,
+                "width_ps": 817.709,
+                "rise_ps": 84.86,
+                "fall_ps": 43.215,
+                "min_ps": 281.396
+              },
+              {
+                "start_ps": 32349.54,
+                "end_ps": 33167.074,
+                "width_ps": 817.534,
+                "rise_ps": 84.875,
+                "fall_ps": 43.216,
+                "min_ps": 281.416
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 460.99,
+            "cg_setup": 1065.705,
+            "cg_hold": 164.633,
+            "g_pulse": 536.118,
+            "recovery": 3436.5,
+            "g_setup": 168.363,
+            "g_hold": 5531.549,
+            "clear_width": 1117.833
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1260.09,
+                194.384
+              ],
+              [
+                5860.089,
+                35.967
+              ],
+              [
+                1260.089,
+                194.384
+              ]
+            ],
+            "cg_hold": [
+              [
+                139.91,
+                -24.723
+              ],
+              [
+                4739.91,
+                -182.475
+              ],
+              [
+                139.911,
+                -24.723
+              ]
+            ],
+            "g_setup": [
+              [
+                397.052,
+                228.03
+              ],
+              [
+                493.747,
+                37.755
+              ],
+              [
+                396.453,
+                228.09
+              ]
+            ],
+            "g_hold": [
+              [
+                5506.251,
+                -25.298
+              ],
+              [
+                5603.545,
+                -215.152
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4819.436
+              ],
+              "fall_ps": [
+                10593.144
+              ],
+              "peak_v": [
+                1.86867
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10820.857
+              ],
+              "fall_ps": [
+                13720.657
+              ],
+              "peak_v": [
+                1.86039
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.358
+              ],
+              "fall_ps": [
+                13599.429
+              ],
+              "peak_v": [
+                1.83895
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000397,
+          "clear_ok": true,
+          "faults": []
+        },
+        "reset_500": {
+          "settings": {
+            "guard": true,
+            "clip": 500,
+            "full": false,
+            "step": 8
+          },
+          "deck_sha256": "d8ffab2ba0bee200b018db531ac7c610b128d9cd6721274923f4f052f3868c23",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.504,
+                "end_ps": 32646.59,
+                "width_ps": 846.086
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32304.599,
+                "end_ps": 32431.742,
+                "width_ps": 127.143,
+                "rise_ps": 84.073,
+                "fall_ps": 50.046,
+                "min_ps": 276.62
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32349.83,
+                "end_ps": 32892.807,
+                "width_ps": 542.977,
+                "rise_ps": 84.956,
+                "fall_ps": 43.502,
+                "min_ps": 281.524
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": -149.477,
+            "cg_setup": 454.57,
+            "cg_hold": 774.601,
+            "g_pulse": 261.453,
+            "recovery": 3162.338,
+            "clear_width": 4517.627
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                647.742,
+                193.172
+              ]
+            ],
+            "cg_hold": [
+              [
+                752.258,
+                -22.343
+              ]
+            ]
+          },
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.342
+              ],
+              "fall_ps": [
+                4199.415
+              ],
+              "peak_v": [
+                1.83852
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000392,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "cg_pulse",
+            "g data band"
+          ]
+        },
+        "reset_850": {
+          "settings": {
+            "guard": true,
+            "clip": 850,
+            "full": false,
+            "step": 8
+          },
+          "deck_sha256": "c3963747ba5566fbc9e16d8b0d7e49e9fa5d699fb7339adeabad79e3de196bff",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.504,
+                "end_ps": 32646.511,
+                "width_ps": 846.007
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32304.772,
+                "end_ps": 32808.924,
+                "width_ps": 504.152,
+                "rise_ps": 85.578,
+                "fall_ps": 43.493,
+                "min_ps": 278.634
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32349.878,
+                "end_ps": 33161.872,
+                "width_ps": 811.994,
+                "rise_ps": 84.955,
+                "fall_ps": 43.462,
+                "min_ps": 281.522
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 225.518,
+            "cg_setup": 830.567,
+            "cg_hold": 399.745,
+            "g_pulse": 530.472,
+            "recovery": 3431.389,
+            "g_setup": 163.429,
+            "clear_width": 4167.601
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1024.924,
+                194.357
+              ]
+            ],
+            "cg_hold": [
+              [
+                375.076,
+                -24.669
+              ]
+            ],
+            "g_setup": [
+              [
+                391.428,
+                227.999
+              ]
+            ]
+          },
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.342
+              ],
+              "fall_ps": [
+                4549.433
+              ],
+              "peak_v": [
+                1.83855
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000392,
+          "clear_ok": true,
+          "faults": []
+        },
+        "reset_1200": {
+          "settings": {
+            "guard": true,
+            "clip": 1200,
+            "full": false,
+            "step": 8
+          },
+          "deck_sha256": "6895f28bc0e00dbdfc650e49a7da0334494f294c780693e13b2007d75e75b19b",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.504,
+                "end_ps": 32646.542,
+                "width_ps": 846.038
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32304.772,
+                "end_ps": 33045.211,
+                "width_ps": 740.439,
+                "rise_ps": 85.578,
+                "fall_ps": 43.427,
+                "min_ps": 278.634
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32349.878,
+                "end_ps": 33167.916,
+                "width_ps": 818.038,
+                "rise_ps": 84.955,
+                "fall_ps": 43.531,
+                "min_ps": 281.522
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 461.805,
+            "cg_setup": 1066.842,
+            "cg_hold": 163.482,
+            "g_pulse": 536.516,
+            "recovery": 3437.456,
+            "g_setup": 169.389,
+            "clear_width": 3817.668
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1261.211,
+                194.369
+              ]
+            ],
+            "cg_hold": [
+              [
+                138.789,
+                -24.693
+              ]
+            ],
+            "g_setup": [
+              [
+                397.375,
+                227.986
+              ]
+            ]
+          },
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4820.024
+              ],
+              "fall_ps": [
+                5018.177
+              ],
+              "peak_v": [
+                1.84207
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.342
+              ],
+              "fall_ps": [
+                4899.396
+              ],
+              "peak_v": [
+                1.83779
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000397,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_-200": {
+          "settings": {
+            "guard": true,
+            "offset": -200,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "56b1a4057c53fede06ef3ed70a5d5727a468c9c7798eca2478c4dacc77903250",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.801,
+                "end_ps": 32647.065,
+                "width_ps": 846.264
+              },
+              {
+                "start_ps": 31800.803,
+                "end_ps": 32647.065,
+                "width_ps": 846.262
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.261,
+                "end_ps": 33045.574,
+                "width_ps": 740.313,
+                "rise_ps": 85.592,
+                "fall_ps": 43.705,
+                "min_ps": 278.653
+              },
+              {
+                "start_ps": 32305.458,
+                "end_ps": 33045.574,
+                "width_ps": 740.116,
+                "rise_ps": 85.583,
+                "fall_ps": 43.705,
+                "min_ps": 278.641
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.485,
+                "end_ps": 33168.752,
+                "width_ps": 818.267,
+                "rise_ps": 84.962,
+                "fall_ps": 43.836,
+                "min_ps": 281.532
+              },
+              {
+                "start_ps": 32350.67,
+                "end_ps": 33168.752,
+                "width_ps": 818.082,
+                "rise_ps": 84.97,
+                "fall_ps": 43.836,
+                "min_ps": 281.542
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 461.475,
+            "cg_setup": 1267.255,
+            "cg_hold": -36.98,
+            "g_pulse": 536.54,
+            "recovery": 3438.414,
+            "g_setup": 168.631,
+            "g_hold": 185.841,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1461.574,
+                194.319
+              ],
+              [
+                6061.574,
+                35.839
+              ],
+              [
+                1461.574,
+                194.319
+              ]
+            ],
+            "cg_hold": [
+              [
+                -61.574,
+                -24.594
+              ],
+              [
+                4538.426,
+                -182.402
+              ],
+              [
+                -61.574,
+                -24.594
+              ]
+            ],
+            "g_setup": [
+              [
+                397.191,
+                227.92
+              ],
+              [
+                5839.409,
+                37.705
+              ],
+              [
+                396.6,
+                227.969
+              ]
+            ],
+            "g_hold": [
+              [
+                160.591,
+                -25.25
+              ],
+              [
+                5603.4,
+                -215.02
+              ],
+              [
+                160.873,
+                -25.312
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.254
+              ],
+              "fall_ps": [
+                10291.607
+              ],
+              "peak_v": [
+                1.86337
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.615
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": [
+            "cg data band",
+            "cg_hold",
+            "commit value"
+          ]
+        },
+        "data_-100": {
+          "settings": {
+            "guard": true,
+            "offset": -100,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "d93a37a88b8521de5098565ac91ab66e9e02e20ccc7bcce2e2978fdaf53b07af",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.913,
+                "end_ps": 32647.19,
+                "width_ps": 846.277
+              },
+              {
+                "start_ps": 31800.915,
+                "end_ps": 32647.189,
+                "width_ps": 846.274
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.377,
+                "end_ps": 33045.796,
+                "width_ps": 740.419,
+                "rise_ps": 85.586,
+                "fall_ps": 43.837,
+                "min_ps": 278.645
+              },
+              {
+                "start_ps": 32305.574,
+                "end_ps": 33045.795,
+                "width_ps": 740.221,
+                "rise_ps": 85.586,
+                "fall_ps": 43.836,
+                "min_ps": 278.645
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.603,
+                "end_ps": 33169.002,
+                "width_ps": 818.399,
+                "rise_ps": 84.954,
+                "fall_ps": 43.817,
+                "min_ps": 281.521
+              },
+              {
+                "start_ps": 32350.788,
+                "end_ps": 33169.0,
+                "width_ps": 818.212,
+                "rise_ps": 84.962,
+                "fall_ps": 43.817,
+                "min_ps": 281.532
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 461.576,
+            "cg_setup": 1167.5,
+            "cg_hold": 62.751,
+            "g_pulse": 536.68,
+            "recovery": 3438.657,
+            "g_setup": 168.765,
+            "g_hold": 5531.155,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1361.796,
+                194.295
+              ],
+              [
+                5961.795,
+                35.792
+              ],
+              [
+                1361.795,
+                194.295
+              ]
+            ],
+            "cg_hold": [
+              [
+                38.204,
+                -24.547
+              ],
+              [
+                4638.204,
+                -182.376
+              ],
+              [
+                38.205,
+                -24.548
+              ]
+            ],
+            "g_setup": [
+              [
+                397.331,
+                227.922
+              ],
+              [
+                494.101,
+                37.713
+              ],
+              [
+                396.736,
+                227.971
+              ]
+            ],
+            "g_hold": [
+              [
+                5505.897,
+                -25.258
+              ],
+              [
+                5603.262,
+                -215.023
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.174
+              ],
+              "fall_ps": [
+                10595.201
+              ],
+              "peak_v": [
+                1.86645
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.549
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": [
+            "cg data band"
+          ]
+        },
+        "data_-80": {
+          "settings": {
+            "guard": true,
+            "offset": -80,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "8ec27939780c613c170e5aea136ed574e6ab1d9d50bae2eeece3883aa48b6266",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31801.006,
+                "end_ps": 32647.452,
+                "width_ps": 846.446
+              },
+              {
+                "start_ps": 31801.009,
+                "end_ps": 32647.45,
+                "width_ps": 846.441
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.474,
+                "end_ps": 33046.05,
+                "width_ps": 740.576,
+                "rise_ps": 85.58,
+                "fall_ps": 43.669,
+                "min_ps": 278.637
+              },
+              {
+                "start_ps": 32305.67,
+                "end_ps": 33046.048,
+                "width_ps": 740.378,
+                "rise_ps": 85.58,
+                "fall_ps": 43.668,
+                "min_ps": 278.637
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.701,
+                "end_ps": 33169.07,
+                "width_ps": 818.369,
+                "rise_ps": 84.947,
+                "fall_ps": 43.733,
+                "min_ps": 281.512
+              },
+              {
+                "start_ps": 32350.886,
+                "end_ps": 33169.068,
+                "width_ps": 818.182,
+                "rise_ps": 84.954,
+                "fall_ps": 43.734,
+                "min_ps": 281.521
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 461.741,
+            "cg_setup": 1147.723,
+            "cg_hold": 82.557,
+            "g_pulse": 536.661,
+            "recovery": 3438.697,
+            "g_setup": 168.727,
+            "g_hold": 5531.078,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1342.05,
+                194.325
+              ],
+              [
+                5942.048,
+                35.852
+              ],
+              [
+                1342.048,
+                194.325
+              ]
+            ],
+            "cg_hold": [
+              [
+                57.95,
+                -24.607
+              ],
+              [
+                4657.95,
+                -182.41
+              ],
+              [
+                57.952,
+                -24.607
+              ]
+            ],
+            "g_setup": [
+              [
+                397.309,
+                227.937
+              ],
+              [
+                494.207,
+                37.742
+              ],
+              [
+                396.713,
+                227.986
+              ]
+            ],
+            "g_hold": [
+              [
+                5505.791,
+                -25.287
+              ],
+              [
+                5603.285,
+                -215.039
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.365
+              ],
+              "fall_ps": [
+                10595.162
+              ],
+              "peak_v": [
+                1.86645
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.747
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_200": {
+          "settings": {
+            "guard": true,
+            "offset": 200,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "7fd3f7271de28f198cc58018bb54121e1f496c9852142aef8a14f5231433272a",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32647.693,
+                "width_ps": 846.791
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32647.692,
+                "width_ps": 846.788
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.407,
+                "end_ps": 33046.287,
+                "width_ps": 740.88,
+                "rise_ps": 85.583,
+                "fall_ps": 43.781,
+                "min_ps": 278.641
+              },
+              {
+                "start_ps": 32305.599,
+                "end_ps": 33046.286,
+                "width_ps": 740.687,
+                "rise_ps": 85.585,
+                "fall_ps": 43.781,
+                "min_ps": 278.644
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.418,
+                "end_ps": 33169.501,
+                "width_ps": 819.083,
+                "rise_ps": 84.967,
+                "fall_ps": 43.662,
+                "min_ps": 281.538
+              },
+              {
+                "start_ps": 32350.595,
+                "end_ps": 33169.499,
+                "width_ps": 818.904,
+                "rise_ps": 84.976,
+                "fall_ps": 43.662,
+                "min_ps": 281.55
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.043,
+            "cg_setup": 867.981,
+            "cg_hold": 362.28,
+            "g_pulse": 537.354,
+            "recovery": 3439.104,
+            "g_setup": 169.21,
+            "g_hold": 5530.557,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1062.287,
+                194.305
+              ],
+              [
+                5662.286,
+                35.812
+              ],
+              [
+                1062.286,
+                194.305
+              ]
+            ],
+            "cg_hold": [
+              [
+                337.713,
+                -24.567
+              ],
+              [
+                4937.713,
+                -182.387
+              ],
+              [
+                337.714,
+                -24.567
+              ]
+            ],
+            "g_setup": [
+              [
+                397.801,
+                227.952
+              ],
+              [
+                494.754,
+                37.768
+              ],
+              [
+                397.21,
+                228.0
+              ]
+            ],
+            "g_hold": [
+              [
+                5505.244,
+                -25.313
+              ],
+              [
+                5602.788,
+                -215.055
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.361
+              ],
+              "fall_ps": [
+                10595.045
+              ],
+              "peak_v": [
+                1.86644
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.711
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_400": {
+          "settings": {
+            "guard": true,
+            "offset": 400,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "52da28cd9fa4e1ee7e60e797449665169287b4511500e681d31a6cbaec5080de",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32648.046,
+                "width_ps": 847.144
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32648.045,
+                "width_ps": 847.141
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.479,
+                "end_ps": 33046.636,
+                "width_ps": 741.157,
+                "rise_ps": 85.572,
+                "fall_ps": 43.758,
+                "min_ps": 278.626
+              },
+              {
+                "start_ps": 32305.674,
+                "end_ps": 33046.635,
+                "width_ps": 740.961,
+                "rise_ps": 85.573,
+                "fall_ps": 43.758,
+                "min_ps": 278.628
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.582,
+                "end_ps": 33169.851,
+                "width_ps": 819.269,
+                "rise_ps": 84.956,
+                "fall_ps": 43.699,
+                "min_ps": 281.524
+              },
+              {
+                "start_ps": 32350.754,
+                "end_ps": 33169.849,
+                "width_ps": 819.095,
+                "rise_ps": 84.965,
+                "fall_ps": 43.698,
+                "min_ps": 281.536
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.333,
+            "cg_setup": 668.326,
+            "cg_hold": 561.939,
+            "g_pulse": 537.559,
+            "recovery": 3439.466,
+            "g_setup": 169.486,
+            "g_hold": 5530.265,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                862.636,
+                194.309
+              ],
+              [
+                5462.635,
+                35.82
+              ],
+              [
+                862.635,
+                194.309
+              ]
+            ],
+            "cg_hold": [
+              [
+                537.364,
+                -24.575
+              ],
+              [
+                5137.364,
+                -182.392
+              ],
+              [
+                537.365,
+                -24.575
+              ]
+            ],
+            "g_setup": [
+              [
+                398.079,
+                227.944
+              ],
+              [
+                495.033,
+                37.755
+              ],
+              [
+                397.478,
+                227.992
+              ]
+            ],
+            "g_hold": [
+              [
+                5504.965,
+                -25.3
+              ],
+              [
+                5602.52,
+                -215.046
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.426
+              ],
+              "fall_ps": [
+                10595.118
+              ],
+              "peak_v": [
+                1.86645
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.789
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_500": {
+          "settings": {
+            "guard": true,
+            "offset": 500,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "abc8e9d7a9289920ac5238d9bde13a1dbf4cab02153b27d8b07459762cbd0ec0",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32648.024,
+                "width_ps": 847.122
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32648.023,
+                "width_ps": 847.119
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.322,
+                "end_ps": 33046.614,
+                "width_ps": 741.292,
+                "rise_ps": 85.591,
+                "fall_ps": 43.759,
+                "min_ps": 278.652
+              },
+              {
+                "start_ps": 32305.515,
+                "end_ps": 33046.613,
+                "width_ps": 741.098,
+                "rise_ps": 85.591,
+                "fall_ps": 43.759,
+                "min_ps": 278.652
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.607,
+                "end_ps": 33169.83,
+                "width_ps": 819.223,
+                "rise_ps": 84.952,
+                "fall_ps": 43.697,
+                "min_ps": 281.518
+              },
+              {
+                "start_ps": 32350.779,
+                "end_ps": 33169.828,
+                "width_ps": 819.049,
+                "rise_ps": 84.961,
+                "fall_ps": 43.696,
+                "min_ps": 281.53
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.446,
+            "cg_setup": 568.304,
+            "cg_hold": 661.961,
+            "g_pulse": 537.519,
+            "recovery": 3439.444,
+            "g_setup": 169.246,
+            "g_hold": 5530.103,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                762.614,
+                194.309
+              ],
+              [
+                5362.613,
+                35.819
+              ],
+              [
+                762.613,
+                194.309
+              ]
+            ],
+            "cg_hold": [
+              [
+                637.386,
+                -24.575
+              ],
+              [
+                5237.386,
+                -182.391
+              ],
+              [
+                637.387,
+                -24.575
+              ]
+            ],
+            "g_setup": [
+              [
+                398.133,
+                227.945
+              ],
+              [
+                495.195,
+                37.756
+              ],
+              [
+                397.238,
+                227.992
+              ]
+            ],
+            "g_hold": [
+              [
+                5504.803,
+                -25.3
+              ],
+              [
+                5602.76,
+                -215.046
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4821.358
+              ],
+              "fall_ps": [
+                10594.932
+              ],
+              "peak_v": [
+                1.86643
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10822.998
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_600": {
+          "settings": {
+            "guard": true,
+            "offset": 600,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "ba12dc76534266e96032c6e8eef8f7803815e28daafcce909a05385c1c296622",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32648.003,
+                "width_ps": 847.101
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32648.002,
+                "width_ps": 847.098
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.439,
+                "end_ps": 33046.593,
+                "width_ps": 741.154,
+                "rise_ps": 85.564,
+                "fall_ps": 43.76,
+                "min_ps": 278.616
+              },
+              {
+                "start_ps": 32305.631,
+                "end_ps": 33046.592,
+                "width_ps": 740.961,
+                "rise_ps": 85.584,
+                "fall_ps": 43.76,
+                "min_ps": 278.642
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.62,
+                "end_ps": 33169.809,
+                "width_ps": 819.189,
+                "rise_ps": 84.941,
+                "fall_ps": 43.695,
+                "min_ps": 281.504
+              },
+              {
+                "start_ps": 32350.792,
+                "end_ps": 33169.807,
+                "width_ps": 819.015,
+                "rise_ps": 84.952,
+                "fall_ps": 43.694,
+                "min_ps": 281.518
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.319,
+            "cg_setup": 468.283,
+            "cg_hold": 761.982,
+            "g_pulse": 537.497,
+            "recovery": 3439.423,
+            "g_setup": 88.655,
+            "g_hold": 5530.32,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                662.593,
+                194.309
+              ],
+              [
+                5262.592,
+                35.819
+              ],
+              [
+                662.592,
+                194.309
+              ]
+            ],
+            "cg_hold": [
+              [
+                737.407,
+                -24.575
+              ],
+              [
+                5337.407,
+                -182.391
+              ],
+              [
+                737.408,
+                -24.575
+              ]
+            ],
+            "g_setup": [
+              [
+                323.94,
+                227.968
+              ],
+              [
+                494.979,
+                37.757
+              ],
+              [
+                316.656,
+                228.001
+              ]
+            ],
+            "g_hold": [
+              [
+                5505.019,
+                -25.301
+              ],
+              [
+                5683.342,
+                -215.055
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4895.68
+              ],
+              "fall_ps": [
+                10595.082
+              ],
+              "peak_v": [
+                1.86644
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10903.606
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": []
+        },
+        "data_700": {
+          "settings": {
+            "guard": true,
+            "offset": 700,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "f2904ac874be8d509c760777d90e17202923b8146f112d006779558773402eaf",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32648.237,
+                "width_ps": 847.335
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32648.237,
+                "width_ps": 847.333
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.439,
+                "end_ps": 33046.922,
+                "width_ps": 741.483,
+                "rise_ps": 85.728,
+                "fall_ps": 43.764,
+                "min_ps": 278.835
+              },
+              {
+                "start_ps": 32305.631,
+                "end_ps": 33046.921,
+                "width_ps": 741.29,
+                "rise_ps": 85.751,
+                "fall_ps": 43.762,
+                "min_ps": 278.866
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.633,
+                "end_ps": 33170.04,
+                "width_ps": 819.407,
+                "rise_ps": 84.943,
+                "fall_ps": 43.804,
+                "min_ps": 281.506
+              },
+              {
+                "start_ps": 32350.808,
+                "end_ps": 33170.038,
+                "width_ps": 819.23,
+                "rise_ps": 84.954,
+                "fall_ps": 43.805,
+                "min_ps": 281.521
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.424,
+            "cg_setup": 368.613,
+            "cg_hold": 861.651,
+            "g_pulse": 537.709,
+            "recovery": 3439.691,
+            "g_setup": -15.747,
+            "g_hold": 5529.73,
+            "clear_width": 1117.519
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                562.922,
+                194.308
+              ],
+              [
+                5162.921,
+                35.818
+              ],
+              [
+                562.921,
+                194.308
+              ]
+            ],
+            "cg_hold": [
+              [
+                837.078,
+                -24.573
+              ],
+              [
+                5437.078,
+                -182.39
+              ],
+              [
+                837.079,
+                -24.574
+              ]
+            ],
+            "g_setup": [
+              [
+                214.36,
+                227.925
+              ],
+              [
+                495.489,
+                37.676
+              ],
+              [
+                212.242,
+                227.989
+              ]
+            ],
+            "g_hold": [
+              [
+                5504.509,
+                -25.221
+              ],
+              [
+                5787.756,
+                -215.041
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                5006.887
+              ],
+              "fall_ps": [
+                10594.564
+              ],
+              "peak_v": [
+                1.8611
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                11011.167
+              ],
+              "fall_ps": [
+                13720.869
+              ],
+              "peak_v": [
+                1.86013
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.492
+              ],
+              "peak_v": [
+                1.83842
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": [
+            "g_setup"
+          ]
+        },
+        "data_800": {
+          "settings": {
+            "guard": true,
+            "offset": 800,
+            "slots": "10",
+            "full": false,
+            "step": 10
+          },
+          "deck_sha256": "dea61aea72b6d9e5643fb41b8d34c426baea82e2da4f53b201078033072105fa",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.902,
+                "end_ps": 32647.952,
+                "width_ps": 847.05
+              },
+              {
+                "start_ps": 31800.904,
+                "end_ps": 32647.951,
+                "width_ps": 847.047
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32305.439,
+                "end_ps": 33046.642,
+                "width_ps": 741.203,
+                "rise_ps": 85.728,
+                "fall_ps": 43.741,
+                "min_ps": 278.835
+              },
+              {
+                "start_ps": 32305.631,
+                "end_ps": 33046.641,
+                "width_ps": 741.01,
+                "rise_ps": 85.751,
+                "fall_ps": 43.741,
+                "min_ps": 278.866
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32350.633,
+                "end_ps": 33169.752,
+                "width_ps": 819.119,
+                "rise_ps": 84.943,
+                "fall_ps": 43.816,
+                "min_ps": 281.506
+              },
+              {
+                "start_ps": 32350.808,
+                "end_ps": 33169.75,
+                "width_ps": 818.942,
+                "rise_ps": 84.936,
+                "fall_ps": 43.816,
+                "min_ps": 281.497
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 462.144,
+            "cg_setup": 268.329,
+            "cg_hold": 961.939,
+            "g_pulse": 537.445,
+            "recovery": 3439.407,
+            "g_setup": -116.282,
+            "g_hold": 5530.178,
+            "clear_width": 1117.488
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                462.642,
+                194.312
+              ],
+              [
+                5062.641,
+                35.826
+              ],
+              [
+                462.641,
+                194.312
+              ]
+            ],
+            "cg_hold": [
+              [
+                937.358,
+                -24.581
+              ],
+              [
+                5537.358,
+                -182.395
+              ],
+              [
+                937.359,
+                -24.581
+              ]
+            ],
+            "g_setup": [
+              [
+                113.206,
+                227.912
+              ],
+              [
+                495.03,
+                37.666
+              ],
+              [
+                111.707,
+                227.989
+              ]
+            ],
+            "g_hold": [
+              [
+                5504.968,
+                -25.21
+              ],
+              [
+                5888.291,
+                -215.041
+              ]
+            ]
+          },
+          "reads": [
+            "0x0",
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                10368.732
+              ],
+              "fall_ps": [
+                10591.464
+              ],
+              "peak_v": [
+                1.85913
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.312
+              ],
+              "fall_ps": [
+                13599.49
+              ],
+              "peak_v": [
+                1.83841
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000393,
+          "clear_ok": true,
+          "faults": [
+            "g_setup",
+            "selected word"
+          ]
+        },
+        "timer": {
+          "settings": {
+            "slots": "10",
+            "timer": true
+          },
+          "deck_sha256": "289a62a12a3cdc8c5eea314a4cc15310a0ae6142a0e663ebd8c7f24ad20dab45",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31801.165,
+                "end_ps": 32650.224,
+                "width_ps": 849.059
+              },
+              {
+                "start_ps": 31801.165,
+                "end_ps": 32650.224,
+                "width_ps": 849.059
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32306.059,
+                "end_ps": 33049.909,
+                "width_ps": 743.85,
+                "rise_ps": 85.527,
+                "fall_ps": 43.11,
+                "min_ps": 278.566
+              },
+              {
+                "start_ps": 32306.228,
+                "end_ps": 33049.909,
+                "width_ps": 743.681,
+                "rise_ps": 85.507,
+                "fall_ps": 43.11,
+                "min_ps": 278.539
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32339.63,
+                "end_ps": 33164.586,
+                "width_ps": 824.956,
+                "rise_ps": 72.876,
+                "fall_ps": 37.177,
+                "min_ps": 265.463
+              },
+              {
+                "start_ps": 32339.77,
+                "end_ps": 33164.585,
+                "width_ps": 824.815,
+                "rise_ps": 73.365,
+                "fall_ps": 37.179,
+                "min_ps": 266.113
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 465.142,
+            "cg_setup": 1066.579,
+            "cg_hold": 159.771,
+            "g_pulse": 558.702,
+            "recovery": 3443.215,
+            "g_hold": 5537.704,
+            "g_setup": 163.529,
+            "clear_width": 1134.238
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1265.909,
+                199.33
+              ],
+              [
+                5864.533,
+                35.553
+              ],
+              [
+                1265.909,
+                199.33
+              ]
+            ],
+            "cg_hold": [
+              [
+                135.467,
+                -24.304
+              ],
+              [
+                4734.091,
+                -187.496
+              ],
+              [
+                135.467,
+                -24.304
+              ]
+            ],
+            "g_hold": [
+              [
+                5510.341,
+                -27.363
+              ],
+              [
+                5607.219,
+                -216.419
+              ]
+            ],
+            "g_setup": [
+              [
+                491.815,
+                39.875
+              ],
+              [
+                489.658,
+                39.82
+              ],
+              [
+                392.78,
+                229.251
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555",
+            "0xaaaaaaaa"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4359.733
+              ],
+              "fall_ps": [
+                10594.718
+              ],
+              "peak_v": [
+                1.87021
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4359.732,
+                10821.707
+              ],
+              "fall_ps": [
+                4589.333,
+                13709.528
+              ],
+              "peak_v": [
+                1.86588,
+                1.84972
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1475.693
+              ],
+              "fall_ps": [
+                13589.535
+              ],
+              "peak_v": [
+                1.84434
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "timer_shift": {
+          "settings": {
+            "slots": "10",
+            "timer": true,
+            "offset": 200,
+            "full": false
+          },
+          "deck_sha256": "9717ab9253c6b53b7396d67f976a85ccf2c27c429bf58a8fe7aa0f56dd740a0e",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31801.165,
+                "end_ps": 32650.224,
+                "width_ps": 849.059
+              },
+              {
+                "start_ps": 31801.165,
+                "end_ps": 32650.224,
+                "width_ps": 849.059
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32306.051,
+                "end_ps": 33049.918,
+                "width_ps": 743.867,
+                "rise_ps": 85.485,
+                "fall_ps": 43.104,
+                "min_ps": 278.51
+              },
+              {
+                "start_ps": 32306.221,
+                "end_ps": 33049.918,
+                "width_ps": 743.697,
+                "rise_ps": 85.467,
+                "fall_ps": 43.104,
+                "min_ps": 278.486
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32351.027,
+                "end_ps": 33172.866,
+                "width_ps": 821.839,
+                "rise_ps": 84.82,
+                "fall_ps": 43.094,
+                "min_ps": 281.343
+              },
+              {
+                "start_ps": 32351.183,
+                "end_ps": 33172.864,
+                "width_ps": 821.681,
+                "rise_ps": 84.849,
+                "fall_ps": 43.094,
+                "min_ps": 281.381
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 465.211,
+            "cg_setup": 866.587,
+            "cg_hold": 359.765,
+            "g_pulse": 540.3,
+            "recovery": 3442.417,
+            "g_hold": 5527.341,
+            "g_setup": 173.044,
+            "clear_width": 1116.35
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1065.918,
+                199.331
+              ],
+              [
+                5664.542,
+                35.555
+              ],
+              [
+                1065.918,
+                199.331
+              ]
+            ],
+            "cg_hold": [
+              [
+                335.458,
+                -24.307
+              ],
+              [
+                4934.082,
+                -187.497
+              ],
+              [
+                335.458,
+                -24.307
+              ]
+            ],
+            "g_hold": [
+              [
+                5502.079,
+                -25.262
+              ],
+              [
+                5598.851,
+                -215.167
+              ]
+            ],
+            "g_setup": [
+              [
+                500.066,
+                37.798
+              ],
+              [
+                497.919,
+                37.72
+              ],
+              [
+                401.147,
+                228.103
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4373.291
+              ],
+              "fall_ps": [
+                10594.689
+              ],
+              "peak_v": [
+                1.8699
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4373.29,
+                10821.501
+              ],
+              "fall_ps": [
+                4588.642,
+                13720.983
+              ],
+              "peak_v": [
+                1.86341,
+                1.85425
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.151
+              ],
+              "fall_ps": [
+                13599.332
+              ],
+              "peak_v": [
+                1.8376
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "slow_data": {
+          "settings": {
+            "slots": "10",
+            "guard": true,
+            "full": false,
+            "vt_mv": 25
+          },
+          "deck_sha256": "f03d5c17ce2034e7e0ac09b88ab7a589bef543250f811eff0c94c0d54acec939",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31802.953,
+                "end_ps": 32651.76,
+                "width_ps": 848.807
+              },
+              {
+                "start_ps": 31802.957,
+                "end_ps": 32651.758,
+                "width_ps": 848.801
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32326.105,
+                "end_ps": 33061.363,
+                "width_ps": 735.258,
+                "rise_ps": 89.009,
+                "fall_ps": 45.432,
+                "min_ps": 283.227
+              },
+              {
+                "start_ps": 32326.304,
+                "end_ps": 33061.361,
+                "width_ps": 735.057,
+                "rise_ps": 89.007,
+                "fall_ps": 45.432,
+                "min_ps": 283.224
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32336.11,
+                "end_ps": 33160.021,
+                "width_ps": 823.911,
+                "rise_ps": 82.121,
+                "fall_ps": 43.684,
+                "min_ps": 277.755
+              },
+              {
+                "start_ps": 32336.293,
+                "end_ps": 33160.017,
+                "width_ps": 823.724,
+                "rise_ps": 82.143,
+                "fall_ps": 43.685,
+                "min_ps": 277.784
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 451.833,
+            "cg_setup": 1083.355,
+            "cg_hold": 146.618,
+            "g_pulse": 545.94,
+            "recovery": 3429.772,
+            "g_hold": 5579.127,
+            "g_setup": 113.586,
+            "clear_width": 1116.35
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1277.363,
+                194.006
+              ],
+              [
+                5877.361,
+                35.225
+              ],
+              [
+                1277.361,
+                194.006
+              ]
+            ],
+            "cg_hold": [
+              [
+                122.637,
+                -23.981
+              ],
+              [
+                4722.637,
+                -182.056
+              ],
+              [
+                122.639,
+                -23.981
+              ]
+            ],
+            "g_hold": [
+              [
+                5552.989,
+                -26.138
+              ],
+              [
+                5657.762,
+                -215.712
+              ]
+            ],
+            "g_setup": [
+              [
+                449.114,
+                38.629
+              ],
+              [
+                447.007,
+                38.586
+              ],
+              [
+                342.234,
+                228.648
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4358.814
+              ],
+              "fall_ps": [
+                10635.028
+              ],
+              "peak_v": [
+                1.85712
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                4358.814,
+                10869.179
+              ],
+              "fall_ps": [
+                4631.152,
+                13720.983
+              ],
+              "peak_v": [
+                1.86152,
+                1.85425
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.151
+              ],
+              "fall_ps": [
+                13599.332
+              ],
+              "peak_v": [
+                1.8376
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        },
+        "fast_data": {
+          "settings": {
+            "slots": "10",
+            "guard": true,
+            "full": false,
+            "vt_mv": -25
+          },
+          "deck_sha256": "91b51e05ac90ee67f53fcdb94dba7b255cf965143dece82d747722f885ce959e",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31802.953,
+                "end_ps": 32651.758,
+                "width_ps": 848.805
+              },
+              {
+                "start_ps": 31802.957,
+                "end_ps": 32651.761,
+                "width_ps": 848.804
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32290.116,
+                "end_ps": 33041.066,
+                "width_ps": 750.95,
+                "rise_ps": 82.694,
+                "fall_ps": 43.834,
+                "min_ps": 274.774
+              },
+              {
+                "start_ps": 32290.322,
+                "end_ps": 33041.123,
+                "width_ps": 750.801,
+                "rise_ps": 82.683,
+                "fall_ps": 43.931,
+                "min_ps": 274.76
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32371.057,
+                "end_ps": 33189.503,
+                "width_ps": 818.446,
+                "rise_ps": 88.594,
+                "fall_ps": 46.021,
+                "min_ps": 286.361
+              },
+              {
+                "start_ps": 32371.25,
+                "end_ps": 33189.542,
+                "width_ps": 818.292,
+                "rise_ps": 88.633,
+                "fall_ps": 46.013,
+                "min_ps": 286.412
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 476.041,
+            "cg_setup": 1062.771,
+            "cg_hold": 167.391,
+            "g_pulse": 531.88,
+            "recovery": 3460.046,
+            "g_setup": 225.479,
+            "g_hold": 5479.473,
+            "clear_width": 1116.35
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1257.066,
+                194.295
+              ],
+              [
+                5857.123,
+                35.758
+              ],
+              [
+                1257.123,
+                194.278
+              ]
+            ],
+            "cg_hold": [
+              [
+                142.934,
+                -24.548
+              ],
+              [
+                4742.934,
+                -182.376
+              ],
+              [
+                142.877,
+                -24.514
+              ]
+            ],
+            "g_setup": [
+              [
+                453.073,
+                227.042
+              ],
+              [
+                544.704,
+                36.598
+              ],
+              [
+                452.561,
+                227.082
+              ]
+            ],
+            "g_hold": [
+              [
+                5455.335,
+                -24.138
+              ],
+              [
+                5547.478,
+                -214.087
+              ]
+            ]
+          },
+          "reads": [
+            "0x1",
+            "0x2"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4785.993
+              ],
+              "fall_ps": [
+                10565.12
+              ],
+              "peak_v": [
+                1.86074
+              ]
+            },
+            "r1": {
+              "rise_ps": [
+                10787.151
+              ],
+              "fall_ps": [
+                13720.983
+              ],
+              "peak_v": [
+                1.85425
+              ]
+            },
+            "clear_n": {
+              "rise_ps": [
+                1485.151
+              ],
+              "fall_ps": [
+                13599.332
+              ],
+              "peak_v": [
+                1.8376
+              ]
+            }
+          },
+          "inactive_peak_v": 0.0004,
+          "clear_ok": true,
+          "faults": []
+        }
+      }
+    },
+    "ff": {
+      "loads": {
+        "lib_sha256": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+        "root": 1.552,
+        "data": 1.891,
+        "row": 1.825,
+        "reset": 2.462,
+        "commit": 1.822,
+        "inv": 17.739
+      },
+      "models": {
+        "models.spice": "e91e638766ffc2f774cdbc8d635d38a739e93a1bba5b95fcf5aac60847b59823",
+        "hd.spice": "5096e499e6f67ea61b52ffb6981210d2e91abb0f06b11944a0afbbe97a8cf45e",
+        "extra.spice": "08c0e76be86ad286f440471bd1850d1301ba7f45c61ded7c0b883c63767366b5"
+      },
+      "ngspice": "** ngspice-45.2 : Circuit level simulation program",
+      "trials": {
+        "wide": {
+          "settings": {
+            "phase": 16,
+            "width": 850
+          },
+          "deck_sha256": "6b92c63d817da4f8faf6f57e82657e9d405b99d489a09411cd534871bc68e092",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.0,
+                "end_ps": 32650.0,
+                "width_ps": 850.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32117.34,
+                "end_ps": 32912.169,
+                "width_ps": 794.829,
+                "rise_ps": 63.815,
+                "fall_ps": 33.293,
+                "min_ps": 143.895
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32144.986,
+                "end_ps": 32986.399,
+                "width_ps": 841.413,
+                "rise_ps": 56.064,
+                "fall_ps": 28.803,
+                "min_ps": 133.635
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 650.934,
+            "cg_setup": 1014.727,
+            "cg_hold": 288.745,
+            "g_pulse": 707.778,
+            "recovery": 3330.699,
+            "g_setup": 457.821,
+            "clear_width": 1254.534
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1128.169,
+                113.442
+              ]
+            ],
+            "cg_hold": [
+              [
+                271.831,
+                -16.914
+              ]
+            ],
+            "g_setup": [
+              [
+                581.007,
+                123.186
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4315.502
+              ],
+              "fall_ps": [
+                7600.168
+              ],
+              "peak_v": [
+                1.99921
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1406.701
+              ],
+              "fall_ps": [
+                7522.384
+              ],
+              "peak_v": [
+                1.98099
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000323,
+          "clear_ok": true,
+          "faults": []
+        },
+        "nominal": {
+          "settings": {},
+          "deck_sha256": "ac70daf488402632df21249eb5e402d95794767de61570d0043e355839f3d275",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 32100.0,
+                "end_ps": 32800.0,
+                "width_ps": 700.0
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 32418.387,
+                "end_ps": 33062.168,
+                "width_ps": 643.781,
+                "rise_ps": 64.255,
+                "fall_ps": 33.293,
+                "min_ps": 144.591
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 32446.021,
+                "end_ps": 33136.399,
+                "width_ps": 690.378,
+                "rise_ps": 55.959,
+                "fall_ps": 27.76,
+                "min_ps": 133.469
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 499.19,
+            "cg_setup": 1164.726,
+            "cg_hold": 138.746,
+            "g_pulse": 556.909,
+            "recovery": 3480.432,
+            "g_setup": 307.66,
+            "clear_width": 1254.534
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                1278.168,
+                113.442
+              ]
+            ],
+            "cg_hold": [
+              [
+                121.832,
+                -16.914
+              ]
+            ],
+            "g_setup": [
+              [
+                431.002,
+                123.342
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4616.495
+              ],
+              "fall_ps": [
+                7600.168
+              ],
+              "peak_v": [
+                1.99921
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1406.701
+              ],
+              "fall_ps": [
+                7522.384
+              ],
+              "peak_v": [
+                1.98099
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000323,
+          "clear_ok": true,
+          "faults": []
+        },
+        "short": {
+          "settings": {
+            "phase": 116,
+            "width": 100,
+            "data": 270
+          },
+          "deck_sha256": "50194f4a21e2c61d554e612da91df353532f14a851c00d928cad2698dc67b7b6",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31900.0,
+                "end_ps": 32000.0,
+                "width_ps": 100.0
+              }
+            ],
+            "cg": [],
+            "g": []
+          },
+          "checks_ps": {
+            "clear_width": 1254.577
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1406.701
+              ],
+              "fall_ps": [
+                7522.229
+              ],
+              "peak_v": [
+                1.98098
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000324,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g pulse count",
+            "selected word"
+          ]
+        },
+        "generated": {
+          "settings": {
+            "guard": true
+          },
+          "deck_sha256": "5a2b54c488fca6973baf652e3494217a57bb70949e2af7baee3c7a64b3928258",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31515.609,
+                "end_ps": 32061.74,
+                "width_ps": 546.131
+              }
+            ],
+            "cg": [
+              {
+                "start_ps": 31832.153,
+                "end_ps": 32317.236,
+                "width_ps": 485.083,
+                "rise_ps": 64.169,
+                "fall_ps": 33.085,
+                "min_ps": 144.455
+              }
+            ],
+            "g": [
+              {
+                "start_ps": 31859.068,
+                "end_ps": 32391.701,
+                "width_ps": 532.633,
+                "rise_ps": 55.521,
+                "fall_ps": 29.568,
+                "min_ps": 132.779
+              }
+            ]
+          },
+          "checks_ps": {
+            "cg_pulse": 340.628,
+            "cg_setup": 419.763,
+            "cg_hold": 883.733,
+            "g_pulse": 399.854,
+            "recovery": 2736.197,
+            "g_setup": 148.756,
+            "clear_width": 1254.534
+          },
+          "data_ps": {
+            "cg_setup": [
+              [
+                533.236,
+                113.473
+              ]
+            ],
+            "cg_hold": [
+              [
+                866.764,
+                -16.969
+              ]
+            ],
+            "g_setup": [
+              [
+                271.823,
+                123.067
+              ]
+            ]
+          },
+          "reads": [
+            "0x55555555"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [
+                4030.172
+              ],
+              "fall_ps": [
+                7600.168
+              ],
+              "peak_v": [
+                1.99921
+              ]
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                1406.701
+              ],
+              "fall_ps": [
+                7522.384
+              ],
+              "peak_v": [
+                1.98099
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000323,
+          "clear_ok": true,
+          "faults": []
+        }
+      }
+    },
+    "ss": {
+      "loads": {
+        "lib_sha256": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46",
+        "root": 1.251,
+        "data": 1.4120000000000001,
+        "row": 1.3940000000000001,
+        "reset": 1.987,
+        "commit": 1.433,
+        "inv": 15.153
+      },
+      "models": {
+        "models.spice": "d52d1703af08266c4679623d5ac3504904dcab16d6b3b141a654a376fd1389e3",
+        "hd.spice": "6a12a4a2b775d56fc884cb7ccf6645dbe275df3096914022256136f13ddcf170",
+        "extra.spice": "08c0e76be86ad286f440471bd1850d1301ba7f45c61ded7c0b883c63767366b5"
+      },
+      "ngspice": "** ngspice-45.2 : Circuit level simulation program",
+      "trials": {
+        "wide": {
+          "settings": {
+            "phase": 16,
+            "width": 850
+          },
+          "deck_sha256": "95a38874d78fd25d62afc6af7e87eac8a15c9aae3a7ac0dbdd74cd787be277a6",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31800.0,
+                "end_ps": 32650.0,
+                "width_ps": 850.0
+              }
+            ],
+            "cg": [],
+            "g": [
+              {
+                "start_ps": 33893.854,
+                "end_ps": 34561.792,
+                "width_ps": 667.938,
+                "rise_ps": 259.416,
+                "fall_ps": 89.256,
+                "min_ps": 1325.652
+              }
+            ]
+          },
+          "checks_ps": {
+            "g_pulse": -657.714,
+            "recovery": 4340.872,
+            "clear_width": 249.126
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                2055.84
+              ],
+              "fall_ps": [
+                8067.866
+              ],
+              "peak_v": [
+                1.4472
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000304,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g data band",
+            "g_pulse",
+            "selected word"
+          ]
+        },
+        "nominal": {
+          "settings": {},
+          "deck_sha256": "d3538c8170846221933f81e02bafe1083ce7efa5a1cdfd2121adb52277c0e615",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 32100.0,
+                "end_ps": 32800.0,
+                "width_ps": 700.0
+              }
+            ],
+            "cg": [],
+            "g": [
+              {
+                "start_ps": 34178.082,
+                "end_ps": 34620.422,
+                "width_ps": 442.34,
+                "rise_ps": 255.842,
+                "fall_ps": 230.665,
+                "min_ps": 1320.369
+              }
+            ]
+          },
+          "checks_ps": {
+            "g_pulse": -878.029,
+            "recovery": 4477.528,
+            "clear_width": 249.126
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                2055.84
+              ],
+              "fall_ps": [
+                8067.866
+              ],
+              "peak_v": [
+                1.4472
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000304,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g data band",
+            "g pulse count",
+            "g_pulse",
+            "selected word"
+          ]
+        },
+        "short": {
+          "settings": {
+            "phase": 116,
+            "width": 100,
+            "data": 270
+          },
+          "deck_sha256": "75ca205af077fed2719e1d89a2864b2b74f3a749b498f5cc802d3951a97a5ad3",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 31900.0,
+                "end_ps": 32000.0,
+                "width_ps": 100.0
+              }
+            ],
+            "cg": [],
+            "g": []
+          },
+          "checks_ps": {
+            "clear_width": 249.126
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                2055.84
+              ],
+              "fall_ps": [
+                8067.866
+              ],
+              "peak_v": [
+                1.4472
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000304,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g pulse count",
+            "selected word"
+          ]
+        },
+        "generated": {
+          "settings": {
+            "guard": true
+          },
+          "deck_sha256": "d8fb11a3c29f2e948ac0b03f9ae67e9d6490bd9e062b5c0ce4e1a209cc28d6b2",
+          "pulses": {
+            "window": [
+              {
+                "start_ps": 34362.63,
+                "end_ps": 35336.276,
+                "width_ps": 973.646
+              }
+            ],
+            "cg": [],
+            "g": []
+          },
+          "checks_ps": {
+            "clear_width": 249.111
+          },
+          "data_ps": {},
+          "reads": [
+            "0x0"
+          ],
+          "transitions": {
+            "r0": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "r1": {
+              "rise_ps": [],
+              "fall_ps": [],
+              "peak_v": []
+            },
+            "clear_n": {
+              "rise_ps": [
+                2055.84
+              ],
+              "fall_ps": [
+                8067.851
+              ],
+              "peak_v": [
+                1.4472
+              ]
+            }
+          },
+          "inactive_peak_v": 0.000304,
+          "clear_ok": true,
+          "faults": [
+            "cg pulse count",
+            "commit value",
+            "g pulse count",
+            "selected word"
+          ]
+        }
+      }
+    }
+  }
+}

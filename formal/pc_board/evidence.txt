@@ -1,0 +1,24 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+14e087b75543e2942a25f49991f394a07e27146a1223752a6d3b79fd3a8c29e8 surfing/pc_board/core.sv
+18059f8e51470e22442814028776ca4fab358b01fc77676f23b4c8cbeda436bc surfing/state_cut/step.sv
+507b38aab3eb842048d5b199429eb95945b34252e2fd88622c9932f54f063549 formal/pc_only/graphs.sv
+7275cda076ccb837a9a16298d898b52f598a4d124ecab4b0ac9e88008e2a98c6 formal/pc_only/phase.sv
+df21cded7b5f59b6598e7ab16504b0ac91ff0b644283bcac2c109021a4bd78d2 formal/pc_only/settle.sv
+633b979cb6f293dd0796e1acdd95c924cb56458bbbad4e36e476a80130254c98 formal/pc_only/windows.py
+000232964e963f21540026cabc96222eda2210f80cbcbccda2f2fdeebc11ebcb formal/pc_board/slot.sv
+e17078dda287c65ea7e770ae59e38a110b87eab4b5e5ad4286098a21bc5781fb formal/pc_board/prove.py
+282dbdf2ed3c6f603b5f43eb2a1406dbff4fedadac6c442c8115f712a0a0d925 formal/pc_board/rules.sv
+PASS core 30 global PC flops and 1458 local latch bits
+PASS rules
+PASS settle
+PASS slot
+PASS raw 30 global PC flops and 1458 local latch bits
+PASS detected raw
+PASS waw 30 global PC flops and 1458 local latch bits
+PASS detected waw
+PASS release 30 global PC flops and 1458 local latch bits
+PASS detected release
+PASS store 30 global PC flops and 1458 local latch bits
+PASS detected store
+PASS fault 30 global PC flops and 1458 local latch bits
+PASS detected fault

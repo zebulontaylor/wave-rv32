@@ -1,0 +1,1606 @@
+{
+  "sources": {
+    "surfing/pc_only/core.sv": "0a93a351f4f8a4ce9636a341e606f1cf74a4b816ffc5cae537c189a5c6656c42",
+    "timing/surf/screen.py": "0a0a3ed9f272ff9b765ab0686e801bc439f324392708432b825b0a9a4789e6d9",
+    "timing/pc_only/audit.py": "cee279856156ad55a904fcaacbc230529a910c54376b0d9aaebac6aabb2716c4",
+    "timing/pc_only/bind.py": "8426d0322a903eab67c5fbc7cfed847582f490fed0c2d7b76df9c1fec31bada8",
+    "timing/pc_only/map.py": "9870e311eb0e4814fd8e6e1ec7edd9a72af21d7c68ad179f5dac07e0458eb14d",
+    "timing/pc_only/transfer.py": "f6d46a35d02271a5d39592af591ec67fa6b85b7317b0c492d5ded26ae1bbc59c",
+    "timing/pc_only/waveforms.py": "8268ed1ef186e1a6a6e3e6ddeda539af50700ddd2d7873bfe0c3403f443312aa",
+    "timing/pc_only/latches.v": "56d7c38d35c6390bf1e28dd06b94e14f200ef4cc9a76e137ce2ef6f633faa67c",
+    "timing/pc_only/cells.sv": "e37c411045704c79261708c4fa9a9b42a4c8382394c19752ffd912186fe90486"
+  },
+  "libraries": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+  },
+  "clock_sha256": "7038b8b1ec173036f213e82682b4e2ba049ee4a531a90d19dde501bf7cc3da54",
+  "mapped_sha256": "4f1444be84eed977537eced6f7ad81bac070b27f65c0155d0a9d6bba1fcda536",
+  "area_um2": 22370.2048,
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "sta": "2.7.0",
+  "transfer_proof": true,
+  "corners": {
+    "tt_025C_1v80": {
+      "audit": {
+        "storage": {
+          "execute_pc": {
+            "bits": 30,
+            "cell": "dfxtp_1",
+            "drivers": {
+              "CLK": [
+                "clk"
+              ],
+              "D": [
+                "accepted",
+                "done",
+                "effects",
+                "execute_pc",
+                "reset"
+              ]
+            }
+          },
+          "execute_regs": {
+            "bits": 992,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "commit_data"
+              ],
+              "GATE": [
+                "accepted",
+                "effects",
+                "write_window"
+              ],
+              "RESET_B": [
+                "reset"
+              ]
+            }
+          },
+          "commit_insn": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "imem_rdata"
+              ],
+              "GATE": [
+                "done",
+                "imem_valid",
+                "offer",
+                "reset",
+                "stall"
+              ]
+            }
+          },
+          "effects": {
+            "bits": 134,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "execute_one"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ]
+            }
+          },
+          "commit_data": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "writeback_one"
+              ],
+              "GATE": [
+                "accepted",
+                "reset",
+                "write_window"
+              ]
+            }
+          },
+          "armed": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "done",
+                "imem_valid",
+                "stall"
+              ],
+              "GATE": [
+                "offer"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "accepted": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "dmem_ready",
+                "done",
+                "effects",
+                "reset",
+                "stall"
+              ],
+              "GATE": [
+                "decide"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "done": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "1"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ],
+              "RESET_B": [
+                "accepted",
+                "ack",
+                "reset"
+              ]
+            }
+          }
+        },
+        "total": 1223,
+        "direct_clock_sinks": 30,
+        "pin_load_ff": {
+          "clk": 53.82,
+          "reset": 72.251,
+          "ack": 2.352,
+          "drop": 2.353,
+          "offer": 3.272,
+          "send": 1.52,
+          "receive": 1.556,
+          "decide": 1.752,
+          "return_word": 1.556,
+          "write_window": 1.496,
+          "row_gate": 56.064,
+          "data_column": 55.521
+        },
+        "combinational_cells": 255
+      },
+      "delays": {
+        "commit_insn": {
+          "rise": 349.111,
+          "rise_slew": 103.86,
+          "fall": 353.004,
+          "fall_slew": 52.83
+        },
+        "effects": {
+          "rise": 544.468,
+          "rise_slew": 263.77,
+          "fall": 479.932,
+          "fall_slew": 131.316
+        },
+        "done": {
+          "rise": 253.262,
+          "rise_slew": 170.601,
+          "fall": 251.124,
+          "fall_slew": 84.317
+        },
+        "commit_data": {
+          "rise": 545.084,
+          "rise_slew": 104.403,
+          "fall": 497.625,
+          "fall_slew": 52.831
+        },
+        "execute_regs": {
+          "rise": 633.828,
+          "rise_slew": 104.275,
+          "fall": 648.054,
+          "fall_slew": 52.696
+        },
+        "execute_launch": {
+          "rise": 223.069,
+          "rise_slew": 132.847,
+          "fall": 225.413,
+          "fall_slew": 73.496
+        },
+        "writeback_launch": {
+          "rise": 183.546,
+          "rise_slew": 80.482,
+          "fall": 214.856,
+          "fall_slew": 48.38
+        },
+        "response": {
+          "min": 162.772,
+          "max": 193.369
+        },
+        "fetch": {
+          "min": 373.504,
+          "max": 430.124
+        },
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0
+        }
+      },
+      "nominal": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11700,
+            700
+          ],
+          "write_window": [
+            32100,
+            700
+          ],
+          "imem": [
+            3000,
+            4200
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            30700
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30900,
+            32400
+          ]
+        },
+        "primary_ps": [
+          11607.069,
+          13007.069
+        ],
+        "return_ps": [
+          31967.546,
+          33367.546
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            32733.828,
+            33448.054
+          ],
+          "commit_insn": [
+            3849.111,
+            4553.004
+          ],
+          "effects": [
+            12244.468,
+            12879.932
+          ],
+          "commit_data": [
+            32645.084,
+            33297.625
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            11953.262,
+            12651.124
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 829,
+            "hold": -333
+          },
+          "arm": {
+            "setup": 275,
+            "hold": 43
+          },
+          "receive": {
+            "setup": 617,
+            "hold": 119
+          },
+          "commit": {
+            "setup": 657,
+            "hold": 90
+          },
+          "row": {
+            "setup": -9,
+            "hold": 39685
+          },
+          "feedback": {
+            "setup": 39065,
+            "hold": 678
+          },
+          "target": {
+            "setup": 27056,
+            "hold": 12703
+          },
+          "grant": {
+            "setup": 8843,
+            "hold": 30624
+          },
+          "decision": {
+            "setup": 648,
+            "hold": 112
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 90,
+          "after": -53
+        },
+        "fetch_budget_ps": 2569,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": 118
+      },
+      "trial": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11500,
+            700
+          ],
+          "write_window": [
+            31800,
+            850
+          ],
+          "imem": [
+            3000,
+            4800
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            31200
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30500,
+            32800
+          ],
+          "control": [
+            2900,
+            4800
+          ]
+        },
+        "primary_ps": [
+          11607.069,
+          13007.069
+        ],
+        "return_ps": [
+          31967.546,
+          33367.546
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            32433.828,
+            33298.054
+          ],
+          "commit_insn": [
+            3849.111,
+            4553.004
+          ],
+          "effects": [
+            12044.468,
+            12679.932
+          ],
+          "commit_data": [
+            32345.084,
+            33147.625
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            11753.262,
+            12451.124
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 829,
+            "hold": 267
+          },
+          "arm": {
+            "setup": 375,
+            "hold": 643
+          },
+          "receive": {
+            "setup": 417,
+            "hold": 319
+          },
+          "commit": {
+            "setup": 357,
+            "hold": 240
+          },
+          "row": {
+            "setup": 141,
+            "hold": 39535
+          },
+          "feedback": {
+            "setup": 39065,
+            "hold": 678
+          },
+          "target": {
+            "setup": 27256,
+            "hold": 12503
+          },
+          "grant": {
+            "setup": 8843,
+            "hold": 30624
+          },
+          "decision": {
+            "setup": 648,
+            "hold": 612
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 490,
+          "after": 347
+        },
+        "fetch_budget_ps": 2569,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": 118
+      },
+      "measured_delays": {
+        "commit_insn": {
+          "rise": 340.701,
+          "rise_slew": 103.86,
+          "fall": 326.484,
+          "fall_slew": 52.83
+        },
+        "effects": {
+          "rise": 537.765,
+          "rise_slew": 263.77,
+          "fall": 452.711,
+          "fall_slew": 131.316
+        },
+        "done": {
+          "rise": 246.568,
+          "rise_slew": 170.564,
+          "fall": 223.903,
+          "fall_slew": 84.317
+        },
+        "commit_data": {
+          "rise": 530.262,
+          "rise_slew": 104.403,
+          "fall": 466.312,
+          "fall_slew": 52.831
+        },
+        "execute_regs": {
+          "rise": 619.006,
+          "rise_slew": 104.275,
+          "fall": 616.741,
+          "fall_slew": 52.696
+        },
+        "execute_launch": {
+          "rise": 214.648,
+          "rise_slew": 132.847,
+          "fall": 198.546,
+          "fall_slew": 73.496
+        },
+        "writeback_launch": {
+          "rise": 176.646,
+          "rise_slew": 80.483,
+          "fall": 187.999,
+          "fall_slew": 48.38
+        },
+        "response": {
+          "min": 162.772,
+          "max": 193.369
+        },
+        "fetch": {
+          "min": 358.694,
+          "max": 415.181
+        },
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0
+        }
+      },
+      "measured": {
+        "inputs": {
+          "offer": [
+            3499.255,
+            699.925
+          ],
+          "receive": [
+            11498.665,
+            699.572
+          ],
+          "write_window": [
+            31801.18,
+            849.059
+          ],
+          "imem": [
+            3000,
+            4800
+          ],
+          "decide": [
+            30000.265,
+            699.309
+          ],
+          "ready": [
+            29000,
+            31200
+          ],
+          "send": [
+            4999.429,
+            1399.954
+          ],
+          "return_word": [
+            31000.015,
+            1401.376
+          ],
+          "response": [
+            30500,
+            32800
+          ],
+          "control": [
+            2900,
+            4800
+          ],
+          "ack": [
+            999.304,
+            699.464
+          ],
+          "drop": [
+            1999.109,
+            699.888
+          ]
+        },
+        "primary_ps": [
+          11598.077,
+          12981.929
+        ],
+        "return_ps": [
+          31960.661,
+          33360.661
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            32420.186,
+            33266.98
+          ],
+          "commit_insn": [
+            3839.956,
+            4525.664
+          ],
+          "effects": [
+            12036.43,
+            12650.948
+          ],
+          "commit_data": [
+            32331.442,
+            33116.551
+          ],
+          "armed": [
+            3499.255,
+            4199.18
+          ],
+          "accepted": [
+            30000.265,
+            30699.574
+          ],
+          "done": [
+            11745.233,
+            12422.14
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 819,
+            "hold": 294
+          },
+          "arm": {
+            "setup": 374,
+            "hold": 665
+          },
+          "receive": {
+            "setup": 418,
+            "hold": 323
+          },
+          "commit": {
+            "setup": 350,
+            "hold": 264
+          },
+          "row": {
+            "setup": 123,
+            "hold": 39552
+          },
+          "feedback": {
+            "setup": 39070,
+            "hold": 668
+          },
+          "target": {
+            "setup": 27254,
+            "hold": 12500
+          },
+          "grant": {
+            "setup": 8843,
+            "hold": 30620
+          },
+          "decision": {
+            "setup": 648,
+            "hold": 634
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 483,
+          "after": 373
+        },
+        "fetch_budget_ps": 2584,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": 97
+      }
+    },
+    "ff_n40C_1v95": {
+      "audit": {
+        "storage": {
+          "execute_pc": {
+            "bits": 30,
+            "cell": "dfxtp_1",
+            "drivers": {
+              "CLK": [
+                "clk"
+              ],
+              "D": [
+                "accepted",
+                "done",
+                "effects",
+                "execute_pc",
+                "reset"
+              ]
+            }
+          },
+          "execute_regs": {
+            "bits": 992,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "commit_data"
+              ],
+              "GATE": [
+                "accepted",
+                "effects",
+                "write_window"
+              ],
+              "RESET_B": [
+                "reset"
+              ]
+            }
+          },
+          "commit_insn": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "imem_rdata"
+              ],
+              "GATE": [
+                "done",
+                "imem_valid",
+                "offer",
+                "reset",
+                "stall"
+              ]
+            }
+          },
+          "effects": {
+            "bits": 134,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "execute_one"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ]
+            }
+          },
+          "commit_data": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "writeback_one"
+              ],
+              "GATE": [
+                "accepted",
+                "reset",
+                "write_window"
+              ]
+            }
+          },
+          "armed": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "done",
+                "imem_valid",
+                "stall"
+              ],
+              "GATE": [
+                "offer"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "accepted": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "dmem_ready",
+                "done",
+                "effects",
+                "reset",
+                "stall"
+              ],
+              "GATE": [
+                "decide"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "done": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "1"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ],
+              "RESET_B": [
+                "accepted",
+                "ack",
+                "reset"
+              ]
+            }
+          }
+        },
+        "total": 1223,
+        "direct_clock_sinks": 30,
+        "pin_load_ff": {
+          "clk": 55.74,
+          "reset": 73.321,
+          "ack": 2.361,
+          "drop": 2.361,
+          "offer": 3.424,
+          "send": 1.599,
+          "receive": 1.656,
+          "decide": 1.825,
+          "return_word": 1.656,
+          "write_window": 1.588,
+          "row_gate": 58.4,
+          "data_column": 58.621
+        },
+        "combinational_cells": 255
+      },
+      "delays": {
+        "commit_insn": {
+          "rise": 233.189,
+          "rise_slew": 81.276,
+          "fall": 244.009,
+          "fall_slew": 40.207
+        },
+        "effects": {
+          "rise": 376.628,
+          "rise_slew": 215.933,
+          "fall": 340.255,
+          "fall_slew": 107.751
+        },
+        "done": {
+          "rise": 169.13,
+          "rise_slew": 129.504,
+          "fall": 176.17,
+          "fall_slew": 59.357
+        },
+        "commit_data": {
+          "rise": 358.757,
+          "rise_slew": 81.646,
+          "fall": 337.227,
+          "fall_slew": 40.205
+        },
+        "execute_regs": {
+          "rise": 427.788,
+          "rise_slew": 81.643,
+          "fall": 440.491,
+          "fall_slew": 40.151
+        },
+        "execute_launch": {
+          "rise": 147.887,
+          "rise_slew": 98.902,
+          "fall": 158.375,
+          "fall_slew": 51.386
+        },
+        "writeback_launch": {
+          "rise": 116.611,
+          "rise_slew": 58.594,
+          "fall": 150.089,
+          "fall_slew": 34.052
+        },
+        "response": {
+          "min": 107.205,
+          "max": 138.331
+        },
+        "fetch": {
+          "min": 246.451,
+          "max": 285.017
+        },
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0
+        }
+      },
+      "nominal": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11700,
+            700
+          ],
+          "write_window": [
+            32100,
+            700
+          ],
+          "imem": [
+            3000,
+            4200
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            30700
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30900,
+            32400
+          ]
+        },
+        "primary_ps": [
+          11531.887,
+          12931.887
+        ],
+        "return_ps": [
+          31900.611,
+          33300.611
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            32527.788,
+            33240.491
+          ],
+          "commit_insn": [
+            3733.189,
+            4444.009
+          ],
+          "effects": [
+            12076.628,
+            12740.255
+          ],
+          "commit_data": [
+            32458.757,
+            33137.227
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            11869.13,
+            12576.17
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 713,
+            "hold": -235
+          },
+          "arm": {
+            "setup": 330,
+            "hold": 14
+          },
+          "receive": {
+            "setup": 524,
+            "hold": 183
+          },
+          "commit": {
+            "setup": 538,
+            "hold": 172
+          },
+          "row": {
+            "setup": 277,
+            "hold": 39527
+          },
+          "feedback": {
+            "setup": 39425,
+            "hold": 429
+          },
+          "target": {
+            "setup": 27519,
+            "hold": 12342
+          },
+          "grant": {
+            "setup": 9277,
+            "hold": 30405
+          },
+          "decision": {
+            "setup": 766,
+            "hold": 56
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 78,
+          "after": -43
+        },
+        "fetch_budget_ps": 2714,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": 279
+      },
+      "trial": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11500,
+            700
+          ],
+          "write_window": [
+            31800,
+            850
+          ],
+          "imem": [
+            3000,
+            4800
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            31200
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30500,
+            32800
+          ],
+          "control": [
+            2900,
+            4800
+          ]
+        },
+        "primary_ps": [
+          11531.887,
+          12931.887
+        ],
+        "return_ps": [
+          31900.611,
+          33300.611
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            32227.788,
+            33090.491
+          ],
+          "commit_insn": [
+            3733.189,
+            4444.009
+          ],
+          "effects": [
+            11876.628,
+            12540.255
+          ],
+          "commit_data": [
+            32158.757,
+            32987.227
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            11669.13,
+            12376.17
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 713,
+            "hold": 365
+          },
+          "arm": {
+            "setup": 430,
+            "hold": 614
+          },
+          "receive": {
+            "setup": 324,
+            "hold": 383
+          },
+          "commit": {
+            "setup": 238,
+            "hold": 322
+          },
+          "row": {
+            "setup": 427,
+            "hold": 39377
+          },
+          "feedback": {
+            "setup": 39425,
+            "hold": 429
+          },
+          "target": {
+            "setup": 27719,
+            "hold": 12142
+          },
+          "grant": {
+            "setup": 9277,
+            "hold": 30405
+          },
+          "decision": {
+            "setup": 766,
+            "hold": 556
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 478,
+          "after": 357
+        },
+        "fetch_budget_ps": 2714,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": 279
+      }
+    },
+    "ss_n40C_1v40": {
+      "audit": {
+        "storage": {
+          "execute_pc": {
+            "bits": 30,
+            "cell": "dfxtp_1",
+            "drivers": {
+              "CLK": [
+                "clk"
+              ],
+              "D": [
+                "accepted",
+                "done",
+                "effects",
+                "execute_pc",
+                "reset"
+              ]
+            }
+          },
+          "execute_regs": {
+            "bits": 992,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "commit_data"
+              ],
+              "GATE": [
+                "accepted",
+                "effects",
+                "write_window"
+              ],
+              "RESET_B": [
+                "reset"
+              ]
+            }
+          },
+          "commit_insn": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "imem_rdata"
+              ],
+              "GATE": [
+                "done",
+                "imem_valid",
+                "offer",
+                "reset",
+                "stall"
+              ]
+            }
+          },
+          "effects": {
+            "bits": 134,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "execute_one"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ]
+            }
+          },
+          "commit_data": {
+            "bits": 32,
+            "cell": "dlxtp_1",
+            "drivers": {
+              "D": [
+                "writeback_one"
+              ],
+              "GATE": [
+                "accepted",
+                "reset",
+                "write_window"
+              ]
+            }
+          },
+          "armed": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "done",
+                "imem_valid",
+                "stall"
+              ],
+              "GATE": [
+                "offer"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "accepted": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "dmem_ready",
+                "done",
+                "effects",
+                "reset",
+                "stall"
+              ],
+              "GATE": [
+                "decide"
+              ],
+              "RESET_B": [
+                "drop",
+                "reset"
+              ]
+            }
+          },
+          "done": {
+            "bits": 1,
+            "cell": "dlrtp_1",
+            "drivers": {
+              "D": [
+                "1"
+              ],
+              "GATE": [
+                "armed",
+                "receive",
+                "reset"
+              ],
+              "RESET_B": [
+                "accepted",
+                "ack",
+                "reset"
+              ]
+            }
+          }
+        },
+        "total": 1223,
+        "direct_clock_sinks": 30,
+        "pin_load_ff": {
+          "clk": 43.89,
+          "reset": 60.871,
+          "ack": 2.077,
+          "drop": 2.082,
+          "offer": 2.717,
+          "send": 1.323,
+          "receive": 1.322,
+          "decide": 1.394,
+          "return_word": 1.322,
+          "write_window": 1.256,
+          "row_gate": 44.608,
+          "data_column": 43.772
+        },
+        "combinational_cells": 255
+      },
+      "delays": {
+        "commit_insn": {
+          "rise": 1050.906,
+          "rise_slew": 351.185,
+          "fall": 1193.803,
+          "fall_slew": 106.185
+        },
+        "effects": {
+          "rise": 1705.852,
+          "rise_slew": 812.554,
+          "fall": 1477.161,
+          "fall_slew": 195.023
+        },
+        "done": {
+          "rise": 707.151,
+          "rise_slew": 474.121,
+          "fall": 821.646,
+          "fall_slew": 172.954
+        },
+        "commit_data": {
+          "rise": 1931.114,
+          "rise_slew": 351.839,
+          "fall": 1658.589,
+          "fall_slew": 106.436
+        },
+        "execute_regs": {
+          "rise": 2079.932,
+          "rise_slew": 335.578,
+          "fall": 2213.55,
+          "fall_slew": 106.339
+        },
+        "execute_launch": {
+          "rise": 652.953,
+          "rise_slew": 423.536,
+          "fall": 755.365,
+          "fall_slew": 172.373
+        },
+        "writeback_launch": {
+          "rise": 529.421,
+          "rise_slew": 243.73,
+          "fall": 755.8,
+          "fall_slew": 120.312
+        },
+        "response": {
+          "min": 486.632,
+          "max": 621.48
+        },
+        "fetch": {
+          "min": 1112.071,
+          "max": 1641.564
+        },
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0
+        }
+      },
+      "nominal": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11700,
+            700
+          ],
+          "write_window": [
+            32100,
+            700
+          ],
+          "imem": [
+            3000,
+            4200
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            30700
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30900,
+            32400
+          ]
+        },
+        "primary_ps": [
+          12036.953,
+          13436.953
+        ],
+        "return_ps": [
+          32313.421,
+          33713.421
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            34179.932,
+            35013.55
+          ],
+          "commit_insn": [
+            4550.906,
+            5393.803
+          ],
+          "effects": [
+            13405.852,
+            13877.161
+          ],
+          "commit_data": [
+            34031.114,
+            34458.589
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            12407.151,
+            13221.646
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 1530,
+            "hold": -1180
+          },
+          "arm": {
+            "setup": -952,
+            "hold": 84
+          },
+          "receive": {
+            "setup": 1348,
+            "hold": -476
+          },
+          "commit": {
+            "setup": 1697,
+            "hold": -732
+          },
+          "row": {
+            "setup": -2519,
+            "hold": 40629
+          },
+          "feedback": {
+            "setup": 35880,
+            "hold": 2632
+          },
+          "target": {
+            "setup": 23106,
+            "hold": 15396
+          },
+          "grant": {
+            "setup": 4744,
+            "hold": 31954
+          },
+          "decision": {
+            "setup": -38,
+            "hold": 381
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 7,
+          "after": -270
+        },
+        "fetch_budget_ps": 1358,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": -1598
+      },
+      "trial": {
+        "inputs": {
+          "offer": [
+            3500,
+            700
+          ],
+          "receive": [
+            11500,
+            700
+          ],
+          "write_window": [
+            31800,
+            850
+          ],
+          "imem": [
+            3000,
+            4800
+          ],
+          "decide": [
+            30000,
+            700
+          ],
+          "ready": [
+            29000,
+            31200
+          ],
+          "send": [
+            5000,
+            1400
+          ],
+          "return_word": [
+            31000,
+            1400
+          ],
+          "response": [
+            30500,
+            32800
+          ],
+          "control": [
+            2900,
+            4800
+          ]
+        },
+        "primary_ps": [
+          12036.953,
+          13436.953
+        ],
+        "return_ps": [
+          32313.421,
+          33713.421
+        ],
+        "gates_ps": {
+          "execute_regs": [
+            33879.932,
+            34863.55
+          ],
+          "commit_insn": [
+            4550.906,
+            5393.803
+          ],
+          "effects": [
+            13205.852,
+            13677.161
+          ],
+          "commit_data": [
+            33731.114,
+            34308.589
+          ],
+          "armed": [
+            3500,
+            4200
+          ],
+          "accepted": [
+            30000,
+            30700
+          ],
+          "done": [
+            12207.151,
+            13021.646
+          ]
+        },
+        "slack_ps": {
+          "instruction": {
+            "setup": 1530,
+            "hold": -580
+          },
+          "arm": {
+            "setup": -852,
+            "hold": 684
+          },
+          "receive": {
+            "setup": 1148,
+            "hold": -276
+          },
+          "commit": {
+            "setup": 1397,
+            "hold": -582
+          },
+          "row": {
+            "setup": -2369,
+            "hold": 40479
+          },
+          "feedback": {
+            "setup": 35880,
+            "hold": 2632
+          },
+          "target": {
+            "setup": 23306,
+            "hold": 15196
+          },
+          "grant": {
+            "setup": 4744,
+            "hold": 31954
+          },
+          "decision": {
+            "setup": -38,
+            "hold": 881
+          }
+        },
+        "response_window_margin_ps": {
+          "before": 407,
+          "after": 130
+        },
+        "fetch_budget_ps": 1358,
+        "pulse_pin": "_259_/GATE",
+        "pulse_margin_ps": -1598
+      }
+    }
+  }
+}

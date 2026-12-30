@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "bubbles": 3101,
+    "cancellations": 77,
+    "faults": 24,
+    "holds": 4051,
+    "issues": 4860,
+    "loads": 565,
+    "memory_holds": 2101,
+    "programs": 87,
+    "redirects": 188,
+    "retires": 4798,
+    "rf_writes": 3606,
+    "slots": 12027,
+    "stores": 432
+  },
+  "graph": {
+    "counts": {
+      "sand": 8939,
+      "sbuf": 24473,
+      "smaj": 46,
+      "sxor": 253
+    },
+    "graphs": [
+      "41d81060d4022c41a51be6eef77abe18a896d74c94e385bfb788fcc8149caa18",
+      "f87184674801201d09d5e4111b56a0013da8bc3494d8ce016a46b4a62ae8151c"
+    ],
+    "models": {
+      "pc_only_graph.sv": "92d15f06bee676c5355e148f9a3816c7c4f7d5d69076658123d9beb58f2b94ee",
+      "pc_only_pulses.sv": "549e4ec69d4901737ed85962afae1ec03225cdf9b22ed5b6812beb170b06e444"
+    },
+    "windows_ps": {
+      "receive": [
+        11500,
+        12200
+      ],
+      "write_window": [
+        31800,
+        32650
+      ]
+    }
+  },
+  "image_sha256": "9d194580489912450a5c4f1e7540a237c5f1c038ad191ba30f31c3444ec713d9",
+  "log_sha256": "bc9f057940cbd38845a210c2882faee2a8dbeb06242090856c073563790749ed",
+  "runs": {
+    "wave-rv32-pc-only-tt": "run.IQOXdHxL",
+    "wave-rv32-pc-only-tt-pulses": "run.lFHwrxJK"
+  },
+  "sources": {
+    "surfing/pc_only/bench/run.py": "f3aeaf4cd44320672bb4e5ff57aa2d740adfc2730420a177807dbf3bf935730d",
+    "surfing/pc_only/bench/rv32_pc_only_tb.sv": "bdad64da65a9e9f22bed6b248a39ccd8379af086b58dfec75bc6f9d65e7fa9ce",
+    "surfing/pc_only/compile.py": "aee68c33a6391200b5c948628d2afebdf09913154b3513806fdf5418181fea39",
+    "surfing/pc_only/core.sv": "0a93a351f4f8a4ce9636a341e606f1cf74a4b816ffc5cae537c189a5c6656c42",
+    "surfing/pc_only/model.sv": "6319e366cf4830e8bd39e38d667aaa25ea7034570c1643ac0efbbf293bcfec9f",
+    "surfing/pc_only/stress/phases.py": "836723182766cac3c868f11544fda7e7736f39114971d70a6f987e609d7cc011",
+    "surfing/pc_only/trial.py": "138db85b3a2ec4764a7702cb09279679a67bfc097b0abc36010e657ad1e7814a",
+    "tb/rv32_surf.py": "7f65cce258b4c0cf0ce2afcad0f9bf85b6d9bb9501791521f2ecd29db8325c8d",
+    "tb/rv32_surf_programs.py": "0c6b413c33bdb05be5a2babb06fe239db2b749b7b3a0fc9840b5c85d7a209595",
+    "tb/rv32_tb.sv": "154fff5156c78b8977bbd60a7ce34c008929c796c792e51063130835fd8f5524"
+  }
+}

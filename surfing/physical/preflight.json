@@ -1,0 +1,85 @@
+{
+  "bank_counts": {
+    "capture": 8,
+    "launch": 9,
+    "spine": 3
+  },
+  "cell_area_um2": 40367.4656,
+  "counts": {
+    "inv_055": 12,
+    "inv_070": 12,
+    "inv_080": 6,
+    "inv_095": 6,
+    "inv_115": 84,
+    "inv_230": 51,
+    "inv_240": 170,
+    "sand": 28,
+    "sbuf": 925,
+    "sky130_fd_sc_hd__bufinv_16": 65,
+    "sky130_fd_sc_hd__clkbuf_4": 20,
+    "sky130_fd_sc_hd__clkinv_2": 16,
+    "sky130_fd_sc_hd__clkinv_4": 87,
+    "sky130_fd_sc_hd__dfxtp_1": 32,
+    "sky130_fd_sc_hd__dlxtn_1": 65,
+    "smaj": 76,
+    "surf_rx": 32,
+    "surf_tap_240": 48,
+    "surf_tx": 65,
+    "sxor": 32,
+    "sxor3": 32
+  },
+  "depth": 15,
+  "design": "rv32_surf_operation_reg",
+  "die_um": [
+    277.0,
+    315.08
+  ],
+  "hd_rows": [
+    10,
+    2
+  ],
+  "occupied_um2": {
+    "boundary": 4560.624,
+    "io": 3721.0688,
+    "logic": 27038.432,
+    "timing": 5047.3408
+  },
+  "physical_cells": 1864,
+  "placed_core_area_um2": 75402.3168,
+  "ports": 99,
+  "profile": "folded",
+  "rows": 60,
+  "sha256": {
+    "alternate.lef": "667734e78e21c715287ecee7947e31e6e6216fd0a8900a8ff7e80cdd8ca288f7",
+    "cells.lef": "63ceeffd0a8cbd0551f1cc63ccdc315b59011b21ea072d168cc4a5ead465f646",
+    "floorplan.tcl": "4ebb1aa18243af899eac28a2dc3e444d225afe10266f7ad0cfc101a831037f2d",
+    "graph.json": "ace8bbe34ea40616072cb6798996ed60227f193968eb1685646ed632579a9da9",
+    "graph.v": "86150060236adb75ba5ad12253774a0e1b4105c3967e392d468223e61986861c",
+    "layout.lef": "667734e78e21c715287ecee7947e31e6e6216fd0a8900a8ff7e80cdd8ca288f7",
+    "logic.lib": "61aa1f55ff2855fd2f92fee0439a911c2bc6aaa01bf7e62f4760b2c2f190932f",
+    "placement.tcl": "44d6c4e6eebf19d84107604de6096307302700e1c0e1b953330bfe3709682e5b",
+    "source.spice": "2a1a0a91b3099b50dfe90e68fe7aa2f44c00af346568abb6b37b18059391ef77",
+    "support.lef": "e4e3a056e5ff40811cbc058c15877d2471beedda610fa341ce8b151462430e09"
+  },
+  "sink_pins": 4908,
+  "sites_per_row": 558,
+  "spines": 3,
+  "unloaded": [
+    "b0_clk18",
+    "b0_unused0",
+    "b0_unused1",
+    "b0_unused2",
+    "b0_unused3",
+    "b1_clk18",
+    "b1_unused0",
+    "b1_unused1",
+    "b1_unused2",
+    "b1_unused3",
+    "b2_clk18",
+    "b2_unused0",
+    "b2_unused1",
+    "b2_unused2",
+    "b2_unused3"
+  ],
+  "utilization": 0.5353611
+}

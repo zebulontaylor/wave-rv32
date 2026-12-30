@@ -1,0 +1,47 @@
+Startpoint: imem_rdata[1] (input port clocked by clk)
+Endpoint: keep_armed (positive level-sensitive latch clocked by arm)
+Path Group: arm
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.100000    0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  2.800000    2.800000 v input external delay
+     4    0.007098    0.100000    0.000000    2.800000 v imem_rdata[1] (in)
+     3    0.006086    0.055648    0.173899    2.973899 v _908_/Y (sky130_fd_sc_hd__nor4bb_1)
+     1    0.002142    0.034842    0.156921    3.130821 v _926_/X (sky130_fd_sc_hd__and3b_1)
+     8    0.015688    0.105754    0.286388    3.417209 v _927_/X (sky130_fd_sc_hd__a211o_1)
+     1    0.002428    0.119004    0.171853    3.589062 ^ _1020_/Y (sky130_fd_sc_hd__a31oi_1)
+     3    0.006556    0.061438    0.088937    3.677999 v _1021_/Y (sky130_fd_sc_hd__nand2_1)
+     1    0.001868    0.030963    0.049430    3.727429 ^ _1022_/Y (sky130_fd_sc_hd__inv_1)
+                      0.030963    0.000000    3.727429 ^ keep_armed/D (sky130_fd_sc_hd__dlrtp_1)
+                                              3.727429   data arrival time
+
+                      0.100000    2.850000    2.850000   clock arm (rise edge)
+                                  0.000000    2.850000   clock network delay (ideal)
+                                 -0.020000    2.830000   clock uncertainty
+                                  0.000000    2.830000   clock reconvergence pessimism
+                                              2.830000 ^ keep_armed/GATE (sky130_fd_sc_hd__dlrtp_1)
+                                  0.242071    3.072071   time borrowed from endpoint
+                                              3.072071   data required time
+---------------------------------------------------------------------------------------------
+                                              3.072071   data required time
+                                             -3.727429   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -0.655358   slack (VIOLATED)
+
+Time Borrowing Information
+------------------------------------------------
+arm pulse width                         0.450000
+library setup time                     -0.207929
+------------------------------------------------
+max time borrow                         0.242071
+------------------------------------------------
+actual time borrow                      0.242071
+open edge uncertainty                  -0.020000
+------------------------------------------------
+time given to startpoint                0.222071
+------------------------------------------------
+
+

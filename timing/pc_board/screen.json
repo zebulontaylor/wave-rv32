@@ -1,0 +1,463 @@
+{
+  "sources": {
+    "surfing/pc_board/core.sv": "14e087b75543e2942a25f49991f394a07e27146a1223752a6d3b79fd3a8c29e8",
+    "timing/pc_board/board.py": "ff5c7540a8d60e4751622609a8b760768bbdb08f77e6cb929702873784a005a5",
+    "timing/pc_board/bind_board.py": "afbe6bd4c70d5cc42077a0f300f4fa2bf3cea5c9fe5aee5c54fc528bc877511f",
+    "timing/pc_board/inspect_paths.py": "01106c64f897034e9baff83df966d575e9c108fb098b301dc09f304f2316ebef",
+    "timing/surf/screen.py": "0a0a3ed9f272ff9b765ab0686e801bc439f324392708432b825b0a9a4789e6d9",
+    "timing/pc_only/map.py": "9870e311eb0e4814fd8e6e1ec7edd9a72af21d7c68ad179f5dac07e0458eb14d",
+    "timing/pc_only/audit.py": "cee279856156ad55a904fcaacbc230529a910c54376b0d9aaebac6aabb2716c4",
+    "timing/pc_only/transfer.py": "f6d46a35d02271a5d39592af591ec67fa6b85b7317b0c492d5ded26ae1bbc59c",
+    "timing/pc_only/waveforms.py": "8268ed1ef186e1a6a6e3e6ddeda539af50700ddd2d7873bfe0c3403f443312aa",
+    "timing/pc_only/cells.sv": "e37c411045704c79261708c4fa9a9b42a4c8382394c19752ffd912186fe90486",
+    "timing/pc_only/latches.v": "56d7c38d35c6390bf1e28dd06b94e14f200ef4cc9a76e137ce2ef6f633faa67c"
+  },
+  "library": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8"
+  },
+  "mapped_sha256": "3b4fa24748463074879f665d68939b17f983152df66ed3b7ae6102a8f5c33a91",
+  "area_um2": 31238.7104,
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "sta": "2.7.0",
+  "transfer_proof": true,
+  "audit": {
+    "storage": {
+      "execute_pc": {
+        "bits": 30,
+        "cell": "dfxtp_1",
+        "drivers": {
+          "CLK": [
+            "clk"
+          ],
+          "D": [
+            "accepted",
+            "armed",
+            "completed",
+            "drop",
+            "effects0",
+            "effects1",
+            "execute_pc",
+            "head",
+            "launch_slot",
+            "reset",
+            "tag0",
+            "tag1"
+          ]
+        }
+      },
+      "execute_regs": {
+        "bits": 992,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "writeback_one"
+          ],
+          "GATE": [
+            "accepted",
+            "effects0",
+            "effects1",
+            "head",
+            "reset",
+            "write_window"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "tag0": {
+        "bits": 62,
+        "cell": "dlxtp_1",
+        "drivers": {
+          "D": [
+            "execute_pc",
+            "imem_rdata"
+          ],
+          "GATE": [
+            "busy",
+            "head",
+            "imem_rdata",
+            "imem_valid",
+            "occupied",
+            "offer",
+            "reset",
+            "stall",
+            "tag0",
+            "tag1"
+          ]
+        }
+      },
+      "tag1": {
+        "bits": 62,
+        "cell": "dlxtp_1",
+        "drivers": {
+          "D": [
+            "execute_pc",
+            "imem_rdata"
+          ],
+          "GATE": [
+            "busy",
+            "head",
+            "imem_rdata",
+            "imem_valid",
+            "occupied",
+            "offer",
+            "reset",
+            "stall",
+            "tag0",
+            "tag1"
+          ]
+        }
+      },
+      "effects0": {
+        "bits": 134,
+        "cell": "dlxtp_1",
+        "drivers": {
+          "D": [
+            "execute_one"
+          ],
+          "GATE": [
+            "pending",
+            "pending_slot",
+            "receive",
+            "reset"
+          ]
+        }
+      },
+      "effects1": {
+        "bits": 134,
+        "cell": "dlxtp_1",
+        "drivers": {
+          "D": [
+            "execute_one"
+          ],
+          "GATE": [
+            "pending",
+            "pending_slot",
+            "receive",
+            "reset"
+          ]
+        }
+      },
+      "occupied": {
+        "bits": 2,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "1"
+          ],
+          "GATE": [
+            "armed",
+            "launch_slot",
+            "reset",
+            "send"
+          ],
+          "RESET_B": [
+            "accepted",
+            "ack",
+            "head",
+            "reset"
+          ]
+        }
+      },
+      "completed": {
+        "bits": 2,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "1"
+          ],
+          "GATE": [
+            "pending",
+            "pending_slot",
+            "receive",
+            "reset"
+          ],
+          "RESET_B": [
+            "accepted",
+            "ack",
+            "head",
+            "reset"
+          ]
+        }
+      },
+      "busy": {
+        "bits": 31,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "1"
+          ],
+          "GATE": [
+            "armed",
+            "launch_slot",
+            "reset",
+            "send",
+            "tag0",
+            "tag1"
+          ],
+          "RESET_B": [
+            "accepted",
+            "ack",
+            "head",
+            "reset",
+            "tag0",
+            "tag1"
+          ]
+        }
+      },
+      "armed": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "busy",
+            "imem_rdata",
+            "imem_valid",
+            "occupied",
+            "stall",
+            "tag0",
+            "tag1"
+          ],
+          "GATE": [
+            "offer"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "launch_slot": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "head",
+            "occupied"
+          ],
+          "GATE": [
+            "offer"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "pending": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "armed"
+          ],
+          "GATE": [
+            "ack"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "pending_slot": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "launch_slot"
+          ],
+          "GATE": [
+            "ack"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "head": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "next_head"
+          ],
+          "GATE": [
+            "drop"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "next_head": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "completed",
+            "dmem_ready",
+            "effects0",
+            "effects1",
+            "head",
+            "reset",
+            "stall"
+          ],
+          "GATE": [
+            "decide"
+          ],
+          "RESET_B": [
+            "reset"
+          ]
+        }
+      },
+      "accepted": {
+        "bits": 1,
+        "cell": "dlrtp_1",
+        "drivers": {
+          "D": [
+            "completed",
+            "dmem_ready",
+            "effects0",
+            "effects1",
+            "head",
+            "reset",
+            "stall"
+          ],
+          "GATE": [
+            "decide"
+          ],
+          "RESET_B": [
+            "drop",
+            "reset"
+          ]
+        }
+      },
+      "commit_data": {
+        "bits": 32,
+        "cell": "dlxtp_1",
+        "drivers": {
+          "D": [
+            "writeback_one"
+          ],
+          "GATE": [
+            "accepted",
+            "reset",
+            "write_window"
+          ]
+        }
+      }
+    },
+    "total": 1488,
+    "direct_clock_sinks": 30,
+    "pin_load_ff": {
+      "clk": 53.82,
+      "reset": 56.654,
+      "ack": 8.245,
+      "drop": 5.597,
+      "offer": 5.806,
+      "send": 2.315,
+      "receive": 2.315,
+      "decide": 3.504,
+      "return_word": 1.556,
+      "write_window": 1.556,
+      "row_gate": 56.064,
+      "data_column": 55.521
+    },
+    "combinational_cells": 918
+  },
+  "schedules": {
+    "overlap": {
+      "inputs_ps": {
+        "period": 5000,
+        "imem": 450,
+        "offer": [
+          500,
+          700
+        ],
+        "send": 850,
+        "drop": [
+          300,
+          420
+        ],
+        "receive": [
+          2400,
+          2750
+        ],
+        "decision": 2940,
+        "write_window": [
+          4250,
+          4670
+        ]
+      },
+      "paths_ps": {
+        "fetch": 528.261,
+        "pc": 2750.236,
+        "admission": 997.774,
+        "start": 372.664,
+        "tag0_open": 875.481,
+        "tag0_close": 345.934,
+        "tag1_open": 921.618,
+        "tag1_close": 347.297,
+        "effects0_open": 795.366,
+        "effects0_close": 402.817,
+        "effects1_open": 875.532,
+        "effects1_close": 406.412,
+        "execute_regs_open": 718.461,
+        "execute_regs_close": 703.612,
+        "arm_slack": -905.358,
+        "pc_slack": 2121.486,
+        "pulse_slack": -181.525,
+        "fetch_budget": -78.261,
+        "imem_2500_admission_arrival": 4026.035
+      },
+      "worst_pulse_pin": "keep_head/GATE",
+      "drive_violations": 0
+    },
+    "service": {
+      "inputs_ps": {
+        "period": 6350,
+        "imem": 2800,
+        "offer": [
+          2850,
+          3300
+        ],
+        "send": 3500,
+        "drop": [
+          700,
+          1150
+        ],
+        "receive": [
+          3700,
+          4150
+        ],
+        "decision": 4300,
+        "write_window": [
+          5800,
+          6250
+        ]
+      },
+      "paths_ps": {
+        "fetch": 528.261,
+        "pc": 2750.236,
+        "admission": 997.774,
+        "start": 372.664,
+        "tag0_open": 875.481,
+        "tag0_close": 345.934,
+        "tag1_open": 921.618,
+        "tag1_close": 347.297,
+        "effects0_open": 795.366,
+        "effects0_close": 402.817,
+        "effects1_open": 875.532,
+        "effects1_close": 406.412,
+        "execute_regs_open": 718.461,
+        "execute_regs_close": 703.612,
+        "arm_slack": -655.358,
+        "pc_slack": 3471.485,
+        "pulse_slack": 148.475,
+        "fetch_budget": 2271.739,
+        "imem_2500_admission_arrival": 4026.035
+      },
+      "worst_pulse_pin": "keep_armed/GATE",
+      "drive_violations": 0
+    }
+  }
+}

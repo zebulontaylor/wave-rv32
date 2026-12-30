@@ -1,0 +1,43 @@
+Startpoint: _393_ (positive level-sensitive latch clocked by commit_data)
+Endpoint: rf.row[0].word[0].latch_cell
+          (positive level-sensitive latch clocked by execute_regs)
+Path Group: execute_regs
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.104403   32.645084   32.645084   clock commit_data (rise edge)
+                                  0.000000   32.645084   clock network delay (ideal)
+                      0.104403    0.000000   32.645084 ^ _393_/GATE (sky130_fd_sc_hd__dlxtp_1)
+     2    0.013337    0.136829    0.393264   33.038349 ^ _393_/Q (sky130_fd_sc_hd__dlxtp_1)
+    31    0.057908    0.103592    0.169223   33.207569 ^ rf.data_column[0].driver/X (sky130_fd_sc_hd__buf_8)
+                      0.103592    0.000000   33.207569 ^ rf.row[0].word[0].latch_cell/D (sky130_fd_sc_hd__dlrtp_1)
+                                             33.207569   data arrival time
+
+                      0.104275   32.733826   32.733826   clock execute_regs (rise edge)
+                                  0.000000   32.733826   clock network delay (ideal)
+                                 -0.020000   32.713829   clock uncertainty
+                                  0.000000   32.713829   clock reconvergence pessimism
+                                             32.713829 ^ rf.row[0].word[0].latch_cell/GATE (sky130_fd_sc_hd__dlrtp_1)
+                                  0.484773   33.198605   time borrowed from endpoint
+                                             33.198605   data required time
+---------------------------------------------------------------------------------------------
+                                             33.198605   data required time
+                                            -33.207569   data arrival time
+---------------------------------------------------------------------------------------------
+                                             -0.008967   slack (VIOLATED)
+
+Time Borrowing Information
+------------------------------------------------
+execute_regs pulse width                0.714227
+library setup time                     -0.229454
+------------------------------------------------
+max time borrow                         0.484773
+------------------------------------------------
+actual time borrow                      0.484773
+open edge uncertainty                  -0.020000
+------------------------------------------------
+time given to startpoint                0.464773
+------------------------------------------------
+
+
