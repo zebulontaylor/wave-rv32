@@ -1,0 +1,18 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+2009d195d506ceb7074939e1a0e6c3f986a092b5f7e64d711e98561461ea8492 rtl/rv32_surf_core.sv
+594a4e7ea5fdce85ac8c2ba0e964908002c119982862eb2548371dd5ca8d463f rtl/rv32_surf_retimed.sv
+59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60 rtl/rv32_surf_exec.sv
+ad35e2eb5e30132d1cbfec15174e84cec267aebc1398bfdaa6ef1bc06c773b2f formal/retimed/miter.sv
+fbc4fa0297d9c22ed3397f09958c1a8d8e54d0b7bf7579b3c963431693fad7a5 formal/retimed/prove.py
+PASS L1 10 proofs
+PASS L1 detected priority
+PASS L1 detected stale-snapshot
+PASS L1 detected fault-shadow
+PASS L1 detected store-data
+PASS L1 detected lost-retirement
+PASS L3 10 proofs
+PASS L3 detected priority
+PASS L3 detected stale-snapshot
+PASS L3 detected fault-shadow
+PASS L3 detected store-data
+PASS L3 detected lost-retirement

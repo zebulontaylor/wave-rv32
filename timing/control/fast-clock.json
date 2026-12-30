@@ -1,0 +1,251 @@
+{
+  "tt": {
+    "paths": {
+      "registers": {
+        "setup_ps": 4257,
+        "hold_ps": 417,
+        "start": "bypass[1].slot[9]",
+        "end": "ctrl_tx[62]"
+      },
+      "redirect": {
+        "setup_ps": 3884,
+        "hold_ps": 477,
+        "start": "bypass[1].slot[9]",
+        "end": "imem_addr[29]"
+      },
+      "wb_feedback": {
+        "setup_ps": 4210,
+        "hold_ps": 572,
+        "start": "commit_rd[2]",
+        "end": "ctrl_tx[62]"
+      },
+      "fetch": {
+        "setup_ps": 464,
+        "hold_ps": 313,
+        "start": "imem_addr[3]",
+        "end": "imem_addr[3]"
+      },
+      "instruction": {
+        "setup_ps": 328,
+        "hold_ps": 137,
+        "start": "imem_rdata[14]",
+        "end": "decoded[66]"
+      },
+      "request": {
+        "setup_ps": 1371,
+        "hold_ps": 636,
+        "start": "logic_rx[0]",
+        "end": "dmem_read"
+      },
+      "response": {
+        "setup_ps": 247,
+        "hold_ps": 131,
+        "start": "dmem_rdata[0]",
+        "end": "commit_data[0]"
+      },
+      "store": {
+        "setup_ps": 1371,
+        "hold_ps": 425,
+        "start": "logic_rx[0]",
+        "end": "dmem_write"
+      },
+      "reset": {
+        "setup_ps": 2537,
+        "hold_ps": 470,
+        "start": "reset",
+        "end": "ctrl_tx[62]"
+      },
+      "launch": {
+        "setup_ps": 3608,
+        "hold_ps": 883,
+        "start": "bypass[1].slot[9]",
+        "end": "macro_tx[62]"
+      },
+      "feedback": {
+        "setup_ps": 2159,
+        "hold_ps": 1633,
+        "start": "capture[1]",
+        "end": "macro_tx[1]"
+      },
+      "data_feedback": {
+        "setup_ps": 2068,
+        "hold_ps": 1634,
+        "start": "capture[2]",
+        "end": "macro_tx[34]"
+      },
+      "tag_feedback": {
+        "setup_ps": 3608,
+        "hold_ps": 1470,
+        "start": "bypass[1].slot[9]",
+        "end": "macro_tx[62]"
+      },
+      "wb_launch": {
+        "setup_ps": 2892,
+        "hold_ps": 1152,
+        "start": "commit_rd[2]",
+        "end": "macro_tx[28]"
+      },
+      "snapshot_launch": {
+        "setup_ps": 1509,
+        "hold_ps": 1144,
+        "start": "src_a.snapshot[1]",
+        "end": "macro_tx[1]"
+      },
+      "issue": {
+        "setup_ps": 3059,
+        "hold_ps": 441,
+        "start": "bypass[1].slot[9]",
+        "end": "bypass[0].slot[0]"
+      },
+      "capture_redirect": {
+        "setup_ps": 3388,
+        "hold_ps": 2106,
+        "start": "capture[1]",
+        "end": "imem_addr[29]"
+      },
+      "capture_wb": {
+        "setup_ps": 1246,
+        "hold_ps": 996,
+        "start": "capture[2]",
+        "end": "commit_data[2]"
+      },
+      "transmitter": {
+        "setup_ps": 107,
+        "hold_ps": 49,
+        "start": "macro_tx[0]",
+        "end": "macro_tx[0]"
+      },
+      "receiver": {
+        "setup_ps": -73,
+        "hold_ps": -200,
+        "start": "macro_stored[0]",
+        "end": "capture[0]"
+      },
+      "rf_read": {
+        "setup_ps": 1635,
+        "hold_ps": 750,
+        "start": "regs[4][4]",
+        "end": "src_b.snapshot[4]"
+      },
+      "ctrl_launch": {
+        "setup_ps": 4257,
+        "hold_ps": 868,
+        "start": "bypass[1].slot[9]",
+        "end": "ctrl_tx[62]"
+      },
+      "ctrl_forward": {
+        "setup_ps": 3761,
+        "hold_ps": 1627,
+        "start": "capture[1]",
+        "end": "ctrl_tx[62]"
+      },
+      "ctrl_pc": {
+        "setup_ps": 1394,
+        "hold_ps": 902,
+        "start": "ctrl_rx[30]",
+        "end": "imem_addr[30]"
+      },
+      "ctrl_to_regs": {
+        "setup_ps": 1394,
+        "hold_ps": 881,
+        "start": "ctrl_rx[30]",
+        "end": "imem_addr[30]"
+      },
+      "ctrl_tag": {
+        "setup_ps": 4257,
+        "hold_ps": 1532,
+        "start": "bypass[1].slot[9]",
+        "end": "ctrl_tx[62]"
+      },
+      "decode": {
+        "setup_ps": 4113,
+        "hold_ps": 439,
+        "start": "decoded[55]",
+        "end": "src_a.snapshot[12]"
+      },
+      "decode_ctrl": {
+        "setup_ps": 3010,
+        "hold_ps": 868,
+        "start": "decoded[55]",
+        "end": "ctrl_tx[52]"
+      },
+      "ctrl_receiver": {
+        "setup_ps": -73,
+        "hold_ps": -200,
+        "start": "ctrl_stored[1]",
+        "end": "ctrl_rx[1]"
+      },
+      "logic_launch": {
+        "setup_ps": 3487,
+        "hold_ps": 952,
+        "start": "bypass[1].slot[9]",
+        "end": "logic_tx[41]"
+      },
+      "logic_to_pc": {
+        "setup_ps": 3368,
+        "hold_ps": 1178,
+        "start": "logic_rx[1]",
+        "end": "imem_addr[29]"
+      },
+      "logic_to_launch": {
+        "setup_ps": 2073,
+        "hold_ps": 1474,
+        "start": "logic_rx[1]",
+        "end": "logic_tx[1]"
+      },
+      "logic_to_scalar": {
+        "setup_ps": 2139,
+        "hold_ps": 1601,
+        "start": "logic_rx[1]",
+        "end": "macro_tx[1]"
+      },
+      "logic_receiver": {
+        "setup_ps": -73,
+        "hold_ps": -200,
+        "start": "logic_stored[0]",
+        "end": "logic_rx[0]"
+      }
+    },
+    "violations": {
+      "max_slew": 0,
+      "max_capacitance": 0,
+      "max_fanout": 0,
+      "min_period": 0,
+      "min_pulse_width": 0
+    },
+    "memory_budget_ps": {
+      "imem": 3808,
+      "dmem": 2982,
+      "store": 3229
+    },
+    "register_slack_ps": 343,
+    "worst_pulse": "high",
+    "pulse_margin_ps": 89,
+    "launch_d_ps": {
+      "earliest": 614,
+      "latest": 3287,
+      "slew_min": 29,
+      "slew_max": 48
+    },
+    "target_d_ps": {
+      "earliest": 598,
+      "latest": 3923,
+      "slew_min": 0,
+      "slew_max": 43
+    },
+    "logic_d_ps": {
+      "earliest": 683,
+      "latest": 3166,
+      "slew_min": 29,
+      "slew_max": 43
+    }
+  },
+  "settings": {
+    "period_ps": 4600,
+    "high_ps": 380,
+    "capture_ps": 215,
+    "advance_ps": 255
+  },
+  "script_sha256": "1dc092291a5f18e3acb6392e7202513754703592629ab4f02767f0947f1efaa3",
+  "map_sha256": "22432f7ccd3f72ec7124bd77e470b8f053e64e304bb7d0e9aadbacb6ff801119"
+}

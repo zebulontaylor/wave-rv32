@@ -1,0 +1,6 @@
+{
+  "top": "rv32_surf_operation",
+  "clock": "clk",
+  "launch": ["a", "b", "sub"],
+  "capture": ["result"]
+}

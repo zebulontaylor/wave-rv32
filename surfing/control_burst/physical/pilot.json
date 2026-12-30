@@ -1,0 +1,13 @@
+{
+  "netlist_sha256": "f91278963d4f2876ccec571aff142fb1e2f57dd9bf5eff5ada7bae749cb40d6b",
+  "trace_payload_sha256": "1384a5cbbad2d3a2ff698106c51f24451f1ff8a6979955bcfafcf8bc074f1a53",
+  "first_rise_ps": 1542.176,
+  "spacing_ps": 760.142,
+  "first_high_ps": 380.527,
+  "select_offset_ps": 19.74,
+  "changed_bits": 33,
+  "port_change_ps": [
+    431.458,
+    460.167
+  ]
+}

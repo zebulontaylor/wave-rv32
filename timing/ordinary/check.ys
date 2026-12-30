@@ -1,0 +1,3 @@
+read_verilog -sv timing/control/ordinary_add.sv timing/ordinary/target.sv timing/ordinary/proof.sv
+prep -top ordinary_proof -flatten
+sat -verify -prove matches 1 -show tx

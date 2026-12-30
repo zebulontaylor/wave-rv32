@@ -1,0 +1,17 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+cba415f71f59bceb54f9ea97f08f55a0c915ed377b8d28a6f7f85fdb1a24d15b rtl/rv32_surf_ops.sv
+a31775770ff1a9e9ac36afe7e4bbf199acef0934338399ad904cd4acea242318 rtl/rv32_surf_fast.sv
+59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60 rtl/rv32_surf_exec.sv
+4f7096d07f232ee73f09514fcad5bb22a63308a3837a9d5f714d9f2b4446febb surfing/control/rv32_surf_target.sv
+67605a0df8936438637d601d02cb3e316d27a8d6f0fdd371543a9bb8e8ac133f timing/control/boundary.sv
+85e8f9d01cb0be389b99422f8dce74f486f2b10e4c43d859ba0036a6ac1cd505 surfing/ops/reference.sv
+936c65820dd8c02a44bbb76a10a8bfdf0285c3a92dc41eacc9e83455aa5becdd formal/ops/monitor.sv
+e059cf5ff200e3792da32625e9f7a7288f7806d5be6c4419a6d0bcb4864e4fbd formal/ops/prove.py
+PASS ops 12 checks
+PASS detected ops-escaped-store
+PASS detected ops-late-release
+PASS detected ops-wrong-lane
+PASS fast 12 checks
+PASS detected fast-shadow
+PASS detected fast-bad-address
+PASS detected fast-bad-branch

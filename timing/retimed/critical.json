@@ -1,0 +1,212 @@
+{
+  "map_sha256": "f52cb55d764a6051ec74c2b4fbc9b4853623d166207b16576ce82426e1bfa9ca",
+  "script_sha256": "b60b6288186ba8a19efb4fe636dd878900c4b0ed69ddf74471d373f5cc3acb2d",
+  "groups_sha256": "39d988006d26915579215801ba3439cbe2381d8edaf77174ba4a3ffb10041902",
+  "report_sha256": "49cbd96e3fcc1bd71689a31ee85fe40d188b0fcfd57cf88b604619fda5077a2f",
+  "paths": {
+    "registers": {
+      "setup_ps": 5893,
+      "hold_ps": 417,
+      "start": "arithmetic.captured[0]",
+      "end": "imem_addr[15]"
+    },
+    "redirect": {
+      "setup_ps": 5893,
+      "hold_ps": 438,
+      "start": "arithmetic.captured[0]",
+      "end": "imem_addr[15]"
+    },
+    "wb_feedback": {
+      "setup_ps": 5580,
+      "hold_ps": 643,
+      "start": "commit_rd[0]",
+      "end": "imem_addr[31]"
+    },
+    "fetch": {
+      "setup_ps": 466,
+      "hold_ps": 322,
+      "start": "imem_addr[16]",
+      "end": "imem_addr[16]"
+    },
+    "instruction": {
+      "setup_ps": 318,
+      "hold_ps": 106,
+      "start": "imem_rdata[0]",
+      "end": "decoded[116]"
+    },
+    "request": {
+      "setup_ps": 1449,
+      "hold_ps": 492,
+      "start": "arithmetic.captured[0]",
+      "end": "dmem_read"
+    },
+    "response": {
+      "setup_ps": 289,
+      "hold_ps": 107,
+      "start": "dmem_rdata[0]",
+      "end": "commit_data[0]"
+    },
+    "store": {
+      "setup_ps": 2908,
+      "hold_ps": 455,
+      "start": "bypass[1].slot[61]",
+      "end": "dmem_wdata[6]"
+    },
+    "reset": {
+      "setup_ps": 1597,
+      "hold_ps": 89,
+      "start": "reset",
+      "end": "src_b.match_q[0]"
+    },
+    "launch": {
+      "setup_ps": 3965,
+      "hold_ps": 900,
+      "start": "arithmetic.captured[0]",
+      "end": "macro_tx[27]"
+    },
+    "feedback": {
+      "setup_ps": 3965,
+      "hold_ps": 1655,
+      "start": "arithmetic.captured[0]",
+      "end": "macro_tx[27]"
+    },
+    "data_feedback": {
+      "setup_ps": 2874,
+      "hold_ps": 1655,
+      "start": "arithmetic.captured[2]",
+      "end": "macro_tx[34]"
+    },
+    "tag_feedback": {
+      "setup_ps": 3666,
+      "hold_ps": 1188,
+      "start": "bypass[1].slot[39]",
+      "end": "macro_tx[27]"
+    },
+    "wb_launch": {
+      "setup_ps": 3639,
+      "hold_ps": 1096,
+      "start": "commit_rd[0]",
+      "end": "macro_tx[27]"
+    },
+    "rf_launch": {
+      "setup_ps": 2424,
+      "hold_ps": 1102,
+      "start": "src_b.snapshot[2]",
+      "end": "macro_tx[34]"
+    },
+    "issue": {
+      "setup_ps": 5063,
+      "hold_ps": 442,
+      "start": "arithmetic.captured[0]",
+      "end": "bypass[0].slot[32]"
+    },
+    "capture_redirect": {
+      "setup_ps": 5893,
+      "hold_ps": 1375,
+      "start": "arithmetic.captured[0]",
+      "end": "imem_addr[15]"
+    },
+    "capture_wb": {
+      "setup_ps": 1566,
+      "hold_ps": 1007,
+      "start": "arithmetic.captured[0]",
+      "end": "commit_rd[0]"
+    },
+    "transmitter": {
+      "setup_ps": 107,
+      "hold_ps": 49,
+      "start": "macro_tx[0]",
+      "end": "macro_tx[0]"
+    },
+    "receiver": {
+      "setup_ps": -73,
+      "hold_ps": -200,
+      "start": "macro_stored[0]",
+      "end": "arithmetic.captured[0]"
+    },
+    "decode_target": {
+      "setup_ps": 5753,
+      "hold_ps": 509,
+      "start": "decoded[122]",
+      "end": "ex[63]"
+    },
+    "decode_link": {
+      "setup_ps": 3839,
+      "hold_ps": 488,
+      "start": "decoded[151]",
+      "end": "ex[31]"
+    },
+    "decode_snapshot": {
+      "setup_ps": 4571,
+      "hold_ps": 944,
+      "start": "decoded[118]",
+      "end": "src_a.snapshot[4]"
+    },
+    "decode_matches": {
+      "setup_ps": 4205,
+      "hold_ps": 707,
+      "start": "decoded[118]",
+      "end": "src_a.match_q[1]"
+    },
+    "ex_pc": {
+      "setup_ps": 5238,
+      "hold_ps": 516,
+      "start": "ex[122]",
+      "end": "imem_addr[4]"
+    },
+    "capture_pc": {
+      "setup_ps": 5893,
+      "hold_ps": 1375,
+      "start": "arithmetic.captured[0]",
+      "end": "imem_addr[15]"
+    },
+    "tag_pc": {
+      "setup_ps": 5595,
+      "hold_ps": 898,
+      "start": "bypass[1].slot[39]",
+      "end": "imem_addr[15]"
+    },
+    "commit_pc": {
+      "setup_ps": 5580,
+      "hold_ps": 759,
+      "start": "commit_rd[0]",
+      "end": "imem_addr[31]"
+    },
+    "snapshot_pc": {
+      "setup_ps": 4601,
+      "hold_ps": 787,
+      "start": "src_a.snapshot[0]",
+      "end": "imem_addr[15]"
+    },
+    "increment": {
+      "setup_ps": 3778,
+      "hold_ps": 438,
+      "start": "imem_addr[2]",
+      "end": "imem_addr[31]"
+    },
+    "capture_first": {
+      "setup_ps": 5063,
+      "hold_ps": 1268,
+      "start": "arithmetic.captured[0]",
+      "end": "bypass[0].slot[32]"
+    },
+    "ex_first": {
+      "setup_ps": 4491,
+      "hold_ps": 442,
+      "start": "ex[122]",
+      "end": "bypass[0].slot[32]"
+    },
+    "wb_rf": {
+      "setup_ps": 2263,
+      "hold_ps": 696,
+      "start": "commit_rd[0]",
+      "end": "regs[26][0]"
+    },
+    "mem_wb": {
+      "setup_ps": 2205,
+      "hold_ps": 417,
+      "start": "bypass[1].slot[64]",
+      "end": "commit_insn[23]"
+    }
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "events_sha256": {
+    "burst": "27f762133b2e925009cb10d86693e3f6fe4b9fe48da6e5ac42ceee5383d66502",
+    "control": "e21fd9be98515a04158586dceb8efd531fa484c1b2f1c3e4de061a15a1a4a921",
+    "ops": "4059319822c99c21317f2ff3f465f92f0500b14efc2074c4fd336248ddedd8b5",
+    "retimed": "531d6cc00294e19dce7f699f93469c057fc67416185f3dd2354859880a18392a"
+  },
+  "generated": {
+    "burst": {
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef"
+    },
+    "burst-pulses": {
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+      "build/rv32_surf/rv32_surf_burst_pulses.sv": "c5274d7090731ca390f468c1d2c6015508b601e36109b440c604806d58c69cef"
+    },
+    "control": {
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef"
+    },
+    "control-pulses": {
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+      "build/rv32_surf/rv32_surf_target_clock.sv": "75a80d10967917cc811be43f66771204aa75ced5b97869d009b71fc47db71708",
+      "build/rv32_surf/target_clock_profile.json": "2e608183d88f86bf2905deac106586f79201835deb4ee35d33cc68b0a08ac39f"
+    },
+    "fast": {
+      "build/rv32_surf/cones/rv32_surf_logic_exec.sv": "5b9128f6fb28843d3a130b04af6dfa3074d08bbcfc18c7287247aaf14f4cecdf",
+      "build/rv32_surf/cones/rv32_surf_logic_graph.json": "6d03c7a8f698a5ccb0ee22d5ede14808dee10c48361fdf73539ca00036d52ea6",
+      "build/rv32_surf/cones/rv32_surf_logic_manifest.json": "cc9af239dcabe0490e387eac5e68fa61c755d1243577e9913b5b47bcfe9aee24",
+      "build/rv32_surf/cones/rv32_surf_logic_model.json": "2c3faf8101ee135df698f652ac1eefe8ea48f6832cf4522f164d338d8375b9e0",
+      "build/rv32_surf/cones/rv32_surf_logic_profile.json": "1b28f1b4655caf29d7d69006f3592a934cf7d7bea821a359853d32c5411e1182",
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef"
+    },
+    "fast-pulses": {
+      "build/rv32_surf/cones/rv32_surf_logic_graph.json": "6d03c7a8f698a5ccb0ee22d5ede14808dee10c48361fdf73539ca00036d52ea6",
+      "build/rv32_surf/cones/rv32_surf_logic_manifest.json": "cc9af239dcabe0490e387eac5e68fa61c755d1243577e9913b5b47bcfe9aee24",
+      "build/rv32_surf/cones/rv32_surf_logic_model.json": "e59597b91acb7647ff817fdc6ba45cc9a159b9247d99e239c4a2643871dd101b",
+      "build/rv32_surf/cones/rv32_surf_logic_profile.json": "af94a348b79f1ef217c5f2444d185e36f3126a49c3cfde768a212978e4792a60",
+      "build/rv32_surf/cones/rv32_surf_logic_pulses.sv": "e83d4fe8ed0d9aa9c1eb01fe6a47b22e4b5c28b323b2bc7df8363c06f2328218",
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+      "build/rv32_surf/rv32_surf_target_clock.sv": "75a80d10967917cc811be43f66771204aa75ced5b97869d009b71fc47db71708",
+      "build/rv32_surf/target_clock_profile.json": "2e608183d88f86bf2905deac106586f79201835deb4ee35d33cc68b0a08ac39f"
+    },
+    "ops": {
+      "build/rv32_surf/cones/rv32_surf_logic_exec.sv": "5b9128f6fb28843d3a130b04af6dfa3074d08bbcfc18c7287247aaf14f4cecdf",
+      "build/rv32_surf/cones/rv32_surf_logic_graph.json": "6d03c7a8f698a5ccb0ee22d5ede14808dee10c48361fdf73539ca00036d52ea6",
+      "build/rv32_surf/cones/rv32_surf_logic_manifest.json": "cc9af239dcabe0490e387eac5e68fa61c755d1243577e9913b5b47bcfe9aee24",
+      "build/rv32_surf/cones/rv32_surf_logic_model.json": "e59597b91acb7647ff817fdc6ba45cc9a159b9247d99e239c4a2643871dd101b",
+      "build/rv32_surf/cones/rv32_surf_logic_profile.json": "af94a348b79f1ef217c5f2444d185e36f3126a49c3cfde768a212978e4792a60",
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef"
+    },
+    "ops-pulses": {
+      "build/rv32_surf/cones/rv32_surf_logic_graph.json": "6d03c7a8f698a5ccb0ee22d5ede14808dee10c48361fdf73539ca00036d52ea6",
+      "build/rv32_surf/cones/rv32_surf_logic_manifest.json": "cc9af239dcabe0490e387eac5e68fa61c755d1243577e9913b5b47bcfe9aee24",
+      "build/rv32_surf/cones/rv32_surf_logic_model.json": "e59597b91acb7647ff817fdc6ba45cc9a159b9247d99e239c4a2643871dd101b",
+      "build/rv32_surf/cones/rv32_surf_logic_profile.json": "af94a348b79f1ef217c5f2444d185e36f3126a49c3cfde768a212978e4792a60",
+      "build/rv32_surf/cones/rv32_surf_logic_pulses.sv": "e83d4fe8ed0d9aa9c1eb01fe6a47b22e4b5c28b323b2bc7df8363c06f2328218",
+      "build/rv32_surf/control.hex": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+      "build/rv32_surf/rv32_surf_target_clock.sv": "75a80d10967917cc811be43f66771204aa75ced5b97869d009b71fc47db71708",
+      "build/rv32_surf/target_clock_profile.json": "2e608183d88f86bf2905deac106586f79201835deb4ee35d33cc68b0a08ac39f"
+    }
+  },
+  "image_sha256": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+  "programs": {
+    "control_adversarial": {
+      "commits": 50,
+      "cycles": {
+        "burst": 111,
+        "control": 121,
+        "ops": 142,
+        "retimed": 98
+      },
+      "faults": 8,
+      "logic": 15,
+      "redirects": 13,
+      "requests": 6,
+      "scalar": 35,
+      "stalls": {
+        "ops": 23,
+        "retimed": 17
+      },
+      "target_with_data": 15,
+      "targets": 21,
+      "useful_classes": {
+        "logic.beq": 2,
+        "logic.blt": 1,
+        "logic.bltu": 1,
+        "logic.bne": 4,
+        "logic.lui": 6,
+        "scalar.addi": 11,
+        "scalar.jalr": 10,
+        "scalar.lw": 4,
+        "scalar.sub": 1,
+        "scalar.sw": 2
+      }
+    },
+    "dependency": {
+      "commits": 256,
+      "cycles": {
+        "burst": 516,
+        "control": 516,
+        "ops": 516,
+        "retimed": 516
+      },
+      "faults": 0,
+      "logic": 0,
+      "redirects": 0,
+      "requests": 0,
+      "scalar": 256,
+      "stalls": {
+        "ops": 255,
+        "retimed": 255
+      },
+      "target_with_data": 0,
+      "targets": 0,
+      "useful_classes": {
+        "scalar.addi": 256
+      }
+    },
+    "directed": {
+      "commits": 67,
+      "cycles": {
+        "burst": 127,
+        "control": 128,
+        "ops": 144,
+        "retimed": 117
+      },
+      "faults": 14,
+      "logic": 15,
+      "redirects": 10,
+      "requests": 12,
+      "scalar": 43,
+      "stalls": {
+        "ops": 27,
+        "retimed": 25
+      },
+      "target_with_data": 11,
+      "targets": 14,
+      "useful_classes": {
+        "logic.beq": 2,
+        "logic.bne": 8,
+        "logic.or": 1,
+        "logic.sra": 1,
+        "logic.xor": 2,
+        "scalar.add": 3,
+        "scalar.addi": 17,
+        "scalar.auipc": 1,
+        "scalar.jal": 1,
+        "scalar.jalr": 1,
+        "scalar.lw": 8,
+        "scalar.sub": 3,
+        "scalar.sw": 4
+      }
+    },
+    "independent": {
+      "commits": 10256,
+      "cycles": {
+        "burst": 10261,
+        "control": 10261,
+        "ops": 10261,
+        "retimed": 10261
+      },
+      "faults": 0,
+      "logic": 16,
+      "redirects": 0,
+      "requests": 0,
+      "scalar": 10240,
+      "stalls": {
+        "ops": 0,
+        "retimed": 0
+      },
+      "target_with_data": 0,
+      "targets": 0,
+      "useful_classes": {
+        "logic.lui": 14,
+        "logic.or": 1,
+        "logic.xor": 1,
+        "scalar.add": 3200,
+        "scalar.addi": 3199,
+        "scalar.sub": 3201
+      }
+    },
+    "indirect": {
+      "commits": 257,
+      "cycles": {
+        "burst": 1028,
+        "control": 1283,
+        "ops": 1283,
+        "retimed": 773
+      },
+      "faults": 0,
+      "logic": 0,
+      "redirects": 256,
+      "requests": 0,
+      "scalar": 257,
+      "stalls": {
+        "ops": 1,
+        "retimed": 1
+      },
+      "target_with_data": 256,
+      "targets": 256,
+      "useful_classes": {
+        "scalar.addi": 1,
+        "scalar.jalr": 256
+      }
+    },
+    "jump": {
+      "commits": 256,
+      "cycles": {
+        "burst": 1026,
+        "control": 1026,
+        "ops": 1026,
+        "retimed": 771
+      },
+      "faults": 0,
+      "logic": 0,
+      "redirects": 256,
+      "requests": 0,
+      "scalar": 256,
+      "stalls": {
+        "ops": 0,
+        "retimed": 0
+      },
+      "target_with_data": 0,
+      "targets": 256,
+      "useful_classes": {
+        "scalar.jal": 256
+      }
+    },
+    "load_path": {
+      "commits": 8,
+      "cycles": {
+        "burst": 22,
+        "control": 24,
+        "ops": 24,
+        "retimed": 20
+      },
+      "faults": 1,
+      "logic": 0,
+      "redirects": 2,
+      "requests": 3,
+      "scalar": 8,
+      "stalls": {
+        "ops": 3,
+        "retimed": 3
+      },
+      "target_with_data": 2,
+      "targets": 2,
+      "useful_classes": {
+        "scalar.addi": 2,
+        "scalar.jalr": 2,
+        "scalar.lw": 2,
+        "scalar.sw": 1
+      }
+    },
+    "mixed": {
+      "commits": 4347,
+      "cycles": {
+        "burst": 5029,
+        "control": 5029,
+        "ops": 5658,
+        "retimed": 4892
+      },
+      "faults": 0,
+      "logic": 2442,
+      "redirects": 137,
+      "requests": 893,
+      "scalar": 1905,
+      "stalls": {
+        "ops": 508,
+        "retimed": 266
+      },
+      "target_with_data": 249,
+      "targets": 262,
+      "useful_classes": {
+        "logic.and": 228,
+        "logic.beq": 48,
+        "logic.bge": 48,
+        "logic.bgeu": 43,
+        "logic.blt": 34,
+        "logic.bltu": 43,
+        "logic.bne": 46,
+        "logic.lui": 126,
+        "logic.or": 268,
+        "logic.sll": 188,
+        "logic.slt": 231,
+        "logic.sltu": 286,
+        "logic.sra": 201,
+        "logic.srl": 182,
+        "logic.xor": 231,
+        "scalar.add": 263,
+        "scalar.addi": 397,
+        "scalar.auipc": 116,
+        "scalar.lw": 510,
+        "scalar.sub": 127,
+        "scalar.sw": 383
+      }
+    },
+    "original": {
+      "commits": 58,
+      "cycles": {
+        "burst": 106,
+        "control": 107,
+        "ops": 128,
+        "retimed": 96
+      },
+      "faults": 3,
+      "logic": 27,
+      "redirects": 10,
+      "requests": 8,
+      "scalar": 30,
+      "stalls": {
+        "ops": 23,
+        "retimed": 13
+      },
+      "target_with_data": 8,
+      "targets": 12,
+      "useful_classes": {
+        "logic.and": 2,
+        "logic.beq": 1,
+        "logic.bge": 1,
+        "logic.bgeu": 1,
+        "logic.blt": 1,
+        "logic.bltu": 1,
+        "logic.bne": 4,
+        "logic.lui": 1,
+        "logic.or": 2,
+        "logic.sll": 2,
+        "logic.slt": 2,
+        "logic.sltu": 2,
+        "logic.sra": 2,
+        "logic.srl": 2,
+        "logic.xor": 3,
+        "scalar.add": 5,
+        "scalar.addi": 9,
+        "scalar.auipc": 1,
+        "scalar.jal": 2,
+        "scalar.jalr": 1,
+        "scalar.lw": 5,
+        "scalar.sub": 1,
+        "scalar.sw": 3
+      }
+    },
+    "shadow": {
+      "commits": 7560,
+      "cycles": {
+        "burst": 8573,
+        "control": 8573,
+        "ops": 8789,
+        "retimed": 8465
+      },
+      "faults": 972,
+      "logic": 4932,
+      "redirects": 108,
+      "requests": 828,
+      "scalar": 2628,
+      "stalls": {
+        "ops": 792,
+        "retimed": 684
+      },
+      "target_with_data": 108,
+      "targets": 108,
+      "useful_classes": {
+        "logic.bne": 108,
+        "logic.or": 288,
+        "logic.xor": 216,
+        "scalar.add": 216,
+        "scalar.addi": 396,
+        "scalar.lw": 720,
+        "scalar.sub": 216,
+        "scalar.sw": 108
+      }
+    },
+    "shifts": {
+      "commits": 18,
+      "cycles": {
+        "burst": 35,
+        "control": 35,
+        "ops": 39,
+        "retimed": 33
+      },
+      "faults": 0,
+      "logic": 10,
+      "redirects": 2,
+      "requests": 3,
+      "scalar": 8,
+      "stalls": {
+        "ops": 9,
+        "retimed": 6
+      },
+      "target_with_data": 2,
+      "targets": 2,
+      "useful_classes": {
+        "logic.bne": 1,
+        "logic.sll": 8,
+        "scalar.add": 1,
+        "scalar.addi": 3,
+        "scalar.jal": 1,
+        "scalar.lw": 2,
+        "scalar.sw": 1
+      }
+    },
+    "store_path": {
+      "commits": 5,
+      "cycles": {
+        "burst": 10,
+        "control": 10,
+        "ops": 10,
+        "retimed": 10
+      },
+      "faults": 0,
+      "logic": 0,
+      "redirects": 0,
+      "requests": 2,
+      "scalar": 5,
+      "stalls": {
+        "ops": 0,
+        "retimed": 0
+      },
+      "target_with_data": 0,
+      "targets": 0,
+      "useful_classes": {
+        "scalar.addi": 1,
+        "scalar.sw": 2
+      }
+    },
+    "sum": {
+      "commits": 775,
+      "cycles": {
+        "burst": 1551,
+        "control": 1552,
+        "ops": 1745,
+        "retimed": 1358
+      },
+      "faults": 0,
+      "logic": 192,
+      "redirects": 194,
+      "requests": 193,
+      "scalar": 583,
+      "stalls": {
+        "ops": 192,
+        "retimed": 192
+      },
+      "target_with_data": 193,
+      "targets": 195,
+      "useful_classes": {
+        "logic.bne": 192,
+        "scalar.add": 192,
+        "scalar.addi": 195,
+        "scalar.jal": 2,
+        "scalar.jalr": 1,
+        "scalar.lw": 192,
+        "scalar.sw": 1
+      }
+    },
+    "sum4": {
+      "commits": 493,
+      "cycles": {
+        "burst": 646,
+        "control": 647,
+        "ops": 696,
+        "retimed": 597
+      },
+      "faults": 0,
+      "logic": 48,
+      "redirects": 50,
+      "requests": 193,
+      "scalar": 445,
+      "stalls": {
+        "ops": 1,
+        "retimed": 1
+      },
+      "target_with_data": 49,
+      "targets": 51,
+      "useful_classes": {
+        "logic.bne": 48,
+        "scalar.add": 195,
+        "scalar.addi": 54,
+        "scalar.jal": 2,
+        "scalar.jalr": 1,
+        "scalar.lw": 192,
+        "scalar.sw": 1
+      }
+    },
+    "taken": {
+      "commits": 256,
+      "cycles": {
+        "burst": 1026,
+        "control": 1026,
+        "ops": 1281,
+        "retimed": 771
+      },
+      "faults": 0,
+      "logic": 256,
+      "redirects": 256,
+      "requests": 0,
+      "scalar": 0,
+      "stalls": {
+        "ops": 0,
+        "retimed": 0
+      },
+      "target_with_data": 0,
+      "targets": 256,
+      "useful_classes": {
+        "logic.beq": 256
+      }
+    },
+    "untaken": {
+      "commits": 256,
+      "cycles": {
+        "burst": 261,
+        "control": 261,
+        "ops": 771,
+        "retimed": 261
+      },
+      "faults": 0,
+      "logic": 256,
+      "redirects": 0,
+      "requests": 0,
+      "scalar": 0,
+      "stalls": {
+        "ops": 0,
+        "retimed": 0
+      },
+      "target_with_data": 0,
+      "targets": 256,
+      "useful_classes": {
+        "logic.bne": 256
+      }
+    }
+  },
+  "sources": {
+    "rtl/rv32_surf_control.sv": "d60a3defeaa3dd176464a2e907a00e727bd233c3672537b878c37000a6886d5a",
+    "rtl/rv32_surf_exec.sv": "59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60",
+    "rtl/rv32_surf_fast.sv": "a31775770ff1a9e9ac36afe7e4bbf199acef0934338399ad904cd4acea242318",
+    "rtl/rv32_surf_ops.sv": "cba415f71f59bceb54f9ea97f08f55a0c915ed377b8d28a6f7f85fdb1a24d15b",
+    "rtl/rv32_surf_retimed.sv": "594a4e7ea5fdce85ac8c2ba0e964908002c119982862eb2548371dd5ca8d463f",
+    "surfing/cones/emit.py": "8946d974e2dbd6fd16e06bfcbcce0c766f5db9bd9896b3ab88a03c0c2c6c8862",
+    "surfing/cones/model.py": "b5b9e47352b46dbc24ab98a8e7de0cc46888ad3e75f3a9ad3f9d08ebc66a62a2",
+    "surfing/control/rv32_surf_target.sv": "4f7096d07f232ee73f09514fcad5bb22a63308a3837a9d5f714d9f2b4446febb",
+    "surfing/control_burst/generate.py": "71458b66191b32d02aa734562792f3a6ad49a28ae17b6ece92ecc01c1c427e94",
+    "surfing/control_burst/pair.sv": "9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0",
+    "surfing/control_burst/rv32_surf_burst.sv": "625654b7f905dc77653d4fb652014481879f7de97d2e69cfc04e2ab4c3ff9af0",
+    "surfing/exec/generate.py": "08aa09a1bbe83a4b5481a8c777c58d9568d1907c1c8de7cdca07a05d4fdd2527",
+    "surfing/exec/graph.json": "547b5bc292428d17512372112bd8bcd9958f0ddf458978fc84b251b0d5e66952",
+    "surfing/exec/profiles/target_clock.json": "2855e66d924c2e0a60b5e1347c9987eb994a5ea5af9fa581923af6dc75f497cb",
+    "surfing/exec/pulses.py": "8f719e8cde38b96a11326f093c36fa6ed65966ed14d7aa00788e91c4f8e51f90",
+    "surfing/exec/rv32_surf_graph.sv": "9de64c5a445a3786c2bf8e89d8fefd8fb63a93b84e3bec58c7493e7008804bb3",
+    "surfing/ops/logic.sv": "91eff841214bf8b5ab23b0e7037a7233becc2744b0ebe7cfc3faaa08e08ac423",
+    "tb/rv32_surf.py": "7f65cce258b4c0cf0ce2afcad0f9bf85b6d9bb9501791521f2ecd29db8325c8d",
+    "tb/rv32_surf_checksum.c": "0780fff75b4d8dd2fa1002bd944c479a6cda132c1ab9340d5a5cf738b7306b0d",
+    "tb/rv32_surf_control.py": "f7b54d2f30b555e8eeb1b89b84de79a9b44153185e8d26d4d386ebbca3e83f18",
+    "tb/rv32_surf_control_tb.sv": "410437bc0c44aaa7a521685d1624d8e843e68499de11f5bc8f22a75abd0aefed",
+    "tb/rv32_surf_models.py": "b4ab927960c791c3affac39691fda43dae3245fa686ef43091145ce2ec473267",
+    "tb/rv32_surf_programs.py": "0c6b413c33bdb05be5a2babb06fe239db2b749b7b3a0fc9840b5c85d7a209595",
+    "tb/rv32_tb.sv": "154fff5156c78b8977bbd60a7ce34c008929c796c792e51063130835fd8f5524"
+  },
+  "traces_sha256": {
+    "burst": "61849dc891615386e3ee742168e4e2422ab629945ddd7e6154ca9285ae1d8083",
+    "control": "6ada2e9c0acd7ac280965cef53517715c23d47552e04af2b9a4b943bb70656ce",
+    "fast": "7b219f9ffc696f3548c09b379cb7de9a2efd6e8f7be1b01fc011703ef9e13c9a",
+    "ops": "7b219f9ffc696f3548c09b379cb7de9a2efd6e8f7be1b01fc011703ef9e13c9a",
+    "retimed": "ac5be02bdb48f718edc9742da7a6097575cc99d18856c2ca21c130997ac61ff2"
+  }
+}

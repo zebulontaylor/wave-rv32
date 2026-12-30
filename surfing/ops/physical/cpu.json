@@ -1,0 +1,11 @@
+{
+  "project": "wave-rv32-ops-pulses",
+  "trace": "logic_mixed.log",
+  "sha256": "2a007fb2499d7faf4139c4888ceaece7dbf550b713692ab2cc5958832a4429b5",
+  "image_sha256": "9b0c900b282bcbf11cc7ba2f18226fecd669cc9506b521a4a196c79c23e54aef",
+  "rows": [
+    "4159 1 0a 00000000 20d14000 00000000 00003528",
+    "4160 1 03 953c74d7 0000000e 1d35c000 0000352c",
+    "4161 1 12 953c74d7 953c74d7 00000001 00003530"
+  ]
+}

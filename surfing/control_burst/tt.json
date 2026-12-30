@@ -1,0 +1,199 @@
+{
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "sta": "2.7.0",
+  "source_sha256": {
+    "surfing/control_burst/rv32_surf_burst.sv": "625654b7f905dc77653d4fb652014481879f7de97d2e69cfc04e2ab4c3ff9af0",
+    "surfing/control_burst/boundary.sv": "c6d7ef1f7c2f17f1c68137ae8da5edc710ec26ea1e4c67368b4773f052bb7071",
+    "surfing/control_burst/paths.tcl": "5825d598c73cd226ac052d43c07857477e64ec45d46ed061c73628722abf64e4",
+    "surfing/control_burst/screen.py": "b9645d3fe625f2b17c15686db3f7afa095f2bcc81cccb03123fb4067fd16d718",
+    "timing/surf/screen.py": "0a0a3ed9f272ff9b765ab0686e801bc439f324392708432b825b0a9a4789e6d9"
+  },
+  "liberty_sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+  "mapped_sha256": "dbc3171dd69ad98a29790d1bd85c7f88e01768fbd1748a3f2b9fd39416f253c6",
+  "cell_area_um2": 90630.672,
+  "storage": {
+    "array": 1024,
+    "pc": 32,
+    "tags": 212,
+    "snapshot": 64,
+    "second_operands": 65,
+    "saved_first": 32,
+    "decode": 65,
+    "execute": 107,
+    "commit": 103,
+    "source_matches": 6,
+    "redirect_pending": 1
+  },
+  "paths": {
+    "registers": {
+      "setup_ps": 4975,
+      "hold_ps": 417,
+      "start": "_17696_/Q",
+      "end": "_17528_/D"
+    },
+    "to_second": {
+      "setup_ps": 4904,
+      "hold_ps": 426,
+      "start": "_17696_/Q",
+      "end": "_17765_/D"
+    },
+    "first_input": {
+      "setup_ps": 669,
+      "hold_ps": 547,
+      "start": "_17529_/Q",
+      "end": "macro_tx[10]"
+    },
+    "to_pc": {
+      "setup_ps": 4975,
+      "hold_ps": 495,
+      "start": "_17696_/Q",
+      "end": "_17528_/D"
+    },
+    "select": {
+      "setup_ps": 527,
+      "hold_ps": 422,
+      "start": "select_second",
+      "end": "macro_tx[0]"
+    },
+    "recover": {
+      "setup_ps": 555,
+      "hold_ps": 490,
+      "start": "select_second",
+      "end": "macro_tx[16]"
+    },
+    "second_to_pc": {
+      "setup_ps": 826,
+      "hold_ps": 387,
+      "start": "macro_q[1]",
+      "end": "_17520_/D"
+    },
+    "second_to_mem": {
+      "setup_ps": 406,
+      "hold_ps": 255,
+      "start": "macro_q[1]",
+      "end": "_17658_/D"
+    },
+    "first_to_pc": {
+      "setup_ps": 780,
+      "hold_ps": 485,
+      "start": "arithmetic.receive[1].save/Q",
+      "end": "_17520_/D"
+    },
+    "first_to_mem": {
+      "setup_ps": 846,
+      "hold_ps": 635,
+      "start": "arithmetic.receive[21].save/Q",
+      "end": "_17678_/D"
+    },
+    "handoff": {
+      "setup_ps": 142,
+      "hold_ps": 15,
+      "start": "macro_q[0]",
+      "end": "arithmetic.receive[0].save/D"
+    },
+    "fetch": {
+      "setup_ps": 410,
+      "hold_ps": 322,
+      "start": "_17529_/Q",
+      "end": "imem_addr[10]"
+    },
+    "instruction": {
+      "setup_ps": 320,
+      "hold_ps": 174,
+      "start": "imem_rdata[3]",
+      "end": "_17350_/D"
+    },
+    "request": {
+      "setup_ps": 1204,
+      "hold_ps": 329,
+      "start": "_17696_/Q",
+      "end": "dmem_read"
+    },
+    "response": {
+      "setup_ps": 309,
+      "hold_ps": 148,
+      "start": "dmem_rdata[19]",
+      "end": "_17334_/D"
+    },
+    "store": {
+      "setup_ps": 3003,
+      "hold_ps": 329,
+      "start": "_17718_/Q",
+      "end": "dmem_wdata[0]"
+    },
+    "reset": {
+      "setup_ps": 1681,
+      "hold_ps": 241,
+      "start": "reset",
+      "end": "_17528_/D"
+    }
+  },
+  "violations": {
+    "max_slew": 0,
+    "max_capacitance": 0,
+    "max_fanout": 0,
+    "min_period": 0,
+    "min_pulse_width": 0
+  },
+  "selector": {
+    "old": {
+      "merge_ps": [
+        316.216,
+        321.949
+      ],
+      "port_ps": [
+        499.183,
+        506.972
+      ],
+      "port_slew_ps": [
+        29.207,
+        29.207
+      ]
+    },
+    "new": {
+      "merge_ps": [
+        259.82,
+        270.23900000000003
+      ],
+      "port_ps": [
+        442.458,
+        457.612
+      ],
+      "port_slew_ps": [
+        39.356,
+        39.382
+      ]
+    }
+  },
+  "pulse_margin_ps": 56,
+  "projection": {
+    "first_stable_ps": [
+      2822.5,
+      3432.5
+    ],
+    "selector_window_ps": [
+      420,
+      569.401
+    ],
+    "selector_guarded_ps": [
+      442,
+      547
+    ],
+    "margins_ps": {
+      "slow": 1225,
+      "inputs": 626,
+      "first_return": 764,
+      "second_return": 234,
+      "transfer_setup": 75.5,
+      "transfer_hold": 392.5,
+      "enable_overlap": 45.977,
+      "select_early": 22,
+      "select_late": 22.401,
+      "rearm": 1211,
+      "imem": 5470,
+      "load": 4687,
+      "store": 3197
+    },
+    "total_cell_area_um2": 131429.8016
+  }
+}

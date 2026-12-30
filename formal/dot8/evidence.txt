@@ -1,0 +1,16 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+f4cd00ed29d170980975e613be3144eaa4006bc41e069dad1d724fdad99b8c4f rtl/rv32_surf_dot8.sv
+594a4e7ea5fdce85ac8c2ba0e964908002c119982862eb2548371dd5ca8d463f rtl/rv32_surf_retimed.sv
+59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60 rtl/rv32_surf_exec.sv
+3aed5ce8875a9ddf73850288fbc94151c640db1a209b55460b4ab2ad90276f06 surfing/dot8/rv32_surf_dot_exec.sv
+2f2bd3cb6010605d1eda9b0a495d295cdc63cce10f685b8f154f1f18a4c3f43a ../wave-array/rtl/dot4.sv
+6daf8471e3ea649bcde2da7dd62f0259c97955f475f037655d27c009a2849a8f formal/dot8/controller.sv
+e3b1b1c22fc8900d94b10f3fb34abd63817a345f654accbd11bacbb8a3fd4446 formal/dot8/word.svh
+2cc28104b963174469d36b9fa662ffd2a49d919249f471c8b02c7bcba59c0ffe formal/dot8/prove.py
+PASS word 1 checks
+PASS control 8 checks
+PASS detected early-read
+PASS detected lost-second
+PASS detected fault-shadow
+PASS detected truncated
+PASS scalar 3 checks

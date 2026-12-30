@@ -1,0 +1,224 @@
+{
+  "candidates": [
+    {
+      "cell_area_um2": 52042.4128,
+      "cells": 1655,
+      "counts": {
+        "sand": 134,
+        "sbuf": 1364,
+        "smaj": 30,
+        "sxor": 127
+      },
+      "depth": 26,
+      "graph_sha256": "91a6bdb6b6ed7d49f7b754510f8090cffb756d5fc0445c8d1fd0b6e0348f5f0b",
+      "key": "generic.original.balanced",
+      "mapper": "generic",
+      "rank": [
+        52042.4128,
+        26,
+        1655
+      ],
+      "reason": "higher rank",
+      "scheduler": "balanced",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "original",
+      "two_load_pairs": 288
+    },
+    {
+      "cell_area_um2": 51754.6368,
+      "cells": 1640,
+      "counts": {
+        "sand": 134,
+        "sbuf": 1349,
+        "smaj": 30,
+        "sxor": 127
+      },
+      "depth": 26,
+      "graph_sha256": "cd6711cad7c81169933405fd768a630e11c1dd286aa1b3b984882a6628ac90a8",
+      "key": "generic.original.relay",
+      "mapper": "generic",
+      "rank": [
+        51754.6368,
+        26,
+        1640
+      ],
+      "reason": "higher rank",
+      "scheduler": "relay",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "original",
+      "two_load_pairs": 288
+    },
+    {
+      "cell_area_um2": 51957.3312,
+      "cells": 1653,
+      "counts": {
+        "sand": 134,
+        "sbuf": 1366,
+        "smaj": 30,
+        "sxor": 119,
+        "sxor3": 4
+      },
+      "depth": 26,
+      "graph_sha256": "3ba76da2f17a61f113fa5120dd9903d9d14aaebd2bc27d566a259f03730a80f1",
+      "key": "generic.parity.balanced",
+      "mapper": "generic",
+      "rank": [
+        51957.3312,
+        26,
+        1653
+      ],
+      "reason": "higher rank",
+      "scheduler": "balanced",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "parity",
+      "two_load_pairs": 288
+    },
+    {
+      "cell_area_um2": 51669.5552,
+      "cells": 1638,
+      "counts": {
+        "sand": 134,
+        "sbuf": 1351,
+        "smaj": 30,
+        "sxor": 119,
+        "sxor3": 4
+      },
+      "depth": 26,
+      "graph_sha256": "3c37c772a482a36973096d8712ae8d44610814eb3e3984f3f48ed683a8b0f3b7",
+      "key": "generic.parity.relay",
+      "mapper": "generic",
+      "rank": [
+        51669.5552,
+        26,
+        1638
+      ],
+      "reason": "higher rank",
+      "scheduler": "relay",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "parity",
+      "two_load_pairs": 288
+    },
+    {
+      "cell_area_um2": 57983.1104,
+      "cells": 1863,
+      "counts": {
+        "sand": 54,
+        "sbuf": 1684,
+        "smaj": 30,
+        "sxor": 63,
+        "sxor3": 32
+      },
+      "depth": 36,
+      "graph_sha256": "c761df59616bcf92baaed7e8e01b48db50e686bc85797fd8987cd2733cec2696",
+      "key": "generic.carry.balanced",
+      "mapper": "generic",
+      "rank": [
+        57983.1104,
+        36,
+        1863
+      ],
+      "reason": "higher rank",
+      "scheduler": "balanced",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "carry",
+      "two_load_pairs": 208
+    },
+    {
+      "cell_area_um2": 57695.3344,
+      "cells": 1853,
+      "counts": {
+        "sand": 54,
+        "sbuf": 1674,
+        "smaj": 30,
+        "sxor": 63,
+        "sxor3": 32
+      },
+      "depth": 36,
+      "graph_sha256": "3254b84bbb4e72d6b00f09e3de00fa42050d98f4183b7b1410cfa57aa3973ee5",
+      "key": "generic.carry.relay",
+      "mapper": "generic",
+      "rank": [
+        57695.3344,
+        36,
+        1853
+      ],
+      "reason": "higher rank",
+      "scheduler": "relay",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "carry",
+      "two_load_pairs": 208
+    },
+    {
+      "mapper": "arithmetic",
+      "reason": "unsupported word-level cell $xor",
+      "status": "unsupported"
+    },
+    {
+      "cell_area_um2": 35839.3728,
+      "cells": 1095,
+      "counts": {
+        "sand": 28,
+        "sbuf": 927,
+        "smaj": 76,
+        "sxor": 32,
+        "sxor3": 32
+      },
+      "depth": 15,
+      "graph_sha256": "d02b445723dd60ee8c98c7382dbb93f04239b99bae6a602bddba465ff693064e",
+      "key": "prefix.brent_kung.balanced",
+      "mapper": "prefix",
+      "rank": [
+        35839.3728,
+        15,
+        1095
+      ],
+      "reason": "higher rank",
+      "scheduler": "balanced",
+      "spines": 3,
+      "status": "unselected",
+      "strategy": "brent_kung",
+      "two_load_pairs": 243
+    },
+    {
+      "cell_area_um2": 35806.8416,
+      "cells": 1093,
+      "counts": {
+        "sand": 28,
+        "sbuf": 925,
+        "smaj": 76,
+        "sxor": 32,
+        "sxor3": 32
+      },
+      "depth": 15,
+      "graph_sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+      "key": "prefix.brent_kung.relay",
+      "mapper": "prefix",
+      "rank": [
+        35806.8416,
+        15,
+        1093
+      ],
+      "reason": "lowest rank, first in generation order on ties",
+      "scheduler": "relay",
+      "spines": 3,
+      "status": "selected",
+      "strategy": "brent_kung",
+      "two_load_pairs": 243
+    }
+  ],
+  "graph_sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+  "lef_sha256": {
+    "folded.lef": "667734e78e21c715287ecee7947e31e6e6216fd0a8900a8ff7e80cdd8ca288f7",
+    "narrow.lef": "e4e3a056e5ff40811cbc058c15877d2471beedda610fa341ce8b151462430e09"
+  },
+  "name": "rv32_surf_operation",
+  "proof": "RTL SAT",
+  "score": "area",
+  "selected": "prefix.brent_kung.relay"
+}

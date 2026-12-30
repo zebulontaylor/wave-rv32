@@ -1,0 +1,164 @@
+{
+  "graph_sha256": "e1c0ec23f433c0b30144e6be85f18f3940b6b607129824ca0a21b54cf8a17ed1",
+  "source": "Nominal event model with uniform 112 ps level spacing, uncalibrated.",
+  "period_ps": 760,
+  "latency": 3,
+  "input_ps": 200,
+  "tx_ps": [
+    320,
+    590
+  ],
+  "receiver_ps": 2100,
+  "levels": [
+    {
+      "assist_ps": [
+        310,
+        585
+      ],
+      "pulse_ps": [
+        432,
+        702
+      ]
+    },
+    {
+      "assist_ps": [
+        422,
+        697
+      ],
+      "pulse_ps": [
+        544,
+        814
+      ]
+    },
+    {
+      "assist_ps": [
+        534,
+        809
+      ],
+      "pulse_ps": [
+        656,
+        926
+      ]
+    },
+    {
+      "assist_ps": [
+        646,
+        921
+      ],
+      "pulse_ps": [
+        768,
+        1038
+      ]
+    },
+    {
+      "assist_ps": [
+        758,
+        1033
+      ],
+      "pulse_ps": [
+        880,
+        1150
+      ]
+    },
+    {
+      "assist_ps": [
+        870,
+        1145
+      ],
+      "pulse_ps": [
+        992,
+        1262
+      ]
+    },
+    {
+      "assist_ps": [
+        982,
+        1257
+      ],
+      "pulse_ps": [
+        1104,
+        1374
+      ]
+    },
+    {
+      "assist_ps": [
+        1094,
+        1369
+      ],
+      "pulse_ps": [
+        1216,
+        1486
+      ]
+    },
+    {
+      "assist_ps": [
+        1206,
+        1481
+      ],
+      "pulse_ps": [
+        1328,
+        1598
+      ]
+    },
+    {
+      "assist_ps": [
+        1318,
+        1593
+      ],
+      "pulse_ps": [
+        1440,
+        1710
+      ]
+    },
+    {
+      "assist_ps": [
+        1430,
+        1705
+      ],
+      "pulse_ps": [
+        1552,
+        1822
+      ]
+    },
+    {
+      "assist_ps": [
+        1542,
+        1817
+      ],
+      "pulse_ps": [
+        1664,
+        1934
+      ]
+    },
+    {
+      "assist_ps": [
+        1654,
+        1929
+      ],
+      "pulse_ps": [
+        1776,
+        2046
+      ]
+    },
+    {
+      "assist_ps": [
+        1766,
+        2041
+      ],
+      "pulse_ps": [
+        1888,
+        2158
+      ]
+    },
+    {
+      "assist_ps": [
+        1878,
+        2153
+      ],
+      "pulse_ps": [
+        2000,
+        2270
+      ]
+    }
+  ]
+}

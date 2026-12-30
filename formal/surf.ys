@@ -1,0 +1,20 @@
+read_verilog -sv rtl/rv32_surf_core.sv formal/surf.sv
+prep -top surf_bypass_properties -flatten
+sat -verify -prove correct 1 -show-inputs
+
+design -reset
+read_verilog -sv surfing/exec/rv32_surf_graph.sv rtl/rv32_surf_exec.sv rtl/rv32_surf_core.sv formal/surf.sv
+design -save surf
+chparam -set FLUSH 1 surf_cpu_properties
+prep -top surf_cpu_properties -flatten
+memory_map
+opt
+check -assert
+sat -verify -seq 26 -prove correct 1 -show-inputs -show-ports -show step,imem_addr,commit_pc,commit_rd,commit_data,commit_valid,stall,redirect,dmem_read,dmem_write,dmem_addr,dmem_wdata
+
+design -load surf
+prep -top surf_cpu_properties -flatten
+memory_map
+opt
+check -assert
+sat -verify -seq 26 -prove correct 1 -show-inputs -show-ports -show step,imem_addr,commit_pc,commit_rd,commit_data,commit_valid,stall,redirect,dmem_read,dmem_write,dmem_addr,dmem_wdata

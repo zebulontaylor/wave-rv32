@@ -1,0 +1,94 @@
+{
+  "clang": "clang version 22.1.8 (AlmaLinux OS Foundation 22.1.8-1.el10.alma.1)",
+  "image_sha256": "5764254f575261a6c36bd4d5b43694e50dfd4f4a07853891233d7cf1f6e38b2d",
+  "programs": {
+    "dot_c": {
+      "commits": 680,
+      "cycles": 1167,
+      "dot_product": 45805,
+      "dots": 96,
+      "events_sha256": "5b16040ad6a34864296d3abcceff90be9011f2ce4e9abaaf182f8d00220c076e",
+      "faults": 0,
+      "requests": 193,
+      "stalls": 288
+    },
+    "dot_kernel": {
+      "commits": 438,
+      "cycles": 514,
+      "dot_product": 45805,
+      "dots": 96,
+      "events_sha256": "1425459add4d6c5d0f3f0cf4583a793583cd4e9857064eb1fb1264872aa5ec99",
+      "faults": 0,
+      "requests": 193,
+      "stalls": 25
+    },
+    "dot_scalar_c": {
+      "commits": 19207,
+      "cycles": 22286,
+      "dot_product": 45805,
+      "dots": 0,
+      "events_sha256": "99d3491da69773ed0eff0c532787ee6acd171356cba8669d1b573157742aa55f",
+      "faults": 0,
+      "requests": 193,
+      "stalls": 1536
+    }
+  },
+  "programs_sha256": "3052433da46fe8316f555215ad19c51be0e460dad3a69cdca4f9ea6b0e45f2f2",
+  "reference": {
+    "dot_c": {
+      "commits": 680,
+      "cycles": 878,
+      "dots": 0,
+      "events_sha256": "9ca79c219c36e308cbb6064cfcdc427bef399a8bf99405924a2308275a13695e",
+      "faults": 96,
+      "requests": 193,
+      "stalls": 0
+    },
+    "dot_kernel": {
+      "commits": 438,
+      "cycles": 488,
+      "dots": 0,
+      "events_sha256": "389c264d0cf9ede074835ff2b90c22c346c3aa3b1590b90dac030e5e57679e41",
+      "faults": 96,
+      "requests": 193,
+      "stalls": 0
+    },
+    "dot_scalar_c": {
+      "commits": 19207,
+      "cycles": 20749,
+      "dot_product": 45805,
+      "dots": 0,
+      "events_sha256": "a2bc851a7d7b2f6860e580dd3253a43a79202520b9ba945c556d7bad016f9819",
+      "faults": 0,
+      "requests": 193,
+      "stalls": 0
+    }
+  },
+  "reference_sha256": "e07089b83085a03cad9fcf8bb22ee52f1e74fd81775b66d172a629051640e9b4",
+  "sources": {
+    "rtl/rv32_core.sv": "b3f0052c9166c6a17f8abe263afb16987d32cbc32d7febc7424907f9169b28dc",
+    "rtl/rv32_surf_dot8.sv": "f4cd00ed29d170980975e613be3144eaa4006bc41e069dad1d724fdad99b8c4f",
+    "rtl/rv32_surf_exec.sv": "59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60",
+    "rtl/rv32_surf_retimed.sv": "594a4e7ea5fdce85ac8c2ba0e964908002c119982862eb2548371dd5ca8d463f",
+    "rtl/sll.sv": "63466862173fbc37ba71f6b3593eebbe44ea0db8072c8ee188e69232f73d43f7",
+    "surfing/dot8/core.py": "47cfd0540726127c4266ecb9e6f196ad82241d09a83855f4d38a053fbebe699d",
+    "surfing/dot8/dot4.json": "223cb6b48995082b6f1ac75bb4011c0c8d75ef520b32358262e4992686ca6af8",
+    "surfing/dot8/emit.py": "dcc323b14ca1ddc3cf9cf2a0fe7bc89407ffecdc60f31ea31f463affc3cc574c",
+    "surfing/dot8/rv32_surf_dot_exec.sv": "3aed5ce8875a9ddf73850288fbc94151c640db1a209b55460b4ab2ad90276f06",
+    "surfing/dot8/rv32_surf_dot_pulses.sv": "835b32d4976e845b5d0363c293eb4cbd52bc5d1139d504233d8743814c8d9079",
+    "surfing/dot8/timing.json": "f5594258ff534fbda1db560a32a94b9c4d96b9c0861b2428b2b6008546acd5d3",
+    "surfing/exec/rv32_surf_graph.sv": "9de64c5a445a3786c2bf8e89d8fefd8fb63a93b84e3bec58c7493e7008804bb3",
+    "tb/rv32_surf.py": "7f65cce258b4c0cf0ce2afcad0f9bf85b6d9bb9501791521f2ecd29db8325c8d",
+    "tb/rv32_surf_checksum.c": "0780fff75b4d8dd2fa1002bd944c479a6cda132c1ab9340d5a5cf738b7306b0d",
+    "tb/rv32_surf_dot8.c": "56af491c46ac87e339283c1b87b2592cfdfb36256750c92371475fde6c13ea99",
+    "tb/rv32_surf_dot8.h": "1d34b42a42dc17d9d3ff150ba9d0c2ad53c25b96947543bdb01a4515307ffcd1",
+    "tb/rv32_surf_programs.py": "0c6b413c33bdb05be5a2babb06fe239db2b749b7b3a0fc9840b5c85d7a209595",
+    "tb/rv32_surf_tb.sv": "f6ec87d034246d417563f4f34c68b1fc046d8c4fc3394520cac40921bbd5d569",
+    "tb/rv32_tb.sv": "154fff5156c78b8977bbd60a7ce34c008929c796c792e51063130835fd8f5524"
+  },
+  "words": {
+    "dot_c": "008000ef 0380006f 00000513 20000593 04000613 38000693 00062703 0005a783 00458593 00f7070b 00a70533 00460613 fed594e3 00a02223 00008067",
+    "dot_kernel": "04000f93 1c000f13 000fa083 1c0fa283 004fa103 1c4fa303 008fa183 1c8fa383 00cfa203 1ccfa403 0050848b 0061050b 0071858b 0082060b 009686b3 00a70733 00b787b3 00c80833 010f8f93 fbef9ee3 00e680b3 01078133 002081b3 00302223",
+    "dot_scalar_c": "008000ef 0980006f 00000513 00000593 06000613 00000693 00259793 0407a703 2007a783 00800813 00f77893 01f79293 01e79313 01d79393 00189e13 41f35313 01c37333 00289e13 41f3d393 01c3f3b3 01c79e13 41f2d293 0112f2b3 00389893 41fe5e13 011e78b3 00475713 fff80813 00d286b3 00730333 006686b3 011686b3 0047d793 fa0812e3 00158593 00a68533 f8c592e3 00a02223 00008067"
+  }
+}

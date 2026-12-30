@@ -1,0 +1,181 @@
+{
+  "accepted_in_programs": 4307,
+  "first_captures": [
+    {
+      "capture": {
+        "hi": "000",
+        "hi_ps": "66391",
+        "issue": "1",
+        "lo": "000",
+        "lo_ps": "65751"
+      },
+      "edge_ps": 61620,
+      "hi": 0,
+      "lo": 0,
+      "program": "interrupt_dots"
+    },
+    {
+      "capture": {
+        "hi": "000",
+        "hi_ps": "72591",
+        "issue": "2",
+        "lo": "000",
+        "lo_ps": "71951"
+      },
+      "edge_ps": 67820,
+      "hi": 0,
+      "lo": 0,
+      "program": "interrupt_dots"
+    },
+    {
+      "capture": {
+        "hi": "000",
+        "hi_ps": "78791",
+        "issue": "3",
+        "lo": "000",
+        "lo_ps": "78151"
+      },
+      "edge_ps": 74020,
+      "hi": 0,
+      "lo": 0,
+      "program": "interrupt_dots"
+    },
+    {
+      "a": "ffffffff",
+      "b": "ffffffff",
+      "capture": {
+        "hi": "384",
+        "hi_ps": "110965791",
+        "issue": "4",
+        "lo": "384",
+        "lo_ps": "110965151"
+      },
+      "cycle": 6,
+      "edge_ps": 110961020,
+      "hi": 900,
+      "lo": 900,
+      "pc": "0000000c",
+      "program": "dot_directed",
+      "q": "00000708",
+      "rd": "03"
+    },
+    {
+      "a": "00000708",
+      "b": "00000708",
+      "capture": {
+        "hi": "000",
+        "hi_ps": "110984391",
+        "issue": "5",
+        "lo": "071",
+        "lo_ps": "110983751"
+      },
+      "cycle": 9,
+      "edge_ps": 110979620,
+      "hi": 0,
+      "lo": 113,
+      "pc": "00000010",
+      "program": "dot_directed",
+      "q": "00000071",
+      "rd": "04"
+    },
+    {
+      "a": "ffffffff",
+      "b": "ffffffff",
+      "capture": {
+        "hi": "384",
+        "hi_ps": "110990591",
+        "issue": "6",
+        "lo": "384",
+        "lo_ps": "110989951"
+      },
+      "cycle": 10,
+      "edge_ps": 110985820,
+      "hi": 900,
+      "lo": 900,
+      "pc": "00000014",
+      "program": "dot_directed",
+      "q": "00000708",
+      "rd": "05"
+    },
+    {
+      "a": "00000004",
+      "b": "00000008",
+      "capture": {
+        "hi": "000",
+        "hi_ps": "111002991",
+        "issue": "7",
+        "lo": "020",
+        "lo_ps": "111002351"
+      },
+      "cycle": 12,
+      "edge_ps": 110998220,
+      "hi": 0,
+      "lo": 32,
+      "pc": "0000001c",
+      "program": "dot_directed",
+      "q": "00000020",
+      "rd": "06"
+    },
+    {
+      "a": "ffffffff",
+      "b": "ffffffff",
+      "capture": {
+        "hi": "384",
+        "hi_ps": "111009191",
+        "issue": "8",
+        "lo": "384",
+        "lo_ps": "111008551"
+      },
+      "cycle": 13,
+      "edge_ps": 111004420,
+      "hi": 900,
+      "lo": 900,
+      "pc": "00000020",
+      "program": "dot_directed",
+      "q": "00000708",
+      "rd": "07"
+    }
+  ],
+  "interrupt_bursts": 3,
+  "logged_captures": 4310,
+  "sha256": {
+    "dot.hex": "5764254f575261a6c36bd4d5b43694e50dfd4f4a07853891233d7cf1f6e38b2d",
+    "dot4.json": "223cb6b48995082b6f1ac75bb4011c0c8d75ef520b32358262e4992686ca6af8",
+    "emit.py": "dcc323b14ca1ddc3cf9cf2a0fe7bc89407ffecdc60f31ea31f463affc3cc574c",
+    "rv32_surf_1.log": "3052433da46fe8316f555215ad19c51be0e460dad3a69cdca4f9ea6b0e45f2f2",
+    "rv32_surf_dot8.sv": "f4cd00ed29d170980975e613be3144eaa4006bc41e069dad1d724fdad99b8c4f",
+    "rv32_surf_dot_exec.sv": "3aed5ce8875a9ddf73850288fbc94151c640db1a209b55460b4ab2ad90276f06",
+    "rv32_surf_dot_pulses.sv": "835b32d4976e845b5d0363c293eb4cbd52bc5d1139d504233d8743814c8d9079",
+    "rv32_surf_tb.sv": "f6ec87d034246d417563f4f34c68b1fc046d8c4fc3394520cac40921bbd5d569",
+    "timing.json": "f5594258ff534fbda1db560a32a94b9c4d96b9c0861b2428b2b6008546acd5d3"
+  },
+  "witness": {
+    "a": "af26032d",
+    "b": "cd6e8ae6",
+    "capture": {
+      "hi": "19b",
+      "hi_ps": "112298791",
+      "issue": "27",
+      "lo": "088",
+      "lo_ps": "112298151"
+    },
+    "cycle": 23,
+    "edge_ps": 112294020,
+    "hi": 411,
+    "lo": 136,
+    "pc": "00000050",
+    "pre_rx_ps": 89,
+    "probe": {
+      "levels": "6,1",
+      "lo": "8ae6032d",
+      "old": "00a5",
+      "products": "c0c0dddd00600ee0",
+      "time_ps": "112296831",
+      "tx": "cd6eaf26",
+      "words": "2"
+    },
+    "program": "dot_burst",
+    "q": "00000223",
+    "rd": "04"
+  }
+}

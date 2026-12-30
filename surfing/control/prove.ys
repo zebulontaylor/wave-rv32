@@ -1,0 +1,13 @@
+# Run from wave-rv32. Reuse the same generated dual-rail path as the scalar unit.
+read_verilog -sv -noautowire surfing/exec/rv32_surf_graph.sv rtl/rv32_surf_exec.sv
+read_verilog -sv -noautowire surfing/control/rv32_surf_target.sv surfing/control/target_properties.sv
+hierarchy -check -top target_miter
+proc
+flatten
+techmap
+opt
+abc -g simple
+opt
+check -assert
+sat -seq 5 -set-at 1 reset 1 -prove-skip 1 -prove ok 1 -verify -timeout 60
+sat -seq 3 -prove-skip 2 -prove ok 1 -verify -timeout 60

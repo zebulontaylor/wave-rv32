@@ -1,0 +1,482 @@
+{
+  "passed": true,
+  "netlists_sha256": {
+    "and.spice": "f5018e3ee89e60e454bacb146fb7c74cb66244d96609984b648a4ffbf253e7b0",
+    "extra.spice": "6b0b4671685dd8e3e5e4d8c2b22a7a4a3b592800fcb6468462e15f75d40aa54d",
+    "folded.spice": "2f6060a1f80471c423c27b823303067602e72fcd47e75384789fafec5561616c",
+    "hd.spice": "5bd13969f41aa52934775571b22d8c08ba61a65673ceab682068fc8304a258fc",
+    "latch.spice": "fbe5be6e7af6d3ff69a1cb5ffceca30aeda66bcc8dd5fe8268f2208777b1900e",
+    "models.spice": "6cc47a962772d70a5ee33431b2a8ad0cf3c4bee31e07178d613e8c7acae14633",
+    "narrow.spice": "75cb1775b356797a1949e094899e5c435e9e19a455c7a9b64432d70a6766724b",
+    "run.sp": "c0b22b6087040f9f2dbb7e78a9188a098a3a76a0bf877b6e245aec045d96dc51"
+  },
+  "trace_payload_sha256": "685ea40e926c19efa99cc9adeddfd5e8ca51b890bd7f49dfcae6fbcb573e5521",
+  "steps": 3004,
+  "stop_ps": 14650,
+  "clocks": {
+    "bursts": [
+      {
+        "cpu_edge_ps": 800.0,
+        "fast_rise_ps": [
+          1541.272,
+          2301.415,
+          3061.57,
+          3821.678,
+          4581.858
+        ],
+        "spacing_ps": [
+          760.108,
+          760.18
+        ],
+        "select_offset_ps": 20.644,
+        "select_release_ps": 5718.865,
+        "switched_bits": 33,
+        "port_change_ps": [
+          431.341,
+          459.226
+        ]
+      },
+      {
+        "cpu_edge_ps": 7000.0,
+        "fast_rise_ps": [
+          1540.509,
+          2300.633,
+          3060.796,
+          3820.908,
+          4581.102
+        ],
+        "spacing_ps": [
+          760.112,
+          760.194
+        ],
+        "select_offset_ps": 20.583,
+        "select_release_ps": 5718.105,
+        "switched_bits": 3,
+        "port_change_ps": [
+          431.997,
+          453.3
+        ]
+      }
+    ],
+    "cpu": {
+      "rise_ps": [
+        800.0,
+        7000.0,
+        13200.0
+      ],
+      "fall_ps": [
+        1180.0,
+        7380.0,
+        13580.0
+      ],
+      "high_ps": [
+        380.0,
+        380.0
+      ],
+      "low_ps": [
+        5820.0,
+        5820.0
+      ],
+      "rise_slew": [
+        60.0,
+        60.0
+      ],
+      "fall_slew": [
+        60.0,
+        60.0
+      ]
+    },
+    "fast": {
+      "rise_ps": [
+        2341.272,
+        3101.415,
+        3861.57,
+        4621.678,
+        5381.858,
+        8540.509,
+        9300.633,
+        10060.796,
+        10820.908,
+        11581.102
+      ],
+      "fall_ps": [
+        2721.489,
+        3481.646,
+        4241.844,
+        5001.985,
+        5762.101,
+        8920.708,
+        9680.855,
+        10441.061,
+        11201.205,
+        11961.326
+      ],
+      "high_ps": [
+        380.199,
+        380.307
+      ],
+      "low_ps": [
+        379.834,
+        2778.408
+      ],
+      "rise_slew": [
+        46.549,
+        46.622
+      ],
+      "fall_slew": [
+        29.011,
+        29.106
+      ]
+    },
+    "select": {
+      "rise_ps": [
+        2361.916,
+        8561.092
+      ],
+      "fall_ps": [
+        6518.865,
+        12718.105
+      ],
+      "high_ps": [
+        4156.949,
+        4157.013
+      ],
+      "low_ps": [
+        2042.227,
+        2042.227
+      ],
+      "rise_slew": [
+        49.276,
+        49.339
+      ],
+      "fall_slew": [
+        54.379,
+        54.38
+      ]
+    }
+  },
+  "samples": [
+    {
+      "inputs": [
+        "000000001ffffffff",
+        "10000000100000000"
+      ],
+      "outputs": [
+        "00000000",
+        "ffffffff"
+      ],
+      "stable_ps": {
+        "first": [
+          -800.0,
+          7942.5
+        ],
+        "second": [
+          5192.5,
+          10532.5
+        ],
+        "out": [
+          5117.5,
+          10417.5
+        ]
+      }
+    },
+    {
+      "inputs": [
+        "0ffffffff80000000",
+        "1ffffffff00000001"
+      ],
+      "outputs": [
+        "7fffffff",
+        "00000002"
+      ],
+      "stable_ps": {
+        "first": [
+          4812.5,
+          7650.0
+        ],
+        "second": [
+          5137.5,
+          7650.0
+        ],
+        "out": [
+          5032.5,
+          7650.0
+        ]
+      }
+    }
+  ],
+  "pulses": {
+    "driver_pairs": 1158,
+    "receiver_pairs": 32,
+    "launches": 10,
+    "failures": {},
+    "useful_overlap": [
+      {
+        "level8_bits": 89,
+        "tx_bits": 65,
+        "common_high_ps": [
+          1283.286,
+          1466.879
+        ],
+        "width_ps": 183.593,
+        "tx2_before_rx1_ps": 529.002
+      },
+      {
+        "level8_bits": 89,
+        "tx_bits": 65,
+        "common_high_ps": [
+          1285.035,
+          1466.824
+        ],
+        "width_ps": 181.789,
+        "tx2_before_rx1_ps": 522.55
+      }
+    ]
+  },
+  "timing": {
+    "request": {
+      "measured_ps": {
+        "high_ps": [
+          380.0,
+          380.0
+        ],
+        "low_ps": [
+          5820.0,
+          5820.0
+        ],
+        "rise_slew": [
+          60.0,
+          60.0
+        ],
+        "fall_slew": [
+          60.0,
+          60.0
+        ],
+        "data_slew": [
+          24.272,
+          36.219
+        ],
+        "setup": [
+          272.5,
+          6477.5
+        ],
+        "hold": [
+          1450.0,
+          12087.5
+        ]
+      },
+      "budget_ps": {
+        "setup": 197,
+        "hold": 32,
+        "low_ps": 239
+      },
+      "slack_ps": {
+        "setup": 75.5,
+        "hold": 1418.0,
+        "low_ps": 5581.0
+      },
+      "passed": true
+    },
+    "input": {
+      "measured_ps": {
+        "high_ps": [
+          380.0,
+          380.0
+        ],
+        "low_ps": [
+          5820.0,
+          5820.0
+        ],
+        "rise_slew": [
+          60.0,
+          60.0
+        ],
+        "fall_slew": [
+          60.0,
+          60.0
+        ],
+        "data_slew": [
+          60.0,
+          60.0
+        ],
+        "setup": [
+          357.5,
+          13200.0
+        ],
+        "hold": [
+          1450.0,
+          13850.0
+        ]
+      },
+      "budget_ps": {
+        "setup": 170,
+        "hold": 38,
+        "high_ps": 266,
+        "low_ps": 302
+      },
+      "slack_ps": {
+        "setup": 187.5,
+        "hold": 1412.0,
+        "high_ps": 114.0,
+        "low_ps": 5518.0
+      },
+      "passed": true
+    },
+    "latch": {
+      "measured_ps": {
+        "high_ps": [
+          380.064,
+          386.908
+        ],
+        "low_ps": [
+          373.235,
+          2778.533
+        ],
+        "rise_slew": [
+          25.177,
+          76.267
+        ],
+        "fall_slew": [
+          23.373,
+          57.105
+        ],
+        "data_slew": [
+          14.372,
+          15.918
+        ],
+        "setup": [
+          390.03,
+          10454.373
+        ],
+        "hold": [
+          301.246,
+          12162.95
+        ],
+        "tx_pre": [
+          96.978,
+          10375.106
+        ],
+        "tx_post": [
+          142.332,
+          11589.04
+        ]
+      },
+      "budget_ps": {
+        "setup": 188,
+        "hold": 26,
+        "low_ps": 236,
+        "tx_pre": 20,
+        "tx_post": 26
+      },
+      "slack_ps": {
+        "setup": 202.03,
+        "hold": 275.246,
+        "low_ps": 137.235,
+        "tx_pre": 76.978,
+        "tx_post": 116.332
+      },
+      "passed": true
+    },
+    "capture": {
+      "measured_ps": {
+        "high_ps": [
+          377.175,
+          377.282
+        ],
+        "low_ps": [
+          382.87,
+          2781.434
+        ],
+        "rise_slew": [
+          29.488,
+          29.655
+        ],
+        "fall_slew": [
+          29.737,
+          29.786
+        ],
+        "data_slew": [
+          33.591,
+          33.97
+        ],
+        "setup": [
+          294.9,
+          6629.128
+        ],
+        "hold": [
+          221.057,
+          9047.6
+        ]
+      },
+      "budget_ps": {
+        "setup": 159,
+        "hold": 38,
+        "high_ps": 222,
+        "low_ps": 260
+      },
+      "slack_ps": {
+        "setup": 135.9,
+        "hold": 183.057,
+        "high_ps": 155.175,
+        "low_ps": 122.87
+      },
+      "passed": true
+    },
+    "save": {
+      "measured_ps": {
+        "high_ps": [
+          380.199,
+          380.307
+        ],
+        "low_ps": [
+          379.834,
+          2778.408
+        ],
+        "rise_slew": [
+          46.549,
+          46.622
+        ],
+        "fall_slew": [
+          29.011,
+          29.106
+        ],
+        "data_slew": [
+          35.285,
+          77.138
+        ],
+        "setup": [
+          308.602,
+          5663.602
+        ],
+        "hold": [
+          396.398,
+          6109.491
+        ]
+      },
+      "budget_ps": {
+        "setup": 179,
+        "hold": 38,
+        "high_ps": 249,
+        "low_ps": 286
+      },
+      "slack_ps": {
+        "setup": 129.602,
+        "hold": 358.398,
+        "high_ps": 131.199,
+        "low_ps": 93.834
+      },
+      "passed": true
+    }
+  },
+  "supply": {
+    "supply_charge_pc": 1599.036107,
+    "supply_energy_pj": 2878.264993,
+    "before_first_edge_pj": 0.811619,
+    "root_intervals_pj": [
+      1363.532726,
+      1448.530799,
+      65.38985
+    ]
+  },
+  "failures": []
+}

@@ -1,0 +1,4 @@
+{
+  "profile": "slow8000_profile.json",
+  "single_clock": [8000, 380, 255, 215, 550]
+}

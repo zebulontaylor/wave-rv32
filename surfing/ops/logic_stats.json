@@ -1,0 +1,25 @@
+{
+  "area_by_family_um2": {
+    "io": 3871.2128,
+    "logic": 40819.1488,
+    "relays": 51574.464,
+    "timing": 13623.0656
+  },
+  "capture_bits": 32,
+  "cell_area_um2": 109887.8912,
+  "counts": {
+    "sand": 1226,
+    "sbuf": 2290,
+    "smaj": 16,
+    "sxor": 96
+  },
+  "data_cells": 3628,
+  "depth": 26,
+  "graph_sha256": "8419f1cce50e0e28a527fa993b2ea242122196952828f2f0b72b3fe45c5a3543",
+  "launch_bits": 69,
+  "physical_cells": 4781,
+  "physical_pairs": 69,
+  "spines": 4,
+  "tt_estimated_latency_ps": 2708.481,
+  "tt_estimated_occupancy_ps": 727.561
+}

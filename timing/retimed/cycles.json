@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "rtl/sll.sv": "63466862173fbc37ba71f6b3593eebbe44ea0db8072c8ee188e69232f73d43f7",
+    "rtl/rv32_core.sv": "b3f0052c9166c6a17f8abe263afb16987d32cbc32d7febc7424907f9169b28dc",
+    "rtl/rv32_surf_exec.sv": "59c2e2d4e6ddf91a6634d416785d60913dc363d5f654fa442fc7de83aa7e1f60",
+    "rtl/rv32_surf_retimed.sv": "594a4e7ea5fdce85ac8c2ba0e964908002c119982862eb2548371dd5ca8d463f",
+    "rtl/rv32_surf_core.sv": "2009d195d506ceb7074939e1a0e6c3f986a092b5f7e64d711e98561461ea8492"
+  },
+  "clang": "clang version 22.1.8 (AlmaLinux OS Foundation 22.1.8-1.el10.alma.1)",
+  "programs_sha256": "1d0bb7ae49633aec10c78189bab7b688ebc92cedf7d1585dd857ed484ff252ef",
+  "cycles": {
+    "0": {
+      "original": 85,
+      "shifts": 28,
+      "independent": 10260,
+      "directed": 98,
+      "dependency": 260,
+      "mixed": 4680,
+      "sum": 1165,
+      "sum4": 595,
+      "shadow": 8158
+    },
+    "1": {
+      "original": 96,
+      "shifts": 33,
+      "independent": 10261,
+      "directed": 117,
+      "dependency": 516,
+      "mixed": 4892,
+      "sum": 1358,
+      "sum4": 597,
+      "shadow": 8465
+    },
+    "3": {
+      "original": 120,
+      "shifts": 43,
+      "independent": 10263,
+      "directed": 162,
+      "dependency": 1028,
+      "mixed": 5623,
+      "sum": 1746,
+      "sum4": 747,
+      "shadow": 9511
+    }
+  }
+}

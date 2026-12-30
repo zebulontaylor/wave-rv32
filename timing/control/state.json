@@ -1,0 +1,45 @@
+{
+  "ops": {
+    "bits": {
+      "register_file": 1024,
+      "pc": 32,
+      "id": 65,
+      "ex": 107,
+      "tags": 150,
+      "wb": 103,
+      "snapshots": 64,
+      "matches": 6,
+      "saved_target": 31,
+      "redirect_state": 3,
+      "return_valid": 6,
+      "scalar_banks": 97,
+      "target_banks": 96,
+      "logic_banks": 101,
+      "store_data": 0
+    },
+    "total": 1885,
+    "controller_sha256": "b152da6876331640982170af0d76cc8173a3174c9527732d2c7aca6644a06fab"
+  },
+  "fast": {
+    "bits": {
+      "register_file": 1024,
+      "pc": 32,
+      "id": 65,
+      "ex": 107,
+      "tags": 150,
+      "wb": 103,
+      "snapshots": 64,
+      "matches": 6,
+      "saved_target": 31,
+      "redirect_state": 3,
+      "return_valid": 6,
+      "scalar_banks": 97,
+      "target_banks": 96,
+      "logic_banks": 101,
+      "store_data": 33
+    },
+    "total": 1918,
+    "controller_sha256": "22432f7ccd3f72ec7124bd77e470b8f053e64e304bb7d0e9aadbacb6ff801119"
+  },
+  "script_sha256": "869e5cc6ad83c175f78273614a62cbfbaa4bfb8c4387b78dfe5373b83d000055"
+}
