@@ -1,6 +1,8 @@
 `timescale 1ns/1ps
 
-module rv32_core (
+module rv32_core #(
+    parameter bit PIPELINED_SLL = 0
+) (
     input  logic        clk,
     input  logic        reset,
 
@@ -40,7 +42,7 @@ module rv32_core (
 
     typedef struct packed {
         instruction_t instr;
-        logic load, store, fault;
+        logic load, store, fault, shift;
         logic [4:0] rd;
         logic [31:0] result, store_data;
     } memory_t;
@@ -48,6 +50,10 @@ module rv32_core (
     instruction_t id;
     execute_t decoded, ex;
     memory_t executed, mem;
+    instruction_t shift_mid;
+    logic [4:0] shift_mid_rd;
+    logic shift_launch, shift_wb, reads_ex, reads_mem;
+    logic [31:0] wb_data;
     logic [31:0] regs [0:31];
     logic [31:0] pc, insn, imm_i, imm_b, imm_j, imm_s;
     logic [31:0] a, b, shifted, target;
@@ -137,9 +143,17 @@ module rv32_core (
             decoded.b = writes_rd && commit_rd == decoded.rs2 ? commit_data : regs[decoded.rs2];
     end
 
-    // A load becomes available in WB. Hold fetch and decode for its consumer.
-    assign stall = id.valid && ex.instr.valid && ex.op == LW && ex.rd != 0 &&
-                   (ex.rd == decoded.rs1 || ex.rd == decoded.rs2);
+    assign reads_ex = ex.rd != 0 && (ex.rd == decoded.rs1 || ex.rd == decoded.rs2);
+    assign reads_mem = mem.rd != 0 && (mem.rd == decoded.rs1 || mem.rd == decoded.rs2);
+
+    // A shift launched at n owns WB at n+3. A normal EX at n+1 would
+    // collide with it. Another shift can use the following slot instead.
+    assign shift_launch = PIPELINED_SLL && !reset && ex.instr.valid && ex.op == SLL;
+    assign stall = id.valid && (
+        (ex.instr.valid && ex.op == LW && reads_ex) ||
+        (shift_launch && (decoded.op != SLL || reads_ex)) ||
+        (mem.shift && reads_mem)
+    );
 
     // MEM wins when two older instructions write the same register.
     always_comb begin
@@ -147,13 +161,17 @@ module rv32_core (
         b = ex.b;
         if (writes_rd && commit_rd == ex.rs1) a = commit_data;
         if (writes_rd && commit_rd == ex.rs2) b = commit_data;
-        if (mem.instr.valid && !mem.load && mem.rd != 0) begin
+        if (mem.instr.valid && !mem.load && !mem.shift && mem.rd != 0) begin
             if (mem.rd == ex.rs1) a = mem.result;
             if (mem.rd == ex.rs2) b = mem.result;
         end
     end
 
-    sll_comb shifter (.data(a), .shamt(b[4:0]), .result(shifted));
+    if (PIPELINED_SLL) begin : gen_pipe
+        sll_pipe shifter (.clk, .data(a), .shamt(b[4:0]), .result(shifted));
+    end else begin : gen_comb
+        sll_comb shifter (.data(a), .shamt(b[4:0]), .result(shifted));
+    end
 
     always_comb begin
         executed = '0;
@@ -166,7 +184,10 @@ module rv32_core (
         case (ex.op)
             ADD:    executed.result = a + b;
             SUB:    executed.result = a - b;
-            SLL:    executed.result = shifted;
+            SLL: begin
+                executed.shift = shift_launch;
+                if (!PIPELINED_SLL) executed.result = shifted;
+            end
             SLT:    executed.result = {31'b0, $signed(a) < $signed(b)};
             SLTU:   executed.result = {31'b0, a < b};
             XOR_OP: executed.result = a ^ b;
@@ -203,6 +224,7 @@ module rv32_core (
     assign dmem_read = !reset && mem.instr.valid && !mem.fault && mem.load;
     assign dmem_write = !reset && mem.instr.valid && !mem.fault && mem.store;
     assign writes_rd = commit_valid && commit_rd != 0;
+    assign commit_data = PIPELINED_SLL && shift_wb ? shifted : wb_data;
 
     always_ff @(posedge clk) begin
         if (reset) begin
@@ -215,7 +237,10 @@ module rv32_core (
             commit_insn <= 0;
             commit_fault <= 0;
             commit_rd <= 0;
-            commit_data <= 0;
+            wb_data <= 0;
+            shift_mid <= '0;
+            shift_mid_rd <= 0;
+            shift_wb <= 0;
             for (int i = 0; i < 32; i++) regs[i] <= 0;
         end else begin
             if (redirect) begin
@@ -232,12 +257,19 @@ module rv32_core (
                 ex <= decoded;
             end
             mem <= executed;
-            commit_valid <= mem.instr.valid;
-            commit_pc <= mem.instr.pc;
-            commit_insn <= mem.instr.insn;
-            commit_fault <= mem.fault;
-            commit_rd <= mem.rd;
-            commit_data <= mem.load ? dmem_rdata : mem.result;
+
+            // Only reset can kill a launched shift. EX redirects discard
+            // younger fetch/decode work and leave older tags in flight.
+            shift_mid <= mem.instr;
+            shift_mid.valid <= mem.shift;
+            shift_mid_rd <= mem.rd;
+            shift_wb <= shift_mid.valid;
+            commit_valid <= shift_mid.valid || (mem.instr.valid && !mem.shift);
+            commit_pc <= shift_mid.valid ? shift_mid.pc : mem.instr.pc;
+            commit_insn <= shift_mid.valid ? shift_mid.insn : mem.instr.insn;
+            commit_fault <= !shift_mid.valid && mem.fault;
+            commit_rd <= shift_mid.valid ? shift_mid_rd : mem.rd;
+            wb_data <= mem.load ? dmem_rdata : mem.result;
             if (writes_rd) regs[commit_rd] <= commit_data;
         end
     end

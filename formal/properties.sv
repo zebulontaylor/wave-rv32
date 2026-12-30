@@ -75,3 +75,61 @@ module cpu_properties (
         end
     end
 endmodule
+
+module cpu_shift_properties (
+    input logic clk,
+    input logic [31:0] dmem_rdata,
+    output logic correct
+);
+    logic [3:0] step = 0;
+    logic [31:0] sample;
+    logic [31:0] imem_addr, imem_rdata, dmem_addr, dmem_wdata;
+    logic [31:0] commit_pc, commit_insn, commit_data;
+    logic [4:0] commit_rd;
+    logic commit_valid, commit_fault, stall, redirect, dmem_read, dmem_write;
+    wire reset = step == 0;
+    wire [31:0] sum = (sample << 1) + (sample << 3);
+
+    rv32_core #(.PIPELINED_SLL(1)) dut (.*);
+
+    always_ff @(posedge clk) begin
+        step <= step + 1;
+        if (step == 4) sample <= dmem_rdata;
+    end
+
+    // The load feeds consecutive launches. ADD reads the first result
+    // in decode and takes the second on its WB bypass in execute.
+    always_comb begin
+        case (imem_addr)
+            0:  imem_rdata = 32'h00002083; // lw x1,0(x0)
+            4:  imem_rdata = 32'h00109113; // slli x2,x1,1
+            8:  imem_rdata = 32'h00309193; // slli x3,x1,3
+            12: imem_rdata = 32'h00310233; // add x4,x2,x3
+            16: imem_rdata = 32'h00402223; // sw x4,4(x0)
+            default: imem_rdata = 32'h00000013;
+        endcase
+    end
+
+    always_comb begin
+        correct = 1;
+        if (!reset) begin
+            correct = !redirect && stall == (step == 3 || step == 6 || step == 7)
+                      && dmem_read == (step == 4) && dmem_write == (step == 11)
+                      && (!dmem_read || dmem_addr == 0)
+                      && (!dmem_write || (dmem_addr == 4 && dmem_wdata == sum))
+                      && !(commit_valid && commit_fault);
+            case (step)
+                5:  correct = correct && commit_valid && commit_pc == 0 &&
+                              commit_rd == 1 && commit_data == sample;
+                8:  correct = correct && commit_valid && commit_pc == 4 &&
+                              commit_rd == 2 && commit_data == (sample << 1);
+                9:  correct = correct && commit_valid && commit_pc == 8 &&
+                              commit_rd == 3 && commit_data == (sample << 3);
+                11: correct = correct && commit_valid && commit_pc == 12 &&
+                              commit_rd == 4 && commit_data == sum;
+                12: correct = correct && commit_valid && commit_pc == 16 && commit_rd == 0;
+                default: correct = correct && !commit_valid;
+            endcase
+        end
+    end
+endmodule

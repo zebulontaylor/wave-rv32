@@ -10,3 +10,11 @@ memory_map
 opt
 # One reset step followed by eight instruction pipeline steps.
 sat -verify -seq 9 -prove correct 1 -show-inputs
+
+design -reset
+read_verilog -sv rtl/sll.sv rtl/rv32_core.sv formal/properties.sv
+prep -top cpu_shift_properties -flatten
+memory_map
+opt
+# Reset through the store's WB, including consecutive shift captures.
+sat -verify -seq 13 -prove correct 1 -show-inputs

@@ -2,14 +2,59 @@
 
 module rv32_tb;
     logic clk = 0;
-    logic reset = 1;
     always #5 clk <= !clk;
 
+    logic [31:0] data, pipe_result, wave_result;
+    logic [4:0] shamt;
+    logic shifts_done = 0;
+    sll_pipe pipe_dut (.clk, .data, .shamt, .result(pipe_result));
+    sll_wave wave_dut (.clk, .data, .shamt, .result(wave_result));
+
+    initial begin : shift_stream
+        logic [31:0] expected [0:63];
+        // Alternate small and large shifts, then drain both pipelines.
+        for (int i = 0; i < 66; i++) begin
+            data = 32'h9687_a53d ^ (32'h2759_bd15 * i);
+            shamt = i[0] ? ~i[5:1] : i[5:1];
+            if (i < 64) expected[i] = data << shamt;
+            @(negedge clk);
+            if (i >= 1 && i <= 64 && wave_result !== expected[i-1])
+                $fatal(1, "sll_wave RTL mismatch on launch %0d", i-1);
+            if (i >= 2 && pipe_result !== expected[i-2])
+                $fatal(1, "sll_pipe mismatch on launch %0d", i-2);
+        end
+        shifts_done = 1;
+    end
+
+    logic ref_done, pipe_done;
+    rv32_run reference (.clk, .done(ref_done));
+    rv32_run #(.PIPELINED_SLL(1)) trial (.clk, .done(pipe_done));
+
+    initial begin
+        wait (ref_done && pipe_done && shifts_done);
+        if (reference.retired != trial.retired || reference.requests != trial.requests)
+            $fatal(1, "Trace lengths differ");
+        for (int i = 0; i < reference.retired; i++)
+            if (reference.wb_trace[i] !== trial.wb_trace[i])
+                $fatal(1, "Retirement mismatch at index %0d", i);
+        for (int i = 0; i < reference.requests; i++)
+            if (reference.mem_trace[i] !== trial.mem_trace[i])
+                $fatal(1, "Memory mismatch at index %0d", i);
+        $display("PASS rv32_tb commits=%0d requests=%0d shifts=64", reference.retired, reference.requests);
+        $finish;
+    end
+endmodule
+
+module rv32_run #(parameter bit PIPELINED_SLL = 0) (input logic clk, output bit done);
+    logic reset = 1;
+    int trace_fd, retired, requests;
+    logic [101:0] wb_trace [0:99];
+    logic [96:0] mem_trace [0:15];
     logic [31:0] imem_addr, imem_rdata, dmem_addr, dmem_rdata, dmem_wdata;
     logic dmem_read, dmem_write, commit_valid, commit_fault, stall, redirect;
     logic [31:0] commit_pc, commit_insn, commit_data;
     logic [4:0] commit_rd;
-    rv32_core dut (.*);
+    rv32_core #(.PIPELINED_SLL(PIPELINED_SLL)) dut (.*);
 
     logic [31:0] rom [0:63], expected_data [0:63];
     logic [4:0] expected_rd [0:63];
@@ -26,7 +71,7 @@ module rv32_tb;
         expected_data[pc / 4] = data;
     endtask
 
-    initial begin
+    task automatic original_program;
         // Byte PC, instruction, expected destination and expected value.
         put(  0, 32'h00300093,  1,            3);  // addi x1, x0, 3
         put(  4, 32'h00208093,  1,            5);  // addi x1, x1, 2
@@ -92,31 +137,33 @@ module rv32_tb;
         put(244, 32'h00000013,  0,            0);  // bad: nop
         put(248, 32'h00000013,  0,            0);  // nop
         put(252, 32'h0000006f,  0,            0);  // jal x0, 0
-        repeat (2) @(negedge clk);
-        reset = 0;
-    end
+    endtask
 
-    logic [31:0] data, pipe_result, wave_result;
-    logic [4:0] shamt;
-    logic shifts_done = 0;
-    sll_pipe pipe_dut (.clk, .data, .shamt, .result(pipe_result));
-    sll_wave wave_dut (.clk, .data, .shamt, .result(wave_result));
-
-    initial begin : shift_stream
-        logic [31:0] expected [0:63];
-        // Alternate small and large shifts, then drain both pipelines.
-        for (int i = 0; i < 66; i++) begin
-            data = 32'h9687_a53d ^ (32'h2759_bd15 * i);
-            shamt = i[0] ? ~i[5:1] : i[5:1];
-            if (i < 64) expected[i] = data << shamt;
-            @(negedge clk);
-            if (i >= 1 && i <= 64 && wave_result !== expected[i-1])
-                $fatal(1, "sll_wave RTL mismatch on launch %0d", i-1);
-            if (i >= 2 && pipe_result !== expected[i-2])
-                $fatal(1, "sll_pipe mismatch on launch %0d", i-2);
-        end
-        shifts_done = 1;
-    end
+    task automatic shift_program;
+        put( 0, 32'h00300093,  1,     3);  // addi x1,x0,3
+        put( 4, 32'h00109113,  2,     6);  // slli x2,x1,1
+        put( 8, 32'h01f09193,  3, 32'h80000000); // slli x3,x1,31
+        put(12, 32'h00009213,  4,     3);  // slli x4,x1,0
+        put(16, 32'h004112b3,  5,    48);  // sll x5,x2,x4
+        put(20, 32'h00502023,  0,     0);  // sw x5,0(x0)
+        put(24, 32'h00002303,  6,    48);  // lw x6,0(x0)
+        put(28, 32'h00131393,  7,    96);  // slli x7,x6,1
+        put(32, 32'h00209393,  7,    12);  // slli x7,x1,2
+        put(36, 32'h00039663,  0,     0);  // bne x7,x0,+12
+        put(40, 32'h00309413,  8,    24);  // squashed slli
+        put(44, 32'h00102023,  0,     0);  // squashed sw
+        put(48, 32'h00809013,  0,     0);  // slli x0,x1,8
+        put(52, 32'h000094b3,  9,     3);  // sll x9,x1,x0
+        put(56, 32'h00c0006f,  0,     0);  // jal x0,+12
+        put(60, 32'h00002023,  0,     0);  // squashed sw
+        put(64, 32'h00001493,  9,     0);  // squashed slli
+        put(68, 32'h00002503, 10,    48);  // lw x10,0(x0)
+        put(72, 32'h00a485b3, 11,    51);  // add x11,x9,x10
+        put(76, 32'h00259613, 12,   204);  // slli x12,x11,2
+        put(80, 32'h00160693, 13,   205);  // addi x13,x12,1
+        put(84, 32'h00100713, 14,     1);  // addi x14,x0,1
+        for (int pc = 88; pc < 256; pc += 4) put(pc, 32'h00000013, 0, 0);
+    endtask
 
     task automatic check_access(input logic write, input int addr, input int value);
         if (dmem_write !== write || dmem_read !== !write || dmem_addr !== addr ||
@@ -125,15 +172,23 @@ module rv32_tb;
                    dmem_read, dmem_write, dmem_addr, dmem_wdata);
     endtask
 
-    initial begin : scoreboard
+    task automatic run_program(input bit stress);
         int transactions, stalls, redirects, commits, next_pc;
+        int launches, pairs, flushed;
+        logic [2:0] pending;
         logic expect_fault;
+        launches = 0;
+        pairs = 0;
+        flushed = 0;
+        pending = 0;
         transactions = 0;
         stalls = 0;
         redirects = 0;
         commits = 0;
         next_pc = 0;
-        wait (!reset);
+        @(negedge clk);
+        reset = 0;
+        $fdisplay(trace_fd, "program=%s", stress ? "shifts" : "original");
         // Sample the request in MEM and the older instruction in WB before
         // nonblocking assignments advance the pipeline on this edge.
         for (int cycle = 1; cycle <= 100; cycle++) begin
@@ -141,9 +196,29 @@ module rv32_tb;
             if ($isunknown({dmem_read, dmem_write, stall, redirect, commit_valid}))
                 $fatal(1, "Unknown control at cycle %0d", cycle);
             if (stall) stalls++;
-            if (redirect) redirects++;
+            if (redirect) begin
+                redirects++;
+                flushed += 1 + int'(dut.id.valid);
+            end
+            if (dut.shift_wb !== pending[2] || (dut.shift_wb && !commit_valid))
+                $fatal(1, "Shift WB tag mismatch at cycle %0d", cycle);
+            if (dut.shift_launch) begin
+                launches++;
+                if (pending[0]) pairs++;
+            end
+            pending = {pending[1:0], dut.shift_launch};
             if (dmem_write || dmem_read) begin
-                case (transactions)
+                mem_trace[requests] = {dut.mem.instr.pc, dmem_write, dmem_addr,
+                                       dmem_write ? dmem_wdata : dmem_rdata};
+                requests++;
+                $fdisplay(trace_fd, "%0d MEM pc=%0d write=%b addr=%h data=%h",
+                          cycle, dut.mem.instr.pc, dmem_write, dmem_addr, dmem_write ? dmem_wdata : dmem_rdata);
+                if (stress) case (transactions)
+                    0: check_access(1, 0, 48);
+                    1, 2: check_access(0, 0, 0);
+                    default: $fatal(1, "Extra memory access to %h", dmem_addr);
+                endcase
+                else case (transactions)
                     0: check_access(1, 0, 1280);
                     1: check_access(0, 0, 0);
                     2: check_access(1, 4, 1285);
@@ -164,8 +239,29 @@ module rv32_tb;
                     $fatal(1, "Expected PC %0d rd=%0d data=%h fault=%b, got PC %h insn=%h rd=%0d data=%h fault=%b",
                            next_pc, expected_rd[next_pc / 4], expected_data[next_pc / 4], expect_fault,
                            commit_pc, commit_insn, commit_rd, commit_data, commit_fault);
+                wb_trace[retired] = {commit_pc, commit_insn, commit_fault, commit_rd,
+                                     commit_rd == 0 ? 32'b0 : commit_data};
+                retired++;
+                $fdisplay(trace_fd, "%0d WB pc=%0d insn=%h fault=%b rd=%0d data=%h",
+                          cycle, commit_pc, commit_insn, commit_fault, commit_rd, commit_rd == 0 ? 0 : commit_data);
                 commits++;
-                case (next_pc)
+                if (next_pc == (stress ? 84 : 240)) begin
+                    $display("program=%s pipe=%b commits=%0d requests=%0d stalls=%0d redirects=%0d flushed=%0d cycles=%0d launches=%0d consecutive_pairs=%0d",
+                             stress ? "shifts" : "original", PIPELINED_SLL, commits, transactions, stalls,
+                             redirects, flushed, cycle, launches, pairs);
+                    if (transactions != (stress ? 3 : 8) || commits != (stress ? 18 : 58) ||
+                        redirects != (stress ? 2 : 10) || flushed != 2 * redirects ||
+                        stalls != (stress ? 2 : 3) + (PIPELINED_SLL ? (stress ? 9 : 3) : 0) ||
+                        cycle != commits + 4 + stalls + flushed || pending !== 0 ||
+                        launches != (PIPELINED_SLL ? (stress ? 9 : 2) : 0) ||
+                        pairs != (PIPELINED_SLL && stress ? 4 : 0))
+                        $fatal(1, "Unexpected program totals");
+                    @(negedge clk);
+                    reset = 1;
+                    return;
+                end
+                if (stress) next_pc += (next_pc == 36 || next_pc == 56) ? 12 : 4;
+                else case (next_pc)
                     52: next_pc = 64;
                     76: begin
                         next_pc = expected_data[72 / 4] == 0 ? 80 : 72;
@@ -175,18 +271,32 @@ module rv32_tb;
                     100: next_pc = 92;
                     96: next_pc = 108;
                     180, 188, 196, 204: next_pc += 8;
-                    240: begin
-                        if (!shifts_done || transactions != 8 || commits != 58 ||
-                            stalls != 3 || redirects != 10 || cycle != 85)
-                            $fatal(1, "Unexpected totals: accesses=%0d commits=%0d stalls=%0d redirects=%0d cycles=%0d",
-                                   transactions, commits, stalls, redirects, cycle);
-                        $display("PASS rv32_tb commits=58 stalls=3 redirects=10 cycles=85 shifts=64");
-                        $finish;
-                    end
                     default: next_pc += 4;
                 endcase
             end
         end
         $fatal(1, "Timeout waiting for PC %0d", next_pc);
+    endtask
+
+    initial begin
+        if (PIPELINED_SLL) trace_fd = $fopen("rv32_pipe.log", "w");
+        else trace_fd = $fopen("rv32_reference.log", "w");
+        if (trace_fd == 0) $fatal(1, "Cannot open CPU trace");
+        original_program();
+        @(negedge clk);
+        run_program(0);
+        shift_program();
+
+        // Reset after launching PC 4 and PC 8. The datapath drains while
+        // the next run checks for any stale WB tag or memory request.
+        @(negedge clk);
+        reset = 0;
+        repeat (5) @(negedge clk);
+        if (PIPELINED_SLL && !(dut.mem.shift && dut.shift_mid.valid))
+            $fatal(1, "Missing in-flight shifts at reset");
+        reset = 1;
+        run_program(1);
+        $fclose(trace_fd);
+        done = 1;
     end
 endmodule
