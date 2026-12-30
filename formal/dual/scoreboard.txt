@@ -1,0 +1,16 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+8f1c988025129d65fdd48d60d89f99fc97c1c9bf4c148bb06b12775e942e63bf surfing/dual/scoreboard/rv32_surf_scoreboard.sv
+9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0 surfing/control_burst/pair.sv
+b1886059029b57c98ef32110dcb0de582e7903dc794779d80acbbaa3f80e0302 formal/dual/isa.svh
+077113f95436706bc2314aabbce2cb7ed4a4893bc4745861707537e6dda9ff86 formal/dual/monitor.sv
+0b91106da864785d0e27f0bfedc0725c11f5caa5f6983c185ff57406b8a648bf formal/dual/prove.py
+8da93e32b8fe3150407d1e050949a488e7c21dcc49a138588413e777456477b1 formal/dual/owners.svh
+PASS SERIAL_WAW=0 20 proofs
+PASS SERIAL_WAW=1 21 proofs
+PASS SERIAL_WAW=0 detected lost-second
+PASS SERIAL_WAW=0 detected lost-age
+PASS SERIAL_WAW=0 detected poison
+PASS SERIAL_WAW=0 detected jump
+PASS SERIAL_WAW=1 detected pair-waw
+PASS SERIAL_WAW=1 detected early
+PASS SERIAL_WAW=1 detected late

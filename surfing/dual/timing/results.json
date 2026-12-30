@@ -1,0 +1,2184 @@
+{
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "sta": "2.7.0",
+  "libraries": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+  },
+  "single": {
+    "controller_sha256": "f9f8f2a964c9288529fea376a21e81634ac7b09bf2f03496b1ca0e388718a017",
+    "adder_sha256": "abe23ff8f4230552fbd922ec78a5b54e33fc1a68a7746f17443dbcbe2b30e6f7",
+    "slow_flops": 1805,
+    "pulse": {
+      "mapped_sha256": "961c70d0d5984f5183e536a2c128e7f48ea50e6e0766621bb633cbdc6db01af0",
+      "mapped_flops": 1837,
+      "mapped_sequential_um2": 36775.2704,
+      "mapped_um2": 91900.64,
+      "ordinary_adders_um2": 0,
+      "area_um2": 132699.7696,
+      "tt": {
+        "paths": {
+          "registers": {
+            "setup_ps": 4867,
+            "hold_ps": 331,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "pc": {
+            "setup_ps": 4867,
+            "hold_ps": 454,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "target": {
+            "setup_ps": 4846,
+            "hold_ps": 440,
+            "start": "decoded[57]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 460,
+            "hold_ps": 311,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 318,
+            "hold_ps": 121,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 1300,
+            "hold_ps": 329,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 329,
+            "hold_ps": 187,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1301,
+            "hold_ps": 329,
+            "start": "from_wb",
+            "end": "dmem_wdata[10]"
+          },
+          "reset": {
+            "setup_ps": 1781,
+            "hold_ps": 297,
+            "start": "reset",
+            "end": "decoded[65]"
+          },
+          "launch_first": {
+            "setup_ps": 3018,
+            "hold_ps": 467,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "input_first": {
+            "setup_ps": 570,
+            "hold_ps": 519,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 527,
+            "hold_ps": 478,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 548,
+            "hold_ps": 493,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 142,
+            "hold_ps": 15,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 591,
+            "hold_ps": 444,
+            "start": "first_q[26]",
+            "end": "lane[0].returned[26]"
+          }
+        },
+        "pulse_margin_ps": 56,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "burst": {
+          "clock_ps": 6200,
+          "earliest_first_ps": 825,
+          "first_ps": [
+            1548.485,
+            1550.157
+          ],
+          "limits_ps": {
+            "registers": 4867,
+            "reset": 1781,
+            "fetch": 3278,
+            "load": 4129,
+            "store": 3801,
+            "first_return": 5182,
+            "rearm": 4984,
+            "clear_before_cpu": 5730,
+            "drain": 4492
+          },
+          "select_window_ps": [
+            420.015,
+            569.359
+          ],
+          "select_guarded_ps": [
+            498.092,
+            547.149
+          ],
+          "margins_ps": {
+            "inputs": 723.485,
+            "transfer_setup": 75.332,
+            "transfer_hold": 392.284,
+            "select_early": 78.077,
+            "select_late": 22.21,
+            "drain_hold": 1210.253,
+            "pulse_width": 56,
+            "registers": 1333,
+            "reset": 4419,
+            "fetch": 2922,
+            "load": 2071,
+            "store": 2399,
+            "first_return": 1018,
+            "rearm": 1216,
+            "clear_before_cpu": 470,
+            "drain": 1708
+          },
+          "passed": true
+        },
+        "system_ps": {
+          "registers": 4867,
+          "reset": 1781,
+          "fetch": 3278,
+          "load": 4129,
+          "store": 3801
+        },
+        "limit": "registers",
+        "period_ps": 6200,
+        "eligible": true
+      },
+      "ff": {
+        "paths": {
+          "registers": {
+            "setup_ps": 2970,
+            "hold_ps": 205,
+            "start": "ex[55]",
+            "end": "decoded[65]"
+          },
+          "pc": {
+            "setup_ps": 2912,
+            "hold_ps": 272,
+            "start": "ex[55]",
+            "end": "imem_addr[16]"
+          },
+          "target": {
+            "setup_ps": 2964,
+            "hold_ps": 279,
+            "start": "decoded[61]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 313,
+            "hold_ps": 196,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 195,
+            "hold_ps": 67,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 844,
+            "hold_ps": 209,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 216,
+            "hold_ps": 100,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 837,
+            "hold_ps": 209,
+            "start": "from_wb",
+            "end": "dmem_wdata[13]"
+          },
+          "reset": {
+            "setup_ps": 1138,
+            "hold_ps": 189,
+            "start": "reset",
+            "end": "decoded[65]"
+          },
+          "launch_first": {
+            "setup_ps": 1855,
+            "hold_ps": 289,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "input_first": {
+            "setup_ps": 380,
+            "hold_ps": 327,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 359,
+            "hold_ps": 312,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 380,
+            "hold_ps": 329,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 108,
+            "hold_ps": 0,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 368,
+            "hold_ps": 266,
+            "start": "first_q[26]",
+            "end": "lane[0].returned[26]"
+          }
+        },
+        "pulse_margin_ps": 147,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "system_ps": {
+          "registers": 2970,
+          "reset": 1138,
+          "fetch": 3008,
+          "load": 3560,
+          "store": 3337
+        },
+        "limit": "load",
+        "period_ps": null,
+        "eligible": false
+      },
+      "ss": {
+        "paths": {
+          "registers": {
+            "setup_ps": 21060,
+            "hold_ps": 1153,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "pc": {
+            "setup_ps": 21060,
+            "hold_ps": 1543,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "target": {
+            "setup_ps": 20923,
+            "hold_ps": 1593,
+            "start": "decoded[57]",
+            "end": "direct_target[31]"
+          },
+          "fetch": {
+            "setup_ps": 1655,
+            "hold_ps": 1002,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 1571,
+            "hold_ps": 392,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 5278,
+            "hold_ps": 1039,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 1576,
+            "hold_ps": 623,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 5436,
+            "hold_ps": 1039,
+            "start": "from_wb",
+            "end": "dmem_wdata[13]"
+          },
+          "reset": {
+            "setup_ps": 7292,
+            "hold_ps": 1156,
+            "start": "reset",
+            "end": "commit_pc[9]"
+          },
+          "launch_first": {
+            "setup_ps": 13039,
+            "hold_ps": 1652,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "input_first": {
+            "setup_ps": 1984,
+            "hold_ps": 1791,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 1662,
+            "hold_ps": 1600,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 1761,
+            "hold_ps": 1675,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 814,
+            "hold_ps": 61,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 2530,
+            "hold_ps": 1724,
+            "start": "first_q[30]",
+            "end": "lane[0].returned[30]"
+          }
+        },
+        "pulse_margin_ps": -858,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 1869
+        },
+        "system_ps": {
+          "registers": 21060,
+          "reset": 7292,
+          "fetch": 5726,
+          "load": 9354,
+          "store": 7936
+        },
+        "limit": "registers",
+        "period_ps": null,
+        "eligible": false
+      }
+    },
+    "fixed": {
+      "mapped_sha256": "924d44db1d129ab528cc9a41c3ac89e00ac57c2ef2c6b656050f5ae93561626b",
+      "mapped_flops": 1805,
+      "mapped_sequential_um2": 36134.656,
+      "mapped_um2": 91526.5312,
+      "ordinary_adders_um2": 2533.68,
+      "area_um2": 91526.5312,
+      "tt": {
+        "paths": {
+          "registers": {
+            "setup_ps": 4867,
+            "hold_ps": 331,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "pc": {
+            "setup_ps": 4867,
+            "hold_ps": 454,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "target": {
+            "setup_ps": 4846,
+            "hold_ps": 440,
+            "start": "decoded[57]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 460,
+            "hold_ps": 311,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 318,
+            "hold_ps": 121,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 1300,
+            "hold_ps": 329,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 329,
+            "hold_ps": 187,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1301,
+            "hold_ps": 329,
+            "start": "from_wb",
+            "end": "dmem_wdata[10]"
+          },
+          "reset": {
+            "setup_ps": 1781,
+            "hold_ps": 297,
+            "start": "reset",
+            "end": "decoded[65]"
+          },
+          "launch_first": {
+            "setup_ps": 3018,
+            "hold_ps": 467,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "adder_first": {
+            "setup_ps": 4147,
+            "hold_ps": 620,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[30]"
+          }
+        },
+        "pulse_margin_ps": 2776,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 2109,
+        "system_ps": {
+          "registers": 4867,
+          "reset": 1781,
+          "fetch": 3278,
+          "load": 4129,
+          "store": 3801
+        },
+        "limit": "registers",
+        "period_ps": 4867,
+        "eligible": true
+      },
+      "ff": {
+        "paths": {
+          "registers": {
+            "setup_ps": 2970,
+            "hold_ps": 205,
+            "start": "ex[55]",
+            "end": "decoded[65]"
+          },
+          "pc": {
+            "setup_ps": 2912,
+            "hold_ps": 272,
+            "start": "ex[55]",
+            "end": "imem_addr[16]"
+          },
+          "target": {
+            "setup_ps": 2964,
+            "hold_ps": 279,
+            "start": "decoded[61]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 313,
+            "hold_ps": 196,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 195,
+            "hold_ps": 67,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 844,
+            "hold_ps": 209,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 216,
+            "hold_ps": 100,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 837,
+            "hold_ps": 209,
+            "start": "from_wb",
+            "end": "dmem_wdata[13]"
+          },
+          "reset": {
+            "setup_ps": 1138,
+            "hold_ps": 189,
+            "start": "reset",
+            "end": "decoded[65]"
+          },
+          "launch_first": {
+            "setup_ps": 1855,
+            "hold_ps": 289,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "adder_first": {
+            "setup_ps": 2536,
+            "hold_ps": 373,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[31]"
+          }
+        },
+        "pulse_margin_ps": 2867,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 1547,
+        "system_ps": {
+          "registers": 2970,
+          "reset": 1138,
+          "fetch": 3008,
+          "load": 3560,
+          "store": 3337
+        },
+        "limit": "load",
+        "period_ps": 3560,
+        "eligible": true
+      },
+      "ss": {
+        "paths": {
+          "registers": {
+            "setup_ps": 21060,
+            "hold_ps": 1153,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "pc": {
+            "setup_ps": 21060,
+            "hold_ps": 1543,
+            "start": "lane[0].src_a.select_q[5]",
+            "end": "imem_addr[31]"
+          },
+          "target": {
+            "setup_ps": 20923,
+            "hold_ps": 1593,
+            "start": "decoded[57]",
+            "end": "direct_target[31]"
+          },
+          "fetch": {
+            "setup_ps": 1655,
+            "hold_ps": 1002,
+            "start": "imem_addr[7]",
+            "end": "imem_addr[7]"
+          },
+          "instruction": {
+            "setup_ps": 1571,
+            "hold_ps": 392,
+            "start": "imem_rdata[2]",
+            "end": "decoded[57]"
+          },
+          "request": {
+            "setup_ps": 5278,
+            "hold_ps": 1039,
+            "start": "lane[0].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 1576,
+            "hold_ps": 623,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 5436,
+            "hold_ps": 1039,
+            "start": "from_wb",
+            "end": "dmem_wdata[13]"
+          },
+          "reset": {
+            "setup_ps": 7292,
+            "hold_ps": 1156,
+            "start": "reset",
+            "end": "commit_pc[9]"
+          },
+          "launch_first": {
+            "setup_ps": 13039,
+            "hold_ps": 1652,
+            "start": "ex[59]",
+            "end": "first_b[0]"
+          },
+          "adder_first": {
+            "setup_ps": 18515,
+            "hold_ps": 2082,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[30]"
+          }
+        },
+        "pulse_margin_ps": 1862,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 9292,
+        "system_ps": {
+          "registers": 21060,
+          "reset": 7292,
+          "fetch": 5726,
+          "load": 9354,
+          "store": 7936
+        },
+        "limit": "registers",
+        "period_ps": 21060,
+        "eligible": true
+      }
+    },
+    "early": {
+      "area_um2": 132677.248,
+      "tt": {
+        "period_ps": 5500,
+        "eligible": true,
+        "burst": {
+          "clock_ps": 5500,
+          "earliest_first_ps": 825,
+          "first_ps": [
+            993.013,
+            993.789
+          ],
+          "limits_ps": {
+            "registers": 4867,
+            "reset": 1781,
+            "fetch": 3278,
+            "load": 4129,
+            "store": 3801,
+            "first_return": 4626,
+            "rearm": 4983,
+            "clear_before_cpu": 5232.842,
+            "drain": 3936
+          },
+          "select_window_ps": [
+            420.016,
+            569.276
+          ],
+          "select_guarded_ps": [
+            497.862,
+            546.974
+          ],
+          "margins_ps": {
+            "inputs": 168.013,
+            "transfer_setup": 75.0,
+            "transfer_hold": 392.232,
+            "select_early": 77.846,
+            "select_late": 22.302,
+            "drain_hold": 1210.868,
+            "pulse_width": 56,
+            "registers": 633,
+            "reset": 3719,
+            "fetch": 2222,
+            "load": 1371,
+            "store": 1699,
+            "first_return": 874,
+            "rearm": 517,
+            "clear_before_cpu": 267.158,
+            "drain": 1564
+          },
+          "passed": true
+        }
+      }
+    },
+    "short": {
+      "area_um2": 132677.248,
+      "tt": {
+        "period_ps": 5200,
+        "eligible": true,
+        "burst": {
+          "clock_ps": 5200,
+          "earliest_first_ps": 825,
+          "first_ps": [
+            993.004,
+            993.789
+          ],
+          "limits_ps": {
+            "registers": 4867,
+            "reset": 1781,
+            "fetch": 3278,
+            "load": 4129,
+            "store": 3801,
+            "first_return": 4626,
+            "rearm": 4846,
+            "clear_before_cpu": 5096.075,
+            "drain": 3936
+          },
+          "select_window_ps": [
+            420.015,
+            569.276
+          ],
+          "select_guarded_ps": [
+            497.809,
+            546.974
+          ],
+          "margins_ps": {
+            "inputs": 168.004,
+            "transfer_setup": 75.0,
+            "transfer_hold": 392.232,
+            "select_early": 77.794,
+            "select_late": 22.302,
+            "drain_hold": 1074.082,
+            "pulse_width": 56,
+            "registers": 333,
+            "reset": 3419,
+            "fetch": 1922,
+            "load": 1071,
+            "store": 1399,
+            "first_return": 574,
+            "rearm": 354,
+            "clear_before_cpu": 103.925,
+            "drain": 1264
+          },
+          "passed": true
+        }
+      }
+    },
+    "other_clocks": {
+      "cpu5300": {
+        "clock_ps": 5300,
+        "earliest_first_ps": 825,
+        "first_ps": [
+          993.001,
+          993.789
+        ],
+        "limits_ps": {
+          "registers": 4867,
+          "reset": 1781,
+          "fetch": 3278,
+          "load": 4129,
+          "store": 3801,
+          "first_return": 4626,
+          "rearm": 4983,
+          "clear_before_cpu": 5232.842,
+          "drain": 3936
+        },
+        "select_window_ps": [
+          420.014,
+          569.276
+        ],
+        "select_guarded_ps": [
+          497.791,
+          546.974
+        ],
+        "margins_ps": {
+          "inputs": 168.001,
+          "transfer_setup": 75.0,
+          "transfer_hold": 392.232,
+          "select_early": 77.777,
+          "select_late": 22.302,
+          "drain_hold": 1210.86,
+          "pulse_width": 56,
+          "registers": 433,
+          "reset": 3519,
+          "fetch": 2022,
+          "load": 1171,
+          "store": 1499,
+          "first_return": 674,
+          "rearm": 317,
+          "clear_before_cpu": 67.158,
+          "drain": 1364
+        },
+        "passed": true
+      },
+      "cpu5200": {
+        "clock_ps": 5200,
+        "earliest_first_ps": 825,
+        "first_ps": [
+          993.01,
+          993.789
+        ],
+        "limits_ps": {
+          "registers": 4867,
+          "reset": 1781,
+          "fetch": 3278,
+          "load": 4129,
+          "store": 3801,
+          "first_return": 4626,
+          "rearm": 4983,
+          "clear_before_cpu": 5232.843,
+          "drain": 3936
+        },
+        "select_window_ps": [
+          420.015,
+          569.276
+        ],
+        "select_guarded_ps": [
+          497.745,
+          546.974
+        ],
+        "margins_ps": {
+          "inputs": 168.01,
+          "transfer_setup": 75.0,
+          "transfer_hold": 392.232,
+          "select_early": 77.73,
+          "select_late": 22.302,
+          "drain_hold": 1210.874,
+          "pulse_width": 56,
+          "registers": 333,
+          "reset": 3419,
+          "fetch": 1922,
+          "load": 1071,
+          "store": 1399,
+          "first_return": 574,
+          "rearm": 217,
+          "clear_before_cpu": -32.843,
+          "drain": 1264
+        },
+        "passed": false
+      }
+    }
+  },
+  "dual": {
+    "controller_sha256": "0692f02872403686dfaae4e9a76f319c7484c279c7bbd71a8c2851e130264a9a",
+    "adder_sha256": "abe23ff8f4230552fbd922ec78a5b54e33fc1a68a7746f17443dbcbe2b30e6f7",
+    "slow_flops": 2415,
+    "pulse": {
+      "mapped_sha256": "673d0de31023c4b90329ee4be443df236f463f625799697ece724fd4a70efe87",
+      "mapped_flops": 2447,
+      "mapped_sequential_um2": 48986.9824,
+      "mapped_um2": 153353.328,
+      "ordinary_adders_um2": 0,
+      "area_um2": 194152.4576,
+      "tt": {
+        "paths": {
+          "registers": {
+            "setup_ps": 4953,
+            "hold_ps": 328,
+            "start": "commit_data[1]",
+            "end": "imem_addr[26]"
+          },
+          "pc": {
+            "setup_ps": 4953,
+            "hold_ps": 455,
+            "start": "commit_data[1]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 4815,
+            "hold_ps": 439,
+            "start": "decoded[60]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 466,
+            "hold_ps": 311,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 436,
+            "hold_ps": 163,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 337,
+            "hold_ps": 170,
+            "start": "imem_rdata2[3]",
+            "end": "decoded2[58]"
+          },
+          "request": {
+            "setup_ps": 1775,
+            "hold_ps": 553,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 329,
+            "hold_ps": 187,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1775,
+            "hold_ps": 487,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_write"
+          },
+          "reset": {
+            "setup_ps": 3633,
+            "hold_ps": 114,
+            "start": "reset",
+            "end": "imem_addr[26]"
+          },
+          "launch_first": {
+            "setup_ps": 2713,
+            "hold_ps": 500,
+            "start": "ex[56]",
+            "end": "first_b[1]"
+          },
+          "input_first": {
+            "setup_ps": 570,
+            "hold_ps": 519,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "launch_second": {
+            "setup_ps": 2682,
+            "hold_ps": 481,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "input_second": {
+            "setup_ps": 577,
+            "hold_ps": 528,
+            "start": "second_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 527,
+            "hold_ps": 421,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 550,
+            "hold_ps": 490,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 142,
+            "hold_ps": 15,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 591,
+            "hold_ps": 444,
+            "start": "first_q[0]",
+            "end": "lane[0].returned[0]"
+          },
+          "second_return": {
+            "setup_ps": 418,
+            "hold_ps": 232,
+            "start": "macro_q[0]",
+            "end": "lane[1].returned[0]"
+          }
+        },
+        "pulse_margin_ps": 56,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "old_ps": [
+          316.216,
+          321.949
+        ],
+        "new_ps": [
+          259.82,
+          270.239
+        ],
+        "burst": {
+          "clock_ps": 6200,
+          "earliest_first_ps": 832,
+          "first_ps": [
+            1548.485,
+            1550.157
+          ],
+          "limits_ps": {
+            "registers": 4953,
+            "reset": 3633,
+            "fetch": 3402,
+            "load": 4604,
+            "store": 4275,
+            "first_return": 5182,
+            "rearm": 4986,
+            "clear_before_cpu": 5730,
+            "drain": 4492,
+            "second_return": 5559
+          },
+          "select_window_ps": [
+            420.015,
+            569.359
+          ],
+          "select_guarded_ps": [
+            441.092,
+            547.149
+          ],
+          "margins_ps": {
+            "inputs": 716.485,
+            "transfer_setup": 75.332,
+            "transfer_hold": 392.284,
+            "select_early": 21.077,
+            "select_late": 22.21,
+            "drain_hold": 1207.253,
+            "pulse_width": 56,
+            "enable_overlap": 45.977,
+            "registers": 1247,
+            "reset": 2567,
+            "fetch": 2798,
+            "load": 1596,
+            "store": 1925,
+            "first_return": 1018,
+            "rearm": 1214,
+            "clear_before_cpu": 470,
+            "drain": 1708,
+            "second_return": 641
+          },
+          "passed": true
+        },
+        "system_ps": {
+          "registers": 4953,
+          "reset": 3633,
+          "fetch": 3402,
+          "load": 4604,
+          "store": 4275
+        },
+        "limit": "registers",
+        "period_ps": 6200,
+        "eligible": true
+      },
+      "ff": {
+        "paths": {
+          "registers": {
+            "setup_ps": 3060,
+            "hold_ps": 203,
+            "start": "lane[0].returned[1]",
+            "end": "imem_addr[26]"
+          },
+          "pc": {
+            "setup_ps": 3060,
+            "hold_ps": 301,
+            "start": "lane[0].returned[1]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 2920,
+            "hold_ps": 279,
+            "start": "decoded[57]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 317,
+            "hold_ps": 197,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 282,
+            "hold_ps": 85,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 212,
+            "hold_ps": 85,
+            "start": "imem_rdata2[30]",
+            "end": "decoded2[85]"
+          },
+          "request": {
+            "setup_ps": 1090,
+            "hold_ps": 350,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "response": {
+            "setup_ps": 216,
+            "hold_ps": 100,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1090,
+            "hold_ps": 290,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "reset": {
+            "setup_ps": 2307,
+            "hold_ps": 77,
+            "start": "reset",
+            "end": "imem_addr[26]"
+          },
+          "launch_first": {
+            "setup_ps": 1734,
+            "hold_ps": 289,
+            "start": "ex[57]",
+            "end": "first_b[1]"
+          },
+          "input_first": {
+            "setup_ps": 380,
+            "hold_ps": 327,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "launch_second": {
+            "setup_ps": 1701,
+            "hold_ps": 307,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "input_second": {
+            "setup_ps": 385,
+            "hold_ps": 333,
+            "start": "second_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 359,
+            "hold_ps": 279,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 381,
+            "hold_ps": 327,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 108,
+            "hold_ps": 0,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 368,
+            "hold_ps": 266,
+            "start": "first_q[0]",
+            "end": "lane[0].returned[0]"
+          },
+          "second_return": {
+            "setup_ps": 265,
+            "hold_ps": 138,
+            "start": "macro_q[0]",
+            "end": "lane[1].returned[0]"
+          }
+        },
+        "pulse_margin_ps": 147,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "old_ps": [
+          216.223,
+          220.249
+        ],
+        "new_ps": [
+          175.384,
+          181.905
+        ],
+        "system_ps": {
+          "registers": 3060,
+          "reset": 2307,
+          "fetch": 3099,
+          "load": 3806,
+          "store": 3590
+        },
+        "limit": "load",
+        "period_ps": null,
+        "eligible": false
+      },
+      "ss": {
+        "paths": {
+          "registers": {
+            "setup_ps": 21471,
+            "hold_ps": 1148,
+            "start": "decoded2[68]",
+            "end": "decoded2[100]"
+          },
+          "pc": {
+            "setup_ps": 21313,
+            "hold_ps": 1511,
+            "start": "decoded2[68]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 20546,
+            "hold_ps": 1593,
+            "start": "decoded[60]",
+            "end": "direct_target[26]"
+          },
+          "fetch": {
+            "setup_ps": 1674,
+            "hold_ps": 1002,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 1902,
+            "hold_ps": 537,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 1556,
+            "hold_ps": 597,
+            "start": "imem_rdata2[3]",
+            "end": "decoded2[58]"
+          },
+          "request": {
+            "setup_ps": 6976,
+            "hold_ps": 2089,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "response": {
+            "setup_ps": 1575,
+            "hold_ps": 623,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 6976,
+            "hold_ps": 1488,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "reset": {
+            "setup_ps": 15075,
+            "hold_ps": 325,
+            "start": "reset",
+            "end": "decoded2[100]"
+          },
+          "launch_first": {
+            "setup_ps": 11431,
+            "hold_ps": 1777,
+            "start": "ex[56]",
+            "end": "first_b[1]"
+          },
+          "input_first": {
+            "setup_ps": 1994,
+            "hold_ps": 1789,
+            "start": "first_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "launch_second": {
+            "setup_ps": 11316,
+            "hold_ps": 1681,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "input_second": {
+            "setup_ps": 2022,
+            "hold_ps": 1802,
+            "start": "second_a[0]",
+            "end": "macro_tx[0]"
+          },
+          "select": {
+            "setup_ps": 1662,
+            "hold_ps": 1304,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "recover": {
+            "setup_ps": 1772,
+            "hold_ps": 1675,
+            "start": "select_second",
+            "end": "macro_tx[0]"
+          },
+          "handoff": {
+            "setup_ps": 814,
+            "hold_ps": 61,
+            "start": "macro_q[0]",
+            "end": "first_q[0]"
+          },
+          "first_return": {
+            "setup_ps": 2530,
+            "hold_ps": 1724,
+            "start": "first_q[30]",
+            "end": "lane[0].returned[30]"
+          },
+          "second_return": {
+            "setup_ps": 1975,
+            "hold_ps": 727,
+            "start": "macro_q[30]",
+            "end": "lane[1].returned[30]"
+          }
+        },
+        "pulse_margin_ps": -858,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 2479
+        },
+        "old_ps": [
+          969.719,
+          983.587
+        ],
+        "new_ps": [
+          711.493,
+          752.7
+        ],
+        "system_ps": {
+          "registers": 21471,
+          "reset": 15075,
+          "fetch": 6076,
+          "load": 11051,
+          "store": 9476
+        },
+        "limit": "registers",
+        "period_ps": null,
+        "eligible": false
+      }
+    },
+    "fixed": {
+      "mapped_sha256": "bf8757f9bc934c2cab6698ac8d95f00e82d5c4c94b37beb5a46780cdc56bef2c",
+      "mapped_flops": 2415,
+      "mapped_sequential_um2": 48346.368,
+      "mapped_um2": 155352.7456,
+      "ordinary_adders_um2": 5067.36,
+      "area_um2": 155352.7456,
+      "tt": {
+        "paths": {
+          "registers": {
+            "setup_ps": 4953,
+            "hold_ps": 328,
+            "start": "commit_data[1]",
+            "end": "imem_addr[26]"
+          },
+          "pc": {
+            "setup_ps": 4953,
+            "hold_ps": 455,
+            "start": "commit_data[1]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 4815,
+            "hold_ps": 439,
+            "start": "decoded[60]",
+            "end": "direct_target[22]"
+          },
+          "matches": {
+            "setup_ps": 3779,
+            "hold_ps": 576,
+            "start": "decoded2[57]",
+            "end": "lane[1].src_b.select_q[5]"
+          },
+          "snapshot": {
+            "setup_ps": 4562,
+            "hold_ps": 687,
+            "start": "decoded2[57]",
+            "end": "lane[1].src_b.snapshot[16]"
+          },
+          "fetch": {
+            "setup_ps": 466,
+            "hold_ps": 311,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 436,
+            "hold_ps": 163,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 337,
+            "hold_ps": 170,
+            "start": "imem_rdata2[3]",
+            "end": "decoded2[58]"
+          },
+          "request": {
+            "setup_ps": 1775,
+            "hold_ps": 553,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_read"
+          },
+          "response": {
+            "setup_ps": 329,
+            "hold_ps": 187,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1775,
+            "hold_ps": 487,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_write"
+          },
+          "reset": {
+            "setup_ps": 3633,
+            "hold_ps": 114,
+            "start": "reset",
+            "end": "imem_addr[26]"
+          },
+          "launch_first": {
+            "setup_ps": 2713,
+            "hold_ps": 500,
+            "start": "ex[56]",
+            "end": "first_b[1]"
+          },
+          "adder_first": {
+            "setup_ps": 4147,
+            "hold_ps": 620,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[30]"
+          },
+          "launch_second": {
+            "setup_ps": 2682,
+            "hold_ps": 481,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "adder_second": {
+            "setup_ps": 4147,
+            "hold_ps": 620,
+            "start": "second_b[8]",
+            "end": "lane[1].returned[30]"
+          }
+        },
+        "pulse_margin_ps": 2776,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 2152,
+        "system_ps": {
+          "registers": 4953,
+          "reset": 3633,
+          "fetch": 3402,
+          "load": 4604,
+          "store": 4275
+        },
+        "limit": "registers",
+        "period_ps": 4953,
+        "eligible": true
+      },
+      "ff": {
+        "paths": {
+          "registers": {
+            "setup_ps": 3060,
+            "hold_ps": 203,
+            "start": "lane[0].returned[1]",
+            "end": "imem_addr[26]"
+          },
+          "pc": {
+            "setup_ps": 3060,
+            "hold_ps": 301,
+            "start": "lane[0].returned[1]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 2920,
+            "hold_ps": 279,
+            "start": "decoded[57]",
+            "end": "direct_target[22]"
+          },
+          "fetch": {
+            "setup_ps": 317,
+            "hold_ps": 197,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 282,
+            "hold_ps": 85,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 212,
+            "hold_ps": 85,
+            "start": "imem_rdata2[30]",
+            "end": "decoded2[85]"
+          },
+          "request": {
+            "setup_ps": 1090,
+            "hold_ps": 350,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "response": {
+            "setup_ps": 216,
+            "hold_ps": 100,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 1090,
+            "hold_ps": 290,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "reset": {
+            "setup_ps": 2307,
+            "hold_ps": 77,
+            "start": "reset",
+            "end": "imem_addr[26]"
+          },
+          "launch_first": {
+            "setup_ps": 1734,
+            "hold_ps": 289,
+            "start": "ex[57]",
+            "end": "first_b[1]"
+          },
+          "adder_first": {
+            "setup_ps": 2536,
+            "hold_ps": 373,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[31]"
+          },
+          "launch_second": {
+            "setup_ps": 1701,
+            "hold_ps": 307,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "adder_second": {
+            "setup_ps": 2536,
+            "hold_ps": 373,
+            "start": "second_b[8]",
+            "end": "lane[1].returned[31]"
+          }
+        },
+        "pulse_margin_ps": 2867,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 1670,
+        "system_ps": {
+          "registers": 3060,
+          "reset": 2307,
+          "fetch": 3099,
+          "load": 3806,
+          "store": 3590
+        },
+        "limit": "load",
+        "period_ps": 3806,
+        "eligible": true
+      },
+      "ss": {
+        "paths": {
+          "registers": {
+            "setup_ps": 21471,
+            "hold_ps": 1148,
+            "start": "decoded2[68]",
+            "end": "decoded2[100]"
+          },
+          "pc": {
+            "setup_ps": 21313,
+            "hold_ps": 1511,
+            "start": "decoded2[68]",
+            "end": "imem_addr[26]"
+          },
+          "target": {
+            "setup_ps": 20546,
+            "hold_ps": 1593,
+            "start": "decoded[60]",
+            "end": "direct_target[26]"
+          },
+          "fetch": {
+            "setup_ps": 1674,
+            "hold_ps": 1002,
+            "start": "imem_addr[16]",
+            "end": "imem_addr[16]"
+          },
+          "instruction": {
+            "setup_ps": 1902,
+            "hold_ps": 537,
+            "start": "imem_rdata[31]",
+            "end": "decoded[86]"
+          },
+          "instruction2": {
+            "setup_ps": 1556,
+            "hold_ps": 597,
+            "start": "imem_rdata2[3]",
+            "end": "decoded2[58]"
+          },
+          "request": {
+            "setup_ps": 6976,
+            "hold_ps": 2089,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "response": {
+            "setup_ps": 1575,
+            "hold_ps": 623,
+            "start": "dmem_rdata[0]",
+            "end": "commit_data[0]"
+          },
+          "store": {
+            "setup_ps": 6976,
+            "hold_ps": 1488,
+            "start": "lane[1].returned[39]",
+            "end": "dmem_addr[0]"
+          },
+          "reset": {
+            "setup_ps": 15075,
+            "hold_ps": 325,
+            "start": "reset",
+            "end": "decoded2[100]"
+          },
+          "launch_first": {
+            "setup_ps": 11431,
+            "hold_ps": 1777,
+            "start": "ex[56]",
+            "end": "first_b[1]"
+          },
+          "adder_first": {
+            "setup_ps": 18515,
+            "hold_ps": 2082,
+            "start": "first_b[8]",
+            "end": "lane[0].returned[30]"
+          },
+          "launch_second": {
+            "setup_ps": 11316,
+            "hold_ps": 1681,
+            "start": "ex2[59]",
+            "end": "second_b[0]"
+          },
+          "adder_second": {
+            "setup_ps": 18515,
+            "hold_ps": 2082,
+            "start": "second_b[8]",
+            "end": "lane[1].returned[30]"
+          }
+        },
+        "pulse_margin_ps": 1862,
+        "violations": {
+          "max_slew": 0,
+          "max_capacitance": 0,
+          "max_fanout": 0,
+          "min_period": 0,
+          "min_pulse_width": 0
+        },
+        "projected_pulse_margin_ps": 9497,
+        "system_ps": {
+          "registers": 21471,
+          "reset": 15075,
+          "fetch": 6076,
+          "load": 11051,
+          "store": 9476
+        },
+        "limit": "registers",
+        "period_ps": 21471,
+        "eligible": true
+      }
+    },
+    "early": {
+      "area_um2": 194129.936,
+      "tt": {
+        "period_ps": 5500,
+        "eligible": true,
+        "burst": {
+          "clock_ps": 5500,
+          "earliest_first_ps": 832,
+          "first_ps": [
+            993.013,
+            993.789
+          ],
+          "limits_ps": {
+            "registers": 4953,
+            "reset": 3633,
+            "fetch": 3402,
+            "load": 4604,
+            "store": 4275,
+            "first_return": 4626,
+            "rearm": 4985,
+            "clear_before_cpu": 5232.842,
+            "drain": 3936,
+            "second_return": 5003
+          },
+          "select_window_ps": [
+            420.016,
+            569.276
+          ],
+          "select_guarded_ps": [
+            440.862,
+            546.974
+          ],
+          "margins_ps": {
+            "inputs": 161.013,
+            "transfer_setup": 75.0,
+            "transfer_hold": 392.232,
+            "select_early": 20.846,
+            "select_late": 22.302,
+            "drain_hold": 1207.868,
+            "pulse_width": 56,
+            "enable_overlap": 45.977,
+            "registers": 547,
+            "reset": 1867,
+            "fetch": 2098,
+            "load": 896,
+            "store": 1225,
+            "first_return": 874,
+            "rearm": 515,
+            "clear_before_cpu": 267.158,
+            "drain": 1564,
+            "second_return": 497
+          },
+          "passed": true
+        }
+      }
+    },
+    "short": {
+      "area_um2": 194129.936,
+      "tt": {
+        "period_ps": 5200,
+        "eligible": true,
+        "burst": {
+          "clock_ps": 5200,
+          "earliest_first_ps": 832,
+          "first_ps": [
+            993.004,
+            993.789
+          ],
+          "limits_ps": {
+            "registers": 4953,
+            "reset": 3633,
+            "fetch": 3402,
+            "load": 4604,
+            "store": 4275,
+            "first_return": 4626,
+            "rearm": 4848,
+            "clear_before_cpu": 5096.075,
+            "drain": 3936,
+            "second_return": 5003
+          },
+          "select_window_ps": [
+            420.015,
+            569.276
+          ],
+          "select_guarded_ps": [
+            440.809,
+            546.974
+          ],
+          "margins_ps": {
+            "inputs": 161.004,
+            "transfer_setup": 75.0,
+            "transfer_hold": 392.232,
+            "select_early": 20.794,
+            "select_late": 22.302,
+            "drain_hold": 1071.082,
+            "pulse_width": 56,
+            "enable_overlap": 45.977,
+            "registers": 247,
+            "reset": 1567,
+            "fetch": 1798,
+            "load": 596,
+            "store": 925,
+            "first_return": 574,
+            "rearm": 352,
+            "clear_before_cpu": 103.925,
+            "drain": 1264,
+            "second_return": 197
+          },
+          "passed": true
+        }
+      }
+    },
+    "other_clocks": {
+      "cpu5300": {
+        "clock_ps": 5300,
+        "earliest_first_ps": 832,
+        "first_ps": [
+          993.001,
+          993.789
+        ],
+        "limits_ps": {
+          "registers": 4953,
+          "reset": 3633,
+          "fetch": 3402,
+          "load": 4604,
+          "store": 4275,
+          "first_return": 4626,
+          "rearm": 4985,
+          "clear_before_cpu": 5232.842,
+          "drain": 3936,
+          "second_return": 5003
+        },
+        "select_window_ps": [
+          420.014,
+          569.276
+        ],
+        "select_guarded_ps": [
+          440.791,
+          546.974
+        ],
+        "margins_ps": {
+          "inputs": 161.001,
+          "transfer_setup": 75.0,
+          "transfer_hold": 392.232,
+          "select_early": 20.777,
+          "select_late": 22.302,
+          "drain_hold": 1207.86,
+          "pulse_width": 56,
+          "enable_overlap": 45.977,
+          "registers": 347,
+          "reset": 1667,
+          "fetch": 1898,
+          "load": 696,
+          "store": 1025,
+          "first_return": 674,
+          "rearm": 315,
+          "clear_before_cpu": 67.158,
+          "drain": 1364,
+          "second_return": 297
+        },
+        "passed": true
+      },
+      "cpu5200": {
+        "clock_ps": 5200,
+        "earliest_first_ps": 832,
+        "first_ps": [
+          993.01,
+          993.789
+        ],
+        "limits_ps": {
+          "registers": 4953,
+          "reset": 3633,
+          "fetch": 3402,
+          "load": 4604,
+          "store": 4275,
+          "first_return": 4626,
+          "rearm": 4985,
+          "clear_before_cpu": 5232.843,
+          "drain": 3936,
+          "second_return": 5003
+        },
+        "select_window_ps": [
+          420.015,
+          569.276
+        ],
+        "select_guarded_ps": [
+          440.745,
+          546.974
+        ],
+        "margins_ps": {
+          "inputs": 161.01,
+          "transfer_setup": 75.0,
+          "transfer_hold": 392.232,
+          "select_early": 20.73,
+          "select_late": 22.302,
+          "drain_hold": 1207.874,
+          "pulse_width": 56,
+          "enable_overlap": 45.977,
+          "registers": 247,
+          "reset": 1567,
+          "fetch": 1798,
+          "load": 596,
+          "store": 925,
+          "first_return": 574,
+          "rearm": 215,
+          "clear_before_cpu": -32.843,
+          "drain": 1264,
+          "second_return": 197
+        },
+        "passed": false
+      }
+    }
+  },
+  "reference": {
+    "tt": {
+      "paths": {
+        "registers": {
+          "setup_ps": 6863,
+          "hold_ps": 417,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "redirect": {
+          "setup_ps": 6863,
+          "hold_ps": 447,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "wb_feedback": {
+          "setup_ps": 6863,
+          "hold_ps": 657,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "fetch": {
+          "setup_ps": 466,
+          "hold_ps": 313,
+          "start": "imem_addr[2]",
+          "end": "imem_addr[2]"
+        },
+        "instruction": {
+          "setup_ps": 292,
+          "hold_ps": 123,
+          "start": "imem_rdata[10]",
+          "end": "decoded[126]"
+        },
+        "request": {
+          "setup_ps": 1188,
+          "hold_ps": 327,
+          "start": "mem[72]",
+          "end": "dmem_read"
+        },
+        "response": {
+          "setup_ps": 310,
+          "hold_ps": 148,
+          "start": "dmem_rdata[24]",
+          "end": "commit_data[24]"
+        },
+        "store": {
+          "setup_ps": 691,
+          "hold_ps": 304,
+          "start": "mem[137]",
+          "end": "dmem_write"
+        },
+        "reset": {
+          "setup_ps": 1631,
+          "hold_ps": 370,
+          "start": "reset",
+          "end": "regs[28][0]"
+        }
+      },
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0,
+        "min_period": 0,
+        "min_pulse_width": 0
+      },
+      "pulse_margin_ps": 89,
+      "system_ps": {
+        "registers": 6863,
+        "reset": 1631,
+        "fetch": 3258,
+        "load": 3998,
+        "store": 3191
+      },
+      "limit": "registers",
+      "period_ps": 6863,
+      "eligible": true
+    },
+    "ff": {
+      "paths": {
+        "registers": {
+          "setup_ps": 4264,
+          "hold_ps": 259,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "redirect": {
+          "setup_ps": 4264,
+          "hold_ps": 294,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "wb_feedback": {
+          "setup_ps": 4264,
+          "hold_ps": 413,
+          "start": "commit_rd[3]",
+          "end": "imem_addr[31]"
+        },
+        "fetch": {
+          "setup_ps": 317,
+          "hold_ps": 198,
+          "start": "imem_addr[2]",
+          "end": "imem_addr[2]"
+        },
+        "instruction": {
+          "setup_ps": 206,
+          "hold_ps": 71,
+          "start": "imem_rdata[10]",
+          "end": "decoded[126]"
+        },
+        "request": {
+          "setup_ps": 774,
+          "hold_ps": 208,
+          "start": "mem[72]",
+          "end": "dmem_read"
+        },
+        "response": {
+          "setup_ps": 198,
+          "hold_ps": 74,
+          "start": "dmem_rdata[24]",
+          "end": "commit_data[24]"
+        },
+        "store": {
+          "setup_ps": 449,
+          "hold_ps": 192,
+          "start": "mem[137]",
+          "end": "dmem_write"
+        },
+        "reset": {
+          "setup_ps": 1024,
+          "hold_ps": 237,
+          "start": "reset",
+          "end": "regs[28][0]"
+        }
+      },
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0,
+        "min_period": 0,
+        "min_pulse_width": 0
+      },
+      "pulse_margin_ps": 167,
+      "system_ps": {
+        "registers": 4264,
+        "reset": 1024,
+        "fetch": 3023,
+        "load": 3472,
+        "store": 2949
+      },
+      "limit": "registers",
+      "period_ps": 4264,
+      "eligible": true
+    },
+    "ss": {
+      "paths": {
+        "registers": {
+          "setup_ps": 31178,
+          "hold_ps": 1460,
+          "start": "commit_rd[2]",
+          "end": "imem_addr[31]"
+        },
+        "redirect": {
+          "setup_ps": 31178,
+          "hold_ps": 1483,
+          "start": "commit_rd[2]",
+          "end": "imem_addr[31]"
+        },
+        "wb_feedback": {
+          "setup_ps": 31178,
+          "hold_ps": 2182,
+          "start": "commit_rd[2]",
+          "end": "imem_addr[31]"
+        },
+        "fetch": {
+          "setup_ps": 1675,
+          "hold_ps": 1005,
+          "start": "imem_addr[2]",
+          "end": "imem_addr[2]"
+        },
+        "instruction": {
+          "setup_ps": 1360,
+          "hold_ps": 425,
+          "start": "imem_rdata[10]",
+          "end": "decoded[126]"
+        },
+        "request": {
+          "setup_ps": 4624,
+          "hold_ps": 1034,
+          "start": "mem[72]",
+          "end": "dmem_read"
+        },
+        "response": {
+          "setup_ps": 1577,
+          "hold_ps": 486,
+          "start": "dmem_rdata[29]",
+          "end": "commit_data[29]"
+        },
+        "store": {
+          "setup_ps": 2533,
+          "hold_ps": 991,
+          "start": "mem[137]",
+          "end": "dmem_write"
+        },
+        "reset": {
+          "setup_ps": 6546,
+          "hold_ps": 1120,
+          "start": "reset",
+          "end": "regs[28][0]"
+        }
+      },
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0,
+        "min_period": 0,
+        "min_pulse_width": 1531
+      },
+      "pulse_margin_ps": -570,
+      "system_ps": {
+        "registers": 31178,
+        "reset": 6546,
+        "fetch": 5535,
+        "load": 8701,
+        "store": 5033
+      },
+      "limit": "registers",
+      "period_ps": 31178,
+      "eligible": false
+    }
+  },
+  "memory_ps": 2500,
+  "inputs": {
+    "timing/control/ordinary_add.sv": "7cd705e0c0c6d58e334f2edf98941ede59b927edeaf8fbfb8652b96c7b27c4cf",
+    "surfing/control_burst/pair.sv": "9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0",
+    "surfing/control_burst/boundary.sv": "c6d7ef1f7c2f17f1c68137ae8da5edc710ec26ea1e4c67368b4773f052bb7071",
+    "surfing/dual/timing/fixed.sv": "7df19c21b5693a0dc1423c46d3bcab14418b287decbca0e62f259778baed0326",
+    "surfing/dual/timing/proof.sv": "1f550e2199263af7e8fc3f1d5d862f8310a4eee01f3f6c73303d528304c8b828",
+    "surfing/dual/timing/paths.tcl": "baae4b9fff0893ebfdbdfb3bd5c12d8b298ea50e0b0241cfc40abcd8e5c75084",
+    "surfing/dual/timing/compare.py": "15c3250d1ecafc6d2cd8311462cfb31d108d3835af7903e07a2604c1aad437f7",
+    "timing/surf/screen.py": "0a0a3ed9f272ff9b765ab0686e801bc439f324392708432b825b0a9a4789e6d9",
+    "timing/surf/l1.json": "42d3d7cf3afd1d881ebccfa3d17d2bfd47a4b32358f75333472075dffe706a5e",
+    "surfing/physical/preflight.json": "00c85afa22901c7dba3515d9479c49a887ce1d237da0db9dda89d29bc2642b83",
+    "../wave-physical/surfing/burst_clock/direct.json": "461fffb0c39277790a73b3bfe33ca9c295acf8f9f0dee52ae629390f6bd8ca07",
+    "../wave-physical/surfing/burst_clock/dual/results.json": "9ba1274553d6e405d4be6a45190878245900a2e97ea12308809cd98580bebf52",
+    "surfing/physical/measurements/estimated-tt-760-255-train/results.json": "8dccbdf7c9948518f9dad4adaea9cd0c0dc66112bf0a90194c99bacd62cebd4a",
+    "surfing/physical/measurements/estimated-tt-760-255-cpu/results.json": "124e34748ca01815f1ff16ed4305622acffbadce7e602c948f20ebdf89646045",
+    "surfing/dual/rv32_surf_dual.sv": "1d8e5f2181b6cce505861430cb441cf3e134faf2aa54a4566a5f3a54f8bd7c9f"
+  },
+  "interface": {
+    "first_stable_ps": [
+      2822.5,
+      3432.5
+    ],
+    "select_window_ps": [
+      420,
+      569.401
+    ]
+  }
+}

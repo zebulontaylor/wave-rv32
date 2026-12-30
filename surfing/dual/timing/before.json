@@ -1,0 +1,80 @@
+{
+  "full_width_target": {
+    "rtl_sha256": "81681e6e18c6d422f606a91219a30e68afbc25a436f278512188164eb4b8930f",
+    "mapped_sha256": "37413ffdc2dcb6d6a64c3cc12d26e2fb7d546bc68037b3202ae69bd7651d492c",
+    "mapped_um2": 149469.6032,
+    "mapped_flops": 2380,
+    "paths": {
+      "registers": {
+        "setup_ps": 6581,
+        "hold_ps": 328,
+        "start": "decoded[57]",
+        "end": "direct_target[31]"
+      },
+      "request": {
+        "setup_ps": 1740,
+        "hold_ps": 552,
+        "start": "lane[1].returned[39]",
+        "end": "dmem_read"
+      },
+      "response": {
+        "setup_ps": 329,
+        "hold_ps": 187,
+        "start": "dmem_rdata[26]",
+        "end": "commit_data2[26]"
+      },
+      "store": {
+        "setup_ps": 2969,
+        "hold_ps": 511,
+        "start": "lane[1].returned[38]",
+        "end": "dmem_wdata[18]"
+      }
+    },
+    "system_ps": {
+      "registers": 6581,
+      "reset": 1957,
+      "fetch": 3370,
+      "load": 4569,
+      "store": 5469
+    }
+  },
+  "unstaged_store": {
+    "rtl_sha256": "bb3a87e84f57b3303a8e34187a449932860601f38421cf9e065b0a63100487c6",
+    "mapped_sha256": "e9bb02f9bdc355d8ea92d3b35d24686f6a4a542a140a12679608f4a65df4266b",
+    "mapped_um2": 152138.4128,
+    "mapped_flops": 2412,
+    "paths": {
+      "registers": {
+        "setup_ps": 5022,
+        "hold_ps": 328,
+        "start": "decoded2[58]",
+        "end": "decoded2[100]"
+      },
+      "request": {
+        "setup_ps": 1993,
+        "hold_ps": 554,
+        "start": "lane[1].returned[38]",
+        "end": "dmem_addr[0]"
+      },
+      "response": {
+        "setup_ps": 330,
+        "hold_ps": 187,
+        "start": "dmem_rdata[28]",
+        "end": "commit_data2[28]"
+      },
+      "store": {
+        "setup_ps": 3427,
+        "hold_ps": 496,
+        "start": "lane[1].returned[38]",
+        "end": "dmem_wdata[10]"
+      }
+    },
+    "system_ps": {
+      "registers": 5022,
+      "reset": 4309,
+      "fetch": 3350,
+      "load": 4823,
+      "store": 5927
+    }
+  }
+}

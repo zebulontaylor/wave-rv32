@@ -1,0 +1,18 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+1bc4fa235f9b00c2d013a83c7a53d7eb06bf9026c1639401107ae9fd7b24e3a4 surfing/dual/scoreboard/rv32_surf_busy.sv
+ae3d8cdff3473e642f6a352d83e9c52eb06910257fbae16f977ff69869fd5a2f surfing/dual/scoreboard/rv32_surf_raw.sv
+9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0 surfing/control_burst/pair.sv
+b1886059029b57c98ef32110dcb0de582e7903dc794779d80acbbaa3f80e0302 formal/dual/isa.svh
+a5d028d2ab5c6b2d1535ec3b1b5032974c4be70aa44edaf52921225f34af313f formal/dual/monitor.sv
+b6f8a061ee109a3bbb441c9228c80843013c1e42b2476d046abe35c679a99653 formal/dual/prove.py
+PASS busy 17 proofs
+PASS raw 16 proofs
+PASS busy detected late-writer
+PASS busy detected load-hidden
+PASS busy detected faulted-link
+PASS raw detected immediate
+
+The original second-source input used x0 and did not expose the fault.
+Rerun with XOR x2,x3,x1 and the same CPU and monitor
+f28dde5408e8500146d4d471823e6add3d90e7f6f864f46b82be3e6f71a72e37  formal/dual/prove.py
+PASS raw detected second-source

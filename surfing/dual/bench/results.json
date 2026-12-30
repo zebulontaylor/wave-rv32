@@ -1,0 +1,3156 @@
+{
+  "seed": 1362763814,
+  "clang": "clang version 22.1.8 (AlmaLinux OS Foundation 22.1.8-1.el10.alma.1)",
+  "image_sha256": "5003cc5ca46f551bb5e496a9d711a50c1d103b24b061162702d659a04c621173",
+  "vcs": "Y-2026.03_Full64",
+  "inputs": {
+    "rtl/sll.sv": "63466862173fbc37ba71f6b3593eebbe44ea0db8072c8ee188e69232f73d43f7",
+    "rtl/rv32_core.sv": "b3f0052c9166c6a17f8abe263afb16987d32cbc32d7febc7424907f9169b28dc",
+    "surfing/control_burst/pair.sv": "9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0",
+    "surfing/dual/rv32_surf_dual.sv": "1d8e5f2181b6cce505861430cb441cf3e134faf2aa54a4566a5f3a54f8bd7c9f",
+    "surfing/dual/bench/rv32_dual_tb.sv": "d708718a58e68368e0c5ccf100c62752dccbfbacd313e75d05ce26b191fd157f",
+    "build/rv32_surf/dual.hex": "5003cc5ca46f551bb5e496a9d711a50c1d103b24b061162702d659a04c621173",
+    "tb/rv32_surf.py": "7f65cce258b4c0cf0ce2afcad0f9bf85b6d9bb9501791521f2ecd29db8325c8d",
+    "tb/rv32_surf_programs.py": "0c6b413c33bdb05be5a2babb06fe239db2b749b7b3a0fc9840b5c85d7a209595",
+    "tb/rv32_tb.sv": "154fff5156c78b8977bbd60a7ce34c008929c796c792e51063130835fd8f5524",
+    "tb/rv32_surf_checksum.c": "0780fff75b4d8dd2fa1002bd944c479a6cda132c1ab9340d5a5cf738b7306b0d",
+    "surfing/dual/bench/run.py": "558a7b624dbb13142ba8cdff21ac385b61705a992181793a1f095976156061e5",
+    "build/rv32_surf/rv32_surf_burst_pulses.sv": "c5274d7090731ca390f468c1d2c6015508b601e36109b440c604806d58c69cef",
+    "surfing/control_burst/generate.py": "71458b66191b32d02aa734562792f3a6ad49a28ae17b6ece92ecc01c1c427e94",
+    "surfing/exec/graph.json": "547b5bc292428d17512372112bd8bcd9958f0ddf458978fc84b251b0d5e66952",
+    "surfing/exec/pulses.py": "8f719e8cde38b96a11326f093c36fa6ed65966ed14d7aa00788e91c4f8e51f90",
+    "surfing/exec/profiles/calibrated.json": "6677bd15bd54ed631278ad4db8c8f89b4f09ceeaa11a90492acb6339baad0163",
+    "build/rv32_surf/rv32_surf_early_pulses.sv": "df88013ec0acf371b42e5dc8c63c5aa0c9f07ae48c78211b87e98d25743d3636",
+    "build/rv32_surf/early_pair.sv": "2cc60dbd9c1023bc82f2d1f1147c54d88eac6e9c9deba07fa39ca8322ce0acc7",
+    "surfing/control_burst/early.py": "752806f397df4a985befdaa3d7729462bd504993637144e9a2ffe92acc382047",
+    "build/rv32_surf/rv32_surf_short_pulses.sv": "a5e2edd8332ed101ffe0b2cec6a703239ddf3719cc16c3cb1e6b06438e5c9d32",
+    "build/rv32_surf/short_pair.sv": "5a7ae667c0bb3a6fb36e5c6d505ac33aef7683a31b285a6bc491c681835c0739",
+    "surfing/dual/scoreboard/rv32_surf_scoreboard.sv": "8f1c988025129d65fdd48d60d89f99fc97c1c9bf4c148bb06b12775e942e63bf",
+    "build/rv32_surf/scoreboard.hex": "5003cc5ca46f551bb5e496a9d711a50c1d103b24b061162702d659a04c621173",
+    "surfing/dual/scoreboard/rv32_surf_busy.sv": "1bc4fa235f9b00c2d013a83c7a53d7eb06bf9026c1639401107ae9fd7b24e3a4",
+    "surfing/dual/scoreboard/rv32_surf_raw.sv": "ae3d8cdff3473e642f6a352d83e9c52eb06910257fbae16f977ff69869fd5a2f"
+  },
+  "trace_sha256": {
+    "reference": "e602f65743ce37d27d9ef278d98ad13b0a816317df5117aa394639e65b70f0d8",
+    "single": "40fec9ffb0e1e4e88e0f8e001aace300fb1ec95080d9dd0d25f0f183262321ae",
+    "dual": "f3a860cb123307af817f89698e90c7212a71d9e645fc54ac35531103b4b74612",
+    "scoreboard": "f3a860cb123307af817f89698e90c7212a71d9e645fc54ac35531103b4b74612",
+    "serial": "a46efe0bd8933907c56b64cadd5870beab5f03020a1ae831a53a76c9a2d7ca42",
+    "busy": "f3a860cb123307af817f89698e90c7212a71d9e645fc54ac35531103b4b74612",
+    "raw": "f3a860cb123307af817f89698e90c7212a71d9e645fc54ac35531103b4b74612"
+  },
+  "independent": {
+    "6200": [
+      {
+        "issue": 11,
+        "retire": 14,
+        "instructions": [
+          {
+            "pc": 64,
+            "word": "01df00b3",
+            "op": "add",
+            "a": "ffffffff",
+            "b": "00000001",
+            "result": "00000000"
+          },
+          {
+            "pc": 68,
+            "word": "41d00133",
+            "op": "sub",
+            "a": "00000000",
+            "b": "00000001",
+            "result": "ffffffff"
+          }
+        ],
+        "edge_ps": 818020,
+        "tx1_ps": 820079,
+        "tx2_ps": 820839,
+        "sample_ps": 820926,
+        "rx1_ps": 821444,
+        "tail_ps": 821773,
+        "level8": "1855eaaaaaaaaaaaab82a9e",
+        "tx": "10000000100000000",
+        "before": "000000001ffffffff",
+        "after": "10000000100000000"
+      },
+      {
+        "issue": 12,
+        "retire": 15,
+        "instructions": [
+          {
+            "pc": 72,
+            "word": "ffff8193",
+            "op": "add",
+            "a": "80000000",
+            "b": "ffffffff",
+            "result": "7fffffff"
+          },
+          {
+            "pc": 76,
+            "word": "41ee8233",
+            "op": "sub",
+            "a": "00000001",
+            "b": "ffffffff",
+            "result": "00000002"
+          }
+        ],
+        "edge_ps": 824220,
+        "tx1_ps": 826279,
+        "tx2_ps": 827039,
+        "sample_ps": 827126,
+        "rx1_ps": 827644,
+        "tail_ps": 827973,
+        "level8": "1054155555555555557aa1f",
+        "tx": "1ffffffff00000001",
+        "before": "0ffffffff80000000",
+        "after": "1ffffffff00000001"
+      },
+      {
+        "issue": 13,
+        "retire": 16,
+        "instructions": [
+          {
+            "pc": 80,
+            "word": "01ff82b3",
+            "op": "add",
+            "a": "80000000",
+            "b": "80000000",
+            "result": "00000000"
+          },
+          {
+            "pc": 84,
+            "word": "41df8333",
+            "op": "sub",
+            "a": "80000000",
+            "b": "00000001",
+            "result": "7fffffff"
+          }
+        ],
+        "edge_ps": 830420,
+        "tx1_ps": 832479,
+        "tx2_ps": 833239,
+        "sample_ps": 833326,
+        "rx1_ps": 833844,
+        "tail_ps": 834173,
+        "level8": "10000000000000000040000",
+        "tx": "10000000180000000",
+        "before": "08000000080000000",
+        "after": "10000000180000000"
+      }
+    ],
+    "5500": [
+      {
+        "issue": 11,
+        "retire": 14,
+        "instructions": [
+          {
+            "pc": 64,
+            "word": "01df00b3",
+            "op": "add",
+            "a": "ffffffff",
+            "b": "00000001",
+            "result": "00000000"
+          },
+          {
+            "pc": 68,
+            "word": "41d00133",
+            "op": "sub",
+            "a": "00000000",
+            "b": "00000001",
+            "result": "ffffffff"
+          }
+        ],
+        "edge_ps": 725620,
+        "tx1_ps": 727129,
+        "tx2_ps": 727889,
+        "sample_ps": 727976,
+        "rx1_ps": 728494,
+        "tail_ps": 728823,
+        "level8": "1855eaaaaaaaaaaaab82a9e",
+        "tx": "10000000100000000",
+        "before": "000000001ffffffff",
+        "after": "10000000100000000"
+      },
+      {
+        "issue": 12,
+        "retire": 15,
+        "instructions": [
+          {
+            "pc": 72,
+            "word": "ffff8193",
+            "op": "add",
+            "a": "80000000",
+            "b": "ffffffff",
+            "result": "7fffffff"
+          },
+          {
+            "pc": 76,
+            "word": "41ee8233",
+            "op": "sub",
+            "a": "00000001",
+            "b": "ffffffff",
+            "result": "00000002"
+          }
+        ],
+        "edge_ps": 731120,
+        "tx1_ps": 732629,
+        "tx2_ps": 733389,
+        "sample_ps": 733476,
+        "rx1_ps": 733994,
+        "tail_ps": 734323,
+        "level8": "1054155555555555557aa1f",
+        "tx": "1ffffffff00000001",
+        "before": "0ffffffff80000000",
+        "after": "1ffffffff00000001"
+      },
+      {
+        "issue": 13,
+        "retire": 16,
+        "instructions": [
+          {
+            "pc": 80,
+            "word": "01ff82b3",
+            "op": "add",
+            "a": "80000000",
+            "b": "80000000",
+            "result": "00000000"
+          },
+          {
+            "pc": 84,
+            "word": "41df8333",
+            "op": "sub",
+            "a": "80000000",
+            "b": "00000001",
+            "result": "7fffffff"
+          }
+        ],
+        "edge_ps": 736620,
+        "tx1_ps": 738129,
+        "tx2_ps": 738889,
+        "sample_ps": 738976,
+        "rx1_ps": 739494,
+        "tail_ps": 739823,
+        "level8": "10000000000000000040000",
+        "tx": "10000000180000000",
+        "before": "08000000080000000",
+        "after": "10000000180000000"
+      }
+    ],
+    "5200": [
+      {
+        "issue": 11,
+        "retire": 14,
+        "instructions": [
+          {
+            "pc": 64,
+            "word": "01df00b3",
+            "op": "add",
+            "a": "ffffffff",
+            "b": "00000001",
+            "result": "00000000"
+          },
+          {
+            "pc": 68,
+            "word": "41d00133",
+            "op": "sub",
+            "a": "00000000",
+            "b": "00000001",
+            "result": "ffffffff"
+          }
+        ],
+        "edge_ps": 686020,
+        "tx1_ps": 687529,
+        "tx2_ps": 688289,
+        "sample_ps": 688376,
+        "rx1_ps": 688894,
+        "tail_ps": 689223,
+        "level8": "1855eaaaaaaaaaaaab82a9e",
+        "tx": "10000000100000000",
+        "before": "000000001ffffffff",
+        "after": "10000000100000000"
+      },
+      {
+        "issue": 12,
+        "retire": 15,
+        "instructions": [
+          {
+            "pc": 72,
+            "word": "ffff8193",
+            "op": "add",
+            "a": "80000000",
+            "b": "ffffffff",
+            "result": "7fffffff"
+          },
+          {
+            "pc": 76,
+            "word": "41ee8233",
+            "op": "sub",
+            "a": "00000001",
+            "b": "ffffffff",
+            "result": "00000002"
+          }
+        ],
+        "edge_ps": 691220,
+        "tx1_ps": 692729,
+        "tx2_ps": 693489,
+        "sample_ps": 693576,
+        "rx1_ps": 694094,
+        "tail_ps": 694423,
+        "level8": "1054155555555555557aa1f",
+        "tx": "1ffffffff00000001",
+        "before": "0ffffffff80000000",
+        "after": "1ffffffff00000001"
+      },
+      {
+        "issue": 13,
+        "retire": 16,
+        "instructions": [
+          {
+            "pc": 80,
+            "word": "01ff82b3",
+            "op": "add",
+            "a": "80000000",
+            "b": "80000000",
+            "result": "00000000"
+          },
+          {
+            "pc": 84,
+            "word": "41df8333",
+            "op": "sub",
+            "a": "80000000",
+            "b": "00000001",
+            "result": "7fffffff"
+          }
+        ],
+        "edge_ps": 696420,
+        "tx1_ps": 697929,
+        "tx2_ps": 698689,
+        "sample_ps": 698776,
+        "rx1_ps": 699294,
+        "tail_ps": 699623,
+        "level8": "10000000000000000040000",
+        "tx": "10000000180000000",
+        "before": "08000000080000000",
+        "after": "10000000180000000"
+      }
+    ]
+  },
+  "overlap": {
+    "dual": {
+      "6200": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "f6f92b17653dac8e4dccaa1dadab72731ccf2c39f796d8b1a822f31f2c5498e4"
+      },
+      "5500": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "77b6253a3cd837ef26425fd2fb73786903663b2d5ecf729a7cb9d8747e74d57e"
+      },
+      "5200": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "0edc27e395c4b6b7b03a0ce001b2cc0cd7622a19feeb8d7dcf0d71379bb13bd8"
+      }
+    },
+    "scoreboard": {
+      "5500": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "77b6253a3cd837ef26425fd2fb73786903663b2d5ecf729a7cb9d8747e74d57e"
+      }
+    },
+    "serial": {
+      "5500": {
+        "pairs": 6722,
+        "distinct_operands": 6719,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "e3329c929fdf1fe8e4f8e159ec6400c80c974333e0efce18efd3de5b28fd4023"
+      }
+    },
+    "busy": {
+      "5500": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "77b6253a3cd837ef26425fd2fb73786903663b2d5ecf729a7cb9d8747e74d57e"
+      }
+    },
+    "raw": {
+      "5500": {
+        "pairs": 7039,
+        "distinct_operands": 7036,
+        "before_rx_ps": 605,
+        "through_tail_ps": 934,
+        "probes_sha256": "77b6253a3cd837ef26425fd2fb73786903663b2d5ecf729a7cb9d8747e74d57e"
+      }
+    }
+  },
+  "waw": {
+    "scoreboard": [
+      {
+        "cycle": 3,
+        "issue_pc": [
+          0,
+          4
+        ],
+        "x1": "000011",
+        "writes_x1": []
+      },
+      {
+        "cycle": 4,
+        "issue_pc": [
+          8,
+          12
+        ],
+        "x1": "001111",
+        "writes_x1": []
+      },
+      {
+        "cycle": 5,
+        "issue_pc": [
+          16,
+          20
+        ],
+        "x1": "111101",
+        "writes_x1": []
+      },
+      {
+        "cycle": 6,
+        "issue_pc": [],
+        "x1": "110100",
+        "writes_x1": [
+          "00000000",
+          "00000064"
+        ]
+      },
+      {
+        "cycle": 7,
+        "issue_pc": [],
+        "x1": "000000",
+        "writes_x1": [
+          "00000001",
+          "ffffffff"
+        ]
+      },
+      {
+        "cycle": 8,
+        "issue_pc": [
+          24,
+          28
+        ],
+        "x1": "000000",
+        "writes_x1": []
+      },
+      {
+        "cycle": 9,
+        "issue_pc": [
+          32,
+          36
+        ],
+        "x1": "000011",
+        "writes_x1": []
+      },
+      {
+        "cycle": 10,
+        "issue_pc": [
+          40,
+          44
+        ],
+        "x1": "001111",
+        "writes_x1": [],
+        "memory": [
+          1,
+          0,
+          4294967295
+        ]
+      }
+    ],
+    "serial": [
+      {
+        "cycle": 3,
+        "issue_pc": [
+          0
+        ],
+        "x1": "000010",
+        "writes_x1": []
+      },
+      {
+        "cycle": 4,
+        "issue_pc": [],
+        "x1": "001000",
+        "writes_x1": []
+      },
+      {
+        "cycle": 5,
+        "issue_pc": [],
+        "x1": "100000",
+        "writes_x1": []
+      },
+      {
+        "cycle": 6,
+        "issue_pc": [
+          4
+        ],
+        "x1": "000010",
+        "writes_x1": [
+          "00000000"
+        ]
+      },
+      {
+        "cycle": 7,
+        "issue_pc": [],
+        "x1": "001000",
+        "writes_x1": []
+      },
+      {
+        "cycle": 8,
+        "issue_pc": [],
+        "x1": "100000",
+        "writes_x1": []
+      },
+      {
+        "cycle": 9,
+        "issue_pc": [
+          8
+        ],
+        "x1": "000010",
+        "writes_x1": [
+          "00000064"
+        ]
+      },
+      {
+        "cycle": 10,
+        "issue_pc": [],
+        "x1": "001000",
+        "writes_x1": []
+      }
+    ],
+    "busy": [
+      {
+        "cycle": 3,
+        "issue_pc": [
+          0,
+          4
+        ],
+        "waiting_x1": true,
+        "writes_x1": []
+      },
+      {
+        "cycle": 4,
+        "issue_pc": [
+          8,
+          12
+        ],
+        "waiting_x1": true,
+        "writes_x1": []
+      },
+      {
+        "cycle": 5,
+        "issue_pc": [
+          16,
+          20
+        ],
+        "waiting_x1": true,
+        "writes_x1": []
+      },
+      {
+        "cycle": 6,
+        "issue_pc": [],
+        "waiting_x1": true,
+        "writes_x1": [
+          "00000000",
+          "00000064"
+        ]
+      },
+      {
+        "cycle": 7,
+        "issue_pc": [],
+        "waiting_x1": false,
+        "writes_x1": [
+          "00000001",
+          "ffffffff"
+        ]
+      },
+      {
+        "cycle": 8,
+        "issue_pc": [
+          24,
+          28
+        ],
+        "waiting_x1": false,
+        "writes_x1": []
+      },
+      {
+        "cycle": 9,
+        "issue_pc": [
+          32,
+          36
+        ],
+        "waiting_x1": false,
+        "writes_x1": []
+      },
+      {
+        "cycle": 10,
+        "issue_pc": [
+          40,
+          44
+        ],
+        "waiting_x1": true,
+        "writes_x1": [],
+        "memory": [
+          1,
+          0,
+          4294967295
+        ]
+      }
+    ]
+  },
+  "runs": {
+    "reference": {
+      "original": {
+        "cycles": 85,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 3,
+        "redirects": 10,
+        "ipc": 0.682353,
+        "useful_ipc": 0.635294,
+        "peak": 2,
+        "mean": 1.364706,
+        "useful_peak": 2,
+        "useful_mean": 1.270588
+      },
+      "shifts": {
+        "cycles": 28,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.642857,
+        "useful_ipc": 0.607143,
+        "peak": 2,
+        "mean": 1.285714,
+        "useful_peak": 2,
+        "useful_mean": 1.214286
+      },
+      "independent": {
+        "cycles": 10260,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 0.99961,
+        "useful_ipc": 0.937232,
+        "peak": 2,
+        "mean": 1.99922,
+        "useful_peak": 2,
+        "useful_mean": 1.874464
+      },
+      "directed": {
+        "cycles": 98,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 7,
+        "redirects": 10,
+        "ipc": 0.683673,
+        "useful_ipc": 0.530612,
+        "peak": 2,
+        "mean": 1.367347,
+        "useful_peak": 2,
+        "useful_mean": 1.061224
+      },
+      "dependency": {
+        "cycles": 260,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 0.984615,
+        "useful_ipc": 0.984615,
+        "peak": 2,
+        "mean": 1.969231,
+        "useful_peak": 2,
+        "useful_mean": 1.969231
+      },
+      "mixed": {
+        "cycles": 4680,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 55,
+        "redirects": 137,
+        "ipc": 0.928846,
+        "useful_ipc": 0.854487,
+        "peak": 2,
+        "mean": 1.857692,
+        "useful_peak": 2,
+        "useful_mean": 1.708974
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 0,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 2,
+        "mean": 1.330472,
+        "useful_peak": 2,
+        "useful_mean": 1.330472,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 595,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 0,
+        "redirects": 50,
+        "ipc": 0.828571,
+        "useful_ipc": 0.828571,
+        "peak": 2,
+        "mean": 1.657143,
+        "useful_peak": 2,
+        "useful_mean": 1.657143,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.322689
+      },
+      "shadow": {
+        "cycles": 8158,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 378,
+        "redirects": 108,
+        "ipc": 0.926698,
+        "useful_ipc": 0.278009,
+        "peak": 2,
+        "mean": 1.853395,
+        "useful_peak": 2,
+        "useful_mean": 0.556019
+      },
+      "accumulate": {
+        "cycles": 1036,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 0.996139,
+        "useful_ipc": 0.996139,
+        "peak": 2,
+        "mean": 1.992278,
+        "useful_peak": 2,
+        "useful_mean": 1.992278,
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 46,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.782609,
+        "useful_ipc": 0.630435,
+        "peak": 2,
+        "mean": 1.565217,
+        "useful_peak": 2,
+        "useful_mean": 1.26087
+      },
+      "branches": {
+        "cycles": 17,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 0,
+        "redirects": 2,
+        "ipc": 0.529412,
+        "useful_ipc": 0.470588,
+        "peak": 2,
+        "mean": 1.058824,
+        "useful_peak": 2,
+        "useful_mean": 0.941176
+      },
+      "waw": {
+        "cycles": 1028,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 128,
+        "redirects": 0,
+        "ipc": 0.871595,
+        "useful_ipc": 0.684825,
+        "peak": 2,
+        "mean": 1.743191,
+        "useful_peak": 2,
+        "useful_mean": 1.36965,
+        "checksum": "00000063"
+      }
+    },
+    "single": {
+      "original": {
+        "cycles": 96,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 13,
+        "redirects": 10,
+        "ipc": 0.604167,
+        "useful_ipc": 0.5625,
+        "peak": 3,
+        "mean": 1.8125,
+        "useful_peak": 3,
+        "useful_mean": 1.6875,
+        "launches": 27
+      },
+      "shifts": {
+        "cycles": 33,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 6,
+        "redirects": 2,
+        "ipc": 0.545455,
+        "useful_ipc": 0.515152,
+        "peak": 3,
+        "mean": 1.636364,
+        "useful_peak": 3,
+        "useful_mean": 1.545455,
+        "launches": 7
+      },
+      "independent": {
+        "cycles": 10261,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 0.999513,
+        "useful_ipc": 0.937141,
+        "peak": 3,
+        "mean": 2.998538,
+        "useful_peak": 3,
+        "useful_mean": 2.811422,
+        "launches": 10240
+      },
+      "directed": {
+        "cycles": 118,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 26,
+        "redirects": 10,
+        "ipc": 0.567797,
+        "useful_ipc": 0.440678,
+        "peak": 3,
+        "mean": 1.70339,
+        "useful_peak": 3,
+        "useful_mean": 1.322034,
+        "launches": 39
+      },
+      "dependency": {
+        "cycles": 516,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 255,
+        "redirects": 0,
+        "ipc": 0.496124,
+        "useful_ipc": 0.496124,
+        "peak": 2,
+        "mean": 1.488372,
+        "useful_peak": 2,
+        "useful_mean": 1.488372,
+        "launches": 256
+      },
+      "mixed": {
+        "cycles": 4892,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 266,
+        "redirects": 137,
+        "ipc": 0.888594,
+        "useful_ipc": 0.817457,
+        "peak": 3,
+        "mean": 2.665781,
+        "useful_peak": 3,
+        "useful_mean": 2.452371,
+        "launches": 1905
+      },
+      "sum": {
+        "cycles": 1358,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 192,
+        "redirects": 194,
+        "ipc": 0.570692,
+        "useful_ipc": 0.570692,
+        "peak": 3,
+        "mean": 1.712077,
+        "useful_peak": 3,
+        "useful_mean": 1.712077,
+        "launches": 580,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.141384
+      },
+      "sum4": {
+        "cycles": 597,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 1,
+        "redirects": 50,
+        "ipc": 0.825796,
+        "useful_ipc": 0.825796,
+        "peak": 3,
+        "mean": 2.477387,
+        "useful_peak": 3,
+        "useful_mean": 2.477387,
+        "launches": 442,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.321608
+      },
+      "shadow": {
+        "cycles": 8645,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 864,
+        "redirects": 108,
+        "ipc": 0.874494,
+        "useful_ipc": 0.262348,
+        "peak": 3,
+        "mean": 2.623482,
+        "useful_peak": 3,
+        "useful_mean": 0.787045,
+        "launches": 2628
+      },
+      "accumulate": {
+        "cycles": 1038,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 1,
+        "redirects": 0,
+        "ipc": 0.99422,
+        "useful_ipc": 0.99422,
+        "peak": 3,
+        "mean": 2.982659,
+        "useful_peak": 3,
+        "useful_mean": 2.982659,
+        "launches": 1032,
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 52,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 7,
+        "redirects": 2,
+        "ipc": 0.692308,
+        "useful_ipc": 0.557692,
+        "peak": 3,
+        "mean": 2.076923,
+        "useful_peak": 3,
+        "useful_mean": 1.673077,
+        "launches": 26
+      },
+      "branches": {
+        "cycles": 19,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 1,
+        "redirects": 2,
+        "ipc": 0.473684,
+        "useful_ipc": 0.421053,
+        "peak": 3,
+        "mean": 1.421053,
+        "useful_peak": 2,
+        "useful_mean": 1.263158,
+        "launches": 5
+      },
+      "waw": {
+        "cycles": 1157,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 256,
+        "redirects": 0,
+        "ipc": 0.774417,
+        "useful_ipc": 0.60847,
+        "peak": 3,
+        "mean": 2.32325,
+        "useful_peak": 3,
+        "useful_mean": 1.825411,
+        "launches": 768,
+        "checksum": "00000063"
+      }
+    },
+    "dual": {
+      "original": {
+        "cycles": 85,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 13,
+        "redirects": 10,
+        "ipc": 0.682353,
+        "useful_ipc": 0.635294,
+        "peak": 6,
+        "mean": 2.047059,
+        "useful_peak": 6,
+        "useful_mean": 1.905882,
+        "launches": 27,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 1,
+          "taken": 1,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 1,
+          "both_launch": 5,
+          "distinct_operands": 5,
+          "both_useful": 3
+        },
+        "rejected": {
+          "raw": 18,
+          "two_memory": 3,
+          "first_control_or_illegal": 12,
+          "second_control_or_illegal": 2,
+          "end": 1
+        }
+      },
+      "shifts": {
+        "cycles": 28,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 6,
+        "redirects": 2,
+        "ipc": 0.642857,
+        "useful_ipc": 0.607143,
+        "peak": 5,
+        "mean": 1.928571,
+        "useful_peak": 5,
+        "useful_mean": 1.821429,
+        "launches": 7,
+        "paired_issues": 5,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "raw": 6,
+          "first_control_or_illegal": 2
+        }
+      },
+      "independent": {
+        "cycles": 5133,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 1.998052,
+        "useful_ipc": 1.873368,
+        "peak": 6,
+        "mean": 5.994155,
+        "useful_peak": 6,
+        "useful_mean": 5.620105,
+        "launches": 10240,
+        "paired_issues": 5128,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 0,
+          "both_launch": 5120,
+          "distinct_operands": 5120,
+          "both_useful": 4480
+        },
+        "rejected": {}
+      },
+      "directed": {
+        "cycles": 108,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 27,
+        "redirects": 10,
+        "ipc": 0.62037,
+        "useful_ipc": 0.481481,
+        "peak": 5,
+        "mean": 1.861111,
+        "useful_peak": 5,
+        "useful_mean": 1.444444,
+        "launches": 39,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 2,
+          "both_launch": 10,
+          "distinct_operands": 10,
+          "both_useful": 7
+        },
+        "rejected": {
+          "raw": 15,
+          "two_memory": 4,
+          "first_control_or_illegal": 24,
+          "second_control_or_illegal": 1,
+          "end": 1
+        }
+      },
+      "dependency": {
+        "cycles": 516,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 255,
+        "redirects": 0,
+        "ipc": 0.496124,
+        "useful_ipc": 0.496124,
+        "peak": 2,
+        "mean": 1.488372,
+        "useful_peak": 2,
+        "useful_mean": 1.488372,
+        "launches": 256,
+        "paired_issues": 0,
+        "paired": {},
+        "rejected": {
+          "raw": 255,
+          "end": 1
+        }
+      },
+      "mixed": {
+        "cycles": 3099,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 358,
+        "redirects": 137,
+        "ipc": 1.402711,
+        "useful_ipc": 1.290416,
+        "peak": 6,
+        "mean": 4.208132,
+        "useful_peak": 6,
+        "useful_mean": 3.871249,
+        "launches": 1905,
+        "paired_issues": 1885,
+        "paired": {
+          "branches": 108,
+          "taken": 55,
+          "waw": 140,
+          "war": 193,
+          "store_forward": 13,
+          "both_launch": 392,
+          "distinct_operands": 391,
+          "both_useful": 343
+        },
+        "rejected": {
+          "two_memory": 86,
+          "first_control_or_illegal": 154,
+          "older_pending": 139,
+          "raw": 197,
+          "end": 1
+        }
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 384,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 5,
+        "mean": 1.995708,
+        "useful_peak": 5,
+        "useful_mean": 1.995708,
+        "launches": 580,
+        "paired_issues": 385,
+        "paired": {
+          "branches": 192,
+          "taken": 191,
+          "waw": 0,
+          "war": 192,
+          "store_forward": 0,
+          "both_launch": 193,
+          "distinct_operands": 193,
+          "both_useful": 193
+        },
+        "rejected": {
+          "first_control_or_illegal": 3,
+          "older_pending": 1,
+          "second_control_or_illegal": 1
+        },
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 497,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 2,
+        "redirects": 50,
+        "ipc": 0.991952,
+        "useful_ipc": 0.991952,
+        "peak": 6,
+        "mean": 2.975855,
+        "useful_peak": 6,
+        "useful_mean": 2.975855,
+        "launches": 442,
+        "paired_issues": 101,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 101,
+          "distinct_operands": 99,
+          "both_useful": 101
+        },
+        "rejected": {
+          "first_control_or_illegal": 51,
+          "two_memory": 144,
+          "older_pending": 96
+        },
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.386318
+      },
+      "shadow": {
+        "cycles": 5279,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 938,
+        "redirects": 108,
+        "ipc": 1.432089,
+        "useful_ipc": 0.429627,
+        "peak": 6,
+        "mean": 4.296268,
+        "useful_peak": 5,
+        "useful_mean": 1.28888,
+        "launches": 2628,
+        "paired_issues": 3440,
+        "paired": {
+          "branches": 9,
+          "taken": 9,
+          "waw": 0,
+          "war": 603,
+          "store_forward": 0,
+          "both_launch": 371,
+          "distinct_operands": 371,
+          "both_useful": 355
+        },
+        "rejected": {
+          "two_memory": 189,
+          "raw": 319,
+          "first_control_or_illegal": 99,
+          "older_pending": 72,
+          "end": 1
+        }
+      },
+      "accumulate": {
+        "cycles": 523,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 2,
+        "redirects": 0,
+        "ipc": 1.973231,
+        "useful_ipc": 1.973231,
+        "peak": 6,
+        "mean": 5.919694,
+        "useful_peak": 6,
+        "useful_mean": 5.919694,
+        "launches": 1032,
+        "paired_issues": 516,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 516,
+          "distinct_operands": 516,
+          "both_useful": 516
+        },
+        "rejected": {},
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 41,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 7,
+        "redirects": 2,
+        "ipc": 0.878049,
+        "useful_ipc": 0.707317,
+        "peak": 6,
+        "mean": 2.634146,
+        "useful_peak": 6,
+        "useful_mean": 2.121951,
+        "launches": 26,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 2,
+          "store_forward": 2,
+          "both_launch": 9,
+          "distinct_operands": 9,
+          "both_useful": 8
+        },
+        "rejected": {
+          "two_memory": 1,
+          "raw": 3,
+          "first_control_or_illegal": 8,
+          "second_control_or_illegal": 2
+        }
+      },
+      "branches": {
+        "cycles": 16,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.5625,
+        "useful_ipc": 0.5,
+        "peak": 4,
+        "mean": 1.6875,
+        "useful_peak": 3,
+        "useful_mean": 1.5,
+        "launches": 5,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 3,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "first_control_or_illegal": 1
+        }
+      },
+      "waw": {
+        "cycles": 709,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 256,
+        "redirects": 0,
+        "ipc": 1.263752,
+        "useful_ipc": 0.992948,
+        "peak": 6,
+        "mean": 3.791255,
+        "useful_peak": 6,
+        "useful_mean": 2.978843,
+        "launches": 768,
+        "paired_issues": 448,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 192,
+          "war": 0,
+          "store_forward": 64,
+          "both_launch": 320,
+          "distinct_operands": 320,
+          "both_useful": 192
+        },
+        "rejected": {},
+        "checksum": "00000063"
+      }
+    },
+    "scoreboard": {
+      "original": {
+        "cycles": 85,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 13,
+        "redirects": 10,
+        "ipc": 0.682353,
+        "useful_ipc": 0.635294,
+        "peak": 6,
+        "mean": 2.047059,
+        "useful_peak": 6,
+        "useful_mean": 1.905882,
+        "launches": 27,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 1,
+          "taken": 1,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 1,
+          "both_launch": 5,
+          "distinct_operands": 5,
+          "both_useful": 3
+        },
+        "rejected": {
+          "raw": 18,
+          "two_memory": 3,
+          "first_control_or_illegal": 12,
+          "second_control_or_illegal": 2,
+          "end": 1
+        },
+        "writer_peak": 5,
+        "same_rd_peak": 4
+      },
+      "shifts": {
+        "cycles": 28,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 6,
+        "redirects": 2,
+        "ipc": 0.642857,
+        "useful_ipc": 0.607143,
+        "peak": 5,
+        "mean": 1.928571,
+        "useful_peak": 5,
+        "useful_mean": 1.821429,
+        "launches": 7,
+        "paired_issues": 5,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "raw": 6,
+          "first_control_or_illegal": 2
+        },
+        "writer_peak": 4,
+        "same_rd_peak": 2
+      },
+      "independent": {
+        "cycles": 5133,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 1.998052,
+        "useful_ipc": 1.873368,
+        "peak": 6,
+        "mean": 5.994155,
+        "useful_peak": 6,
+        "useful_mean": 5.620105,
+        "launches": 10240,
+        "paired_issues": 5128,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 0,
+          "both_launch": 5120,
+          "distinct_operands": 5120,
+          "both_useful": 4480
+        },
+        "rejected": {},
+        "writer_peak": 6,
+        "same_rd_peak": 1
+      },
+      "directed": {
+        "cycles": 108,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 27,
+        "redirects": 10,
+        "ipc": 0.62037,
+        "useful_ipc": 0.481481,
+        "peak": 5,
+        "mean": 1.861111,
+        "useful_peak": 5,
+        "useful_mean": 1.444444,
+        "launches": 39,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 2,
+          "both_launch": 10,
+          "distinct_operands": 10,
+          "both_useful": 7
+        },
+        "rejected": {
+          "raw": 15,
+          "two_memory": 4,
+          "first_control_or_illegal": 24,
+          "second_control_or_illegal": 1,
+          "end": 1
+        },
+        "writer_peak": 5,
+        "same_rd_peak": 3
+      },
+      "dependency": {
+        "cycles": 516,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 255,
+        "redirects": 0,
+        "ipc": 0.496124,
+        "useful_ipc": 0.496124,
+        "peak": 2,
+        "mean": 1.488372,
+        "useful_peak": 2,
+        "useful_mean": 1.488372,
+        "launches": 256,
+        "paired_issues": 0,
+        "paired": {},
+        "rejected": {
+          "raw": 255,
+          "end": 1
+        },
+        "writer_peak": 2,
+        "same_rd_peak": 2
+      },
+      "mixed": {
+        "cycles": 3099,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 358,
+        "redirects": 137,
+        "ipc": 1.402711,
+        "useful_ipc": 1.290416,
+        "peak": 6,
+        "mean": 4.208132,
+        "useful_peak": 6,
+        "useful_mean": 3.871249,
+        "launches": 1905,
+        "paired_issues": 1885,
+        "paired": {
+          "branches": 108,
+          "taken": 55,
+          "waw": 140,
+          "war": 193,
+          "store_forward": 13,
+          "both_launch": 392,
+          "distinct_operands": 391,
+          "both_useful": 343
+        },
+        "rejected": {
+          "two_memory": 86,
+          "first_control_or_illegal": 154,
+          "older_pending": 139,
+          "raw": 197,
+          "end": 1
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 4
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 384,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 5,
+        "mean": 1.995708,
+        "useful_peak": 5,
+        "useful_mean": 1.995708,
+        "launches": 580,
+        "paired_issues": 385,
+        "paired": {
+          "branches": 192,
+          "taken": 191,
+          "waw": 0,
+          "war": 192,
+          "store_forward": 0,
+          "both_launch": 193,
+          "distinct_operands": 193,
+          "both_useful": 193
+        },
+        "rejected": {
+          "first_control_or_illegal": 3,
+          "older_pending": 1,
+          "second_control_or_illegal": 1
+        },
+        "writer_peak": 5,
+        "same_rd_peak": 2,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 497,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 2,
+        "redirects": 50,
+        "ipc": 0.991952,
+        "useful_ipc": 0.991952,
+        "peak": 6,
+        "mean": 2.975855,
+        "useful_peak": 6,
+        "useful_mean": 2.975855,
+        "launches": 442,
+        "paired_issues": 101,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 101,
+          "distinct_operands": 99,
+          "both_useful": 101
+        },
+        "rejected": {
+          "first_control_or_illegal": 51,
+          "two_memory": 144,
+          "older_pending": 96
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 2,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.386318
+      },
+      "shadow": {
+        "cycles": 5279,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 938,
+        "redirects": 108,
+        "ipc": 1.432089,
+        "useful_ipc": 0.429627,
+        "peak": 6,
+        "mean": 4.296268,
+        "useful_peak": 5,
+        "useful_mean": 1.28888,
+        "launches": 2628,
+        "paired_issues": 3440,
+        "paired": {
+          "branches": 9,
+          "taken": 9,
+          "waw": 0,
+          "war": 603,
+          "store_forward": 0,
+          "both_launch": 371,
+          "distinct_operands": 371,
+          "both_useful": 355
+        },
+        "rejected": {
+          "two_memory": 189,
+          "raw": 319,
+          "first_control_or_illegal": 99,
+          "older_pending": 72,
+          "end": 1
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 4
+      },
+      "accumulate": {
+        "cycles": 523,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 2,
+        "redirects": 0,
+        "ipc": 1.973231,
+        "useful_ipc": 1.973231,
+        "peak": 6,
+        "mean": 5.919694,
+        "useful_peak": 6,
+        "useful_mean": 5.919694,
+        "launches": 1032,
+        "paired_issues": 516,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 516,
+          "distinct_operands": 516,
+          "both_useful": 516
+        },
+        "rejected": {},
+        "writer_peak": 6,
+        "same_rd_peak": 2,
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 41,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 7,
+        "redirects": 2,
+        "ipc": 0.878049,
+        "useful_ipc": 0.707317,
+        "peak": 6,
+        "mean": 2.634146,
+        "useful_peak": 6,
+        "useful_mean": 2.121951,
+        "launches": 26,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 2,
+          "store_forward": 2,
+          "both_launch": 9,
+          "distinct_operands": 9,
+          "both_useful": 8
+        },
+        "rejected": {
+          "two_memory": 1,
+          "raw": 3,
+          "first_control_or_illegal": 8,
+          "second_control_or_illegal": 2
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 3
+      },
+      "branches": {
+        "cycles": 16,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.5625,
+        "useful_ipc": 0.5,
+        "peak": 4,
+        "mean": 1.6875,
+        "useful_peak": 3,
+        "useful_mean": 1.5,
+        "launches": 5,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 3,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "first_control_or_illegal": 1
+        },
+        "writer_peak": 1,
+        "same_rd_peak": 1
+      },
+      "waw": {
+        "cycles": 709,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 256,
+        "redirects": 0,
+        "ipc": 1.263752,
+        "useful_ipc": 0.992948,
+        "peak": 6,
+        "mean": 3.791255,
+        "useful_peak": 6,
+        "useful_mean": 2.978843,
+        "launches": 768,
+        "paired_issues": 448,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 192,
+          "war": 0,
+          "store_forward": 64,
+          "both_launch": 320,
+          "distinct_operands": 320,
+          "both_useful": 192
+        },
+        "rejected": {},
+        "writer_peak": 5,
+        "same_rd_peak": 5,
+        "checksum": "00000063"
+      }
+    },
+    "serial": {
+      "original": {
+        "cycles": 100,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 27,
+        "redirects": 10,
+        "ipc": 0.58,
+        "useful_ipc": 0.54,
+        "peak": 6,
+        "mean": 1.74,
+        "useful_peak": 6,
+        "useful_mean": 1.62,
+        "launches": 27,
+        "paired_issues": 10,
+        "paired": {
+          "branches": 1,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 5,
+          "distinct_operands": 5,
+          "both_useful": 3
+        },
+        "rejected": {
+          "raw": 19,
+          "two_memory": 3,
+          "first_control_or_illegal": 12,
+          "second_control_or_illegal": 2,
+          "waw": 1,
+          "end": 1
+        },
+        "writer_peak": 5,
+        "same_rd_peak": 1
+      },
+      "shifts": {
+        "cycles": 31,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 8,
+        "redirects": 2,
+        "ipc": 0.580645,
+        "useful_ipc": 0.548387,
+        "peak": 5,
+        "mean": 1.741935,
+        "useful_peak": 5,
+        "useful_mean": 1.645161,
+        "launches": 7,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "raw": 7,
+          "waw": 1,
+          "first_control_or_illegal": 2
+        },
+        "writer_peak": 4,
+        "same_rd_peak": 1
+      },
+      "independent": {
+        "cycles": 5133,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 1.998052,
+        "useful_ipc": 1.873368,
+        "peak": 6,
+        "mean": 5.994155,
+        "useful_peak": 6,
+        "useful_mean": 5.620105,
+        "launches": 10240,
+        "paired_issues": 5128,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 0,
+          "both_launch": 5120,
+          "distinct_operands": 5120,
+          "both_useful": 4480
+        },
+        "rejected": {},
+        "writer_peak": 6,
+        "same_rd_peak": 1
+      },
+      "directed": {
+        "cycles": 121,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 37,
+        "redirects": 10,
+        "ipc": 0.553719,
+        "useful_ipc": 0.429752,
+        "peak": 5,
+        "mean": 1.661157,
+        "useful_peak": 4,
+        "useful_mean": 1.289256,
+        "launches": 39,
+        "paired_issues": 8,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 2,
+          "both_launch": 8,
+          "distinct_operands": 8,
+          "both_useful": 6
+        },
+        "rejected": {
+          "waw": 4,
+          "raw": 17,
+          "two_memory": 4,
+          "first_control_or_illegal": 24,
+          "second_control_or_illegal": 1,
+          "end": 1
+        },
+        "writer_peak": 3,
+        "same_rd_peak": 1
+      },
+      "dependency": {
+        "cycles": 771,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 510,
+        "redirects": 0,
+        "ipc": 0.332036,
+        "useful_ipc": 0.332036,
+        "peak": 1,
+        "mean": 0.996109,
+        "useful_peak": 1,
+        "useful_mean": 0.996109,
+        "launches": 256,
+        "paired_issues": 0,
+        "paired": {},
+        "rejected": {
+          "raw": 255,
+          "end": 1
+        },
+        "writer_peak": 1,
+        "same_rd_peak": 1
+      },
+      "mixed": {
+        "cycles": 4340,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 1391,
+        "redirects": 137,
+        "ipc": 1.001613,
+        "useful_ipc": 0.921429,
+        "peak": 6,
+        "mean": 3.004839,
+        "useful_peak": 6,
+        "useful_mean": 2.764286,
+        "launches": 1905,
+        "paired_issues": 1677,
+        "paired": {
+          "branches": 119,
+          "taken": 62,
+          "waw": 0,
+          "war": 162,
+          "store_forward": 18,
+          "both_launch": 344,
+          "distinct_operands": 343,
+          "both_useful": 302
+        },
+        "rejected": {
+          "waw": 410,
+          "raw": 240,
+          "two_memory": 89,
+          "first_control_or_illegal": 143,
+          "older_pending": 110,
+          "end": 1
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 1
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 383,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 4,
+        "mean": 1.995708,
+        "useful_peak": 4,
+        "useful_mean": 1.995708,
+        "launches": 580,
+        "paired_issues": 384,
+        "paired": {
+          "branches": 192,
+          "taken": 191,
+          "waw": 0,
+          "war": 191,
+          "store_forward": 0,
+          "both_launch": 192,
+          "distinct_operands": 192,
+          "both_useful": 192
+        },
+        "rejected": {
+          "first_control_or_illegal": 3,
+          "older_pending": 2,
+          "waw": 1,
+          "second_control_or_illegal": 1
+        },
+        "writer_peak": 4,
+        "same_rd_peak": 1,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 499,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 3,
+        "redirects": 50,
+        "ipc": 0.987976,
+        "useful_ipc": 0.987976,
+        "peak": 6,
+        "mean": 2.963928,
+        "useful_peak": 6,
+        "useful_mean": 2.963928,
+        "launches": 442,
+        "paired_issues": 100,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 100,
+          "distinct_operands": 98,
+          "both_useful": 100
+        },
+        "rejected": {
+          "first_control_or_illegal": 51,
+          "two_memory": 144,
+          "older_pending": 96,
+          "waw": 1,
+          "raw": 1
+        },
+        "writer_peak": 6,
+        "same_rd_peak": 1,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.38477
+      },
+      "shadow": {
+        "cycles": 6897,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 2104,
+        "redirects": 108,
+        "ipc": 1.096129,
+        "useful_ipc": 0.328839,
+        "peak": 6,
+        "mean": 3.288386,
+        "useful_peak": 3,
+        "useful_mean": 0.986516,
+        "launches": 2628,
+        "paired_issues": 2988,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 432,
+          "store_forward": 0,
+          "both_launch": 235,
+          "distinct_operands": 235,
+          "both_useful": 235
+        },
+        "rejected": {
+          "waw": 685,
+          "raw": 493,
+          "two_memory": 225,
+          "first_control_or_illegal": 108,
+          "older_pending": 72,
+          "end": 1
+        },
+        "writer_peak": 2,
+        "same_rd_peak": 1
+      },
+      "accumulate": {
+        "cycles": 524,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 3,
+        "redirects": 0,
+        "ipc": 1.969466,
+        "useful_ipc": 1.969466,
+        "peak": 6,
+        "mean": 5.908397,
+        "useful_peak": 6,
+        "useful_mean": 5.908397,
+        "launches": 1032,
+        "paired_issues": 516,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 516,
+          "distinct_operands": 516,
+          "both_useful": 516
+        },
+        "rejected": {},
+        "writer_peak": 6,
+        "same_rd_peak": 1,
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 50,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 14,
+        "redirects": 2,
+        "ipc": 0.72,
+        "useful_ipc": 0.58,
+        "peak": 5,
+        "mean": 2.16,
+        "useful_peak": 4,
+        "useful_mean": 1.74,
+        "launches": 26,
+        "paired_issues": 9,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 2,
+          "both_launch": 8,
+          "distinct_operands": 8,
+          "both_useful": 7
+        },
+        "rejected": {
+          "waw": 3,
+          "raw": 5,
+          "first_control_or_illegal": 8,
+          "second_control_or_illegal": 2
+        },
+        "writer_peak": 4,
+        "same_rd_peak": 1
+      },
+      "branches": {
+        "cycles": 16,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.5625,
+        "useful_ipc": 0.5,
+        "peak": 4,
+        "mean": 1.6875,
+        "useful_peak": 3,
+        "useful_mean": 1.5,
+        "launches": 5,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 3,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "first_control_or_illegal": 1
+        },
+        "writer_peak": 1,
+        "same_rd_peak": 1
+      },
+      "waw": {
+        "cycles": 1861,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 1152,
+        "redirects": 0,
+        "ipc": 0.481462,
+        "useful_ipc": 0.378291,
+        "peak": 3,
+        "mean": 1.444385,
+        "useful_peak": 3,
+        "useful_mean": 1.134874,
+        "launches": 768,
+        "paired_issues": 192,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 64,
+          "both_launch": 192,
+          "distinct_operands": 192,
+          "both_useful": 128
+        },
+        "rejected": {
+          "waw": 384,
+          "raw": 128
+        },
+        "writer_peak": 2,
+        "same_rd_peak": 1,
+        "checksum": "00000063"
+      }
+    },
+    "busy": {
+      "original": {
+        "cycles": 85,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 13,
+        "redirects": 10,
+        "ipc": 0.682353,
+        "useful_ipc": 0.635294,
+        "peak": 6,
+        "mean": 2.047059,
+        "useful_peak": 6,
+        "useful_mean": 1.905882,
+        "launches": 27,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 1,
+          "taken": 1,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 1,
+          "both_launch": 5,
+          "distinct_operands": 5,
+          "both_useful": 3
+        },
+        "rejected": {
+          "raw": 18,
+          "two_memory": 3,
+          "first_control_or_illegal": 12,
+          "second_control_or_illegal": 2,
+          "end": 1
+        },
+        "waiting_peak": 2
+      },
+      "shifts": {
+        "cycles": 28,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 6,
+        "redirects": 2,
+        "ipc": 0.642857,
+        "useful_ipc": 0.607143,
+        "peak": 5,
+        "mean": 1.928571,
+        "useful_peak": 5,
+        "useful_mean": 1.821429,
+        "launches": 7,
+        "paired_issues": 5,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "raw": 6,
+          "first_control_or_illegal": 2
+        },
+        "waiting_peak": 2
+      },
+      "independent": {
+        "cycles": 5133,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 1.998052,
+        "useful_ipc": 1.873368,
+        "peak": 6,
+        "mean": 5.994155,
+        "useful_peak": 6,
+        "useful_mean": 5.620105,
+        "launches": 10240,
+        "paired_issues": 5128,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 0,
+          "both_launch": 5120,
+          "distinct_operands": 5120,
+          "both_useful": 4480
+        },
+        "rejected": {},
+        "waiting_peak": 2
+      },
+      "directed": {
+        "cycles": 108,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 27,
+        "redirects": 10,
+        "ipc": 0.62037,
+        "useful_ipc": 0.481481,
+        "peak": 5,
+        "mean": 1.861111,
+        "useful_peak": 5,
+        "useful_mean": 1.444444,
+        "launches": 39,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 2,
+          "both_launch": 10,
+          "distinct_operands": 10,
+          "both_useful": 7
+        },
+        "rejected": {
+          "raw": 15,
+          "two_memory": 4,
+          "first_control_or_illegal": 24,
+          "second_control_or_illegal": 1,
+          "end": 1
+        },
+        "waiting_peak": 2
+      },
+      "dependency": {
+        "cycles": 516,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 255,
+        "redirects": 0,
+        "ipc": 0.496124,
+        "useful_ipc": 0.496124,
+        "peak": 2,
+        "mean": 1.488372,
+        "useful_peak": 2,
+        "useful_mean": 1.488372,
+        "launches": 256,
+        "paired_issues": 0,
+        "paired": {},
+        "rejected": {
+          "raw": 255,
+          "end": 1
+        },
+        "waiting_peak": 1
+      },
+      "mixed": {
+        "cycles": 3099,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 358,
+        "redirects": 137,
+        "ipc": 1.402711,
+        "useful_ipc": 1.290416,
+        "peak": 6,
+        "mean": 4.208132,
+        "useful_peak": 6,
+        "useful_mean": 3.871249,
+        "launches": 1905,
+        "paired_issues": 1885,
+        "paired": {
+          "branches": 108,
+          "taken": 55,
+          "waw": 140,
+          "war": 193,
+          "store_forward": 13,
+          "both_launch": 392,
+          "distinct_operands": 391,
+          "both_useful": 343
+        },
+        "rejected": {
+          "two_memory": 86,
+          "first_control_or_illegal": 154,
+          "older_pending": 139,
+          "raw": 197,
+          "end": 1
+        },
+        "waiting_peak": 3
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 384,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 5,
+        "mean": 1.995708,
+        "useful_peak": 5,
+        "useful_mean": 1.995708,
+        "launches": 580,
+        "paired_issues": 385,
+        "paired": {
+          "branches": 192,
+          "taken": 191,
+          "waw": 0,
+          "war": 192,
+          "store_forward": 0,
+          "both_launch": 193,
+          "distinct_operands": 193,
+          "both_useful": 193
+        },
+        "rejected": {
+          "first_control_or_illegal": 3,
+          "older_pending": 1,
+          "second_control_or_illegal": 1
+        },
+        "waiting_peak": 2,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 497,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 2,
+        "redirects": 50,
+        "ipc": 0.991952,
+        "useful_ipc": 0.991952,
+        "peak": 6,
+        "mean": 2.975855,
+        "useful_peak": 6,
+        "useful_mean": 2.975855,
+        "launches": 442,
+        "paired_issues": 101,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 101,
+          "distinct_operands": 99,
+          "both_useful": 101
+        },
+        "rejected": {
+          "first_control_or_illegal": 51,
+          "two_memory": 144,
+          "older_pending": 96
+        },
+        "waiting_peak": 3,
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.386318
+      },
+      "shadow": {
+        "cycles": 5279,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 938,
+        "redirects": 108,
+        "ipc": 1.432089,
+        "useful_ipc": 0.429627,
+        "peak": 6,
+        "mean": 4.296268,
+        "useful_peak": 5,
+        "useful_mean": 1.28888,
+        "launches": 2628,
+        "paired_issues": 3440,
+        "paired": {
+          "branches": 9,
+          "taken": 9,
+          "waw": 0,
+          "war": 603,
+          "store_forward": 0,
+          "both_launch": 371,
+          "distinct_operands": 371,
+          "both_useful": 355
+        },
+        "rejected": {
+          "two_memory": 189,
+          "raw": 319,
+          "first_control_or_illegal": 99,
+          "older_pending": 72,
+          "end": 1
+        },
+        "waiting_peak": 2
+      },
+      "accumulate": {
+        "cycles": 523,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 2,
+        "redirects": 0,
+        "ipc": 1.973231,
+        "useful_ipc": 1.973231,
+        "peak": 6,
+        "mean": 5.919694,
+        "useful_peak": 6,
+        "useful_mean": 5.919694,
+        "launches": 1032,
+        "paired_issues": 516,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 516,
+          "distinct_operands": 516,
+          "both_useful": 516
+        },
+        "rejected": {},
+        "waiting_peak": 2,
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 41,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 7,
+        "redirects": 2,
+        "ipc": 0.878049,
+        "useful_ipc": 0.707317,
+        "peak": 6,
+        "mean": 2.634146,
+        "useful_peak": 6,
+        "useful_mean": 2.121951,
+        "launches": 26,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 2,
+          "store_forward": 2,
+          "both_launch": 9,
+          "distinct_operands": 9,
+          "both_useful": 8
+        },
+        "rejected": {
+          "two_memory": 1,
+          "raw": 3,
+          "first_control_or_illegal": 8,
+          "second_control_or_illegal": 2
+        },
+        "waiting_peak": 2
+      },
+      "branches": {
+        "cycles": 16,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.5625,
+        "useful_ipc": 0.5,
+        "peak": 4,
+        "mean": 1.6875,
+        "useful_peak": 3,
+        "useful_mean": 1.5,
+        "launches": 5,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 3,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "first_control_or_illegal": 1
+        },
+        "waiting_peak": 1
+      },
+      "waw": {
+        "cycles": 709,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 256,
+        "redirects": 0,
+        "ipc": 1.263752,
+        "useful_ipc": 0.992948,
+        "peak": 6,
+        "mean": 3.791255,
+        "useful_peak": 6,
+        "useful_mean": 2.978843,
+        "launches": 768,
+        "paired_issues": 448,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 192,
+          "war": 0,
+          "store_forward": 64,
+          "both_launch": 320,
+          "distinct_operands": 320,
+          "both_useful": 192
+        },
+        "rejected": {},
+        "waiting_peak": 1,
+        "checksum": "00000063"
+      }
+    },
+    "raw": {
+      "original": {
+        "cycles": 85,
+        "retired": 58,
+        "useful": 54,
+        "faults": 3,
+        "requests": 8,
+        "stalls": 13,
+        "redirects": 10,
+        "ipc": 0.682353,
+        "useful_ipc": 0.635294,
+        "peak": 6,
+        "mean": 2.047059,
+        "useful_peak": 6,
+        "useful_mean": 1.905882,
+        "launches": 27,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 1,
+          "taken": 1,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 1,
+          "both_launch": 5,
+          "distinct_operands": 5,
+          "both_useful": 3
+        },
+        "rejected": {
+          "raw": 18,
+          "two_memory": 3,
+          "first_control_or_illegal": 12,
+          "second_control_or_illegal": 2,
+          "end": 1
+        }
+      },
+      "shifts": {
+        "cycles": 28,
+        "retired": 18,
+        "useful": 17,
+        "faults": 0,
+        "requests": 3,
+        "stalls": 6,
+        "redirects": 2,
+        "ipc": 0.642857,
+        "useful_ipc": 0.607143,
+        "peak": 5,
+        "mean": 1.928571,
+        "useful_peak": 5,
+        "useful_mean": 1.821429,
+        "launches": 7,
+        "paired_issues": 5,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "raw": 6,
+          "first_control_or_illegal": 2
+        }
+      },
+      "independent": {
+        "cycles": 5133,
+        "retired": 10256,
+        "useful": 9616,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 0,
+        "redirects": 0,
+        "ipc": 1.998052,
+        "useful_ipc": 1.873368,
+        "peak": 6,
+        "mean": 5.994155,
+        "useful_peak": 6,
+        "useful_mean": 5.620105,
+        "launches": 10240,
+        "paired_issues": 5128,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 0,
+          "both_launch": 5120,
+          "distinct_operands": 5120,
+          "both_useful": 4480
+        },
+        "rejected": {}
+      },
+      "directed": {
+        "cycles": 108,
+        "retired": 67,
+        "useful": 52,
+        "faults": 14,
+        "requests": 12,
+        "stalls": 27,
+        "redirects": 10,
+        "ipc": 0.62037,
+        "useful_ipc": 0.481481,
+        "peak": 5,
+        "mean": 1.861111,
+        "useful_peak": 5,
+        "useful_mean": 1.444444,
+        "launches": 39,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 1,
+          "store_forward": 2,
+          "both_launch": 10,
+          "distinct_operands": 10,
+          "both_useful": 7
+        },
+        "rejected": {
+          "raw": 15,
+          "two_memory": 4,
+          "first_control_or_illegal": 24,
+          "second_control_or_illegal": 1,
+          "end": 1
+        }
+      },
+      "dependency": {
+        "cycles": 516,
+        "retired": 256,
+        "useful": 256,
+        "faults": 0,
+        "requests": 0,
+        "stalls": 255,
+        "redirects": 0,
+        "ipc": 0.496124,
+        "useful_ipc": 0.496124,
+        "peak": 2,
+        "mean": 1.488372,
+        "useful_peak": 2,
+        "useful_mean": 1.488372,
+        "launches": 256,
+        "paired_issues": 0,
+        "paired": {},
+        "rejected": {
+          "raw": 255,
+          "end": 1
+        }
+      },
+      "mixed": {
+        "cycles": 3099,
+        "retired": 4347,
+        "useful": 3999,
+        "faults": 0,
+        "requests": 893,
+        "stalls": 358,
+        "redirects": 137,
+        "ipc": 1.402711,
+        "useful_ipc": 1.290416,
+        "peak": 6,
+        "mean": 4.208132,
+        "useful_peak": 6,
+        "useful_mean": 3.871249,
+        "launches": 1905,
+        "paired_issues": 1885,
+        "paired": {
+          "branches": 108,
+          "taken": 55,
+          "waw": 140,
+          "war": 193,
+          "store_forward": 13,
+          "both_launch": 392,
+          "distinct_operands": 391,
+          "both_useful": 343
+        },
+        "rejected": {
+          "two_memory": 86,
+          "first_control_or_illegal": 154,
+          "older_pending": 139,
+          "raw": 197,
+          "end": 1
+        }
+      },
+      "sum": {
+        "cycles": 1165,
+        "retired": 775,
+        "useful": 775,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 384,
+        "redirects": 194,
+        "ipc": 0.665236,
+        "useful_ipc": 0.665236,
+        "peak": 5,
+        "mean": 1.995708,
+        "useful_peak": 5,
+        "useful_mean": 1.995708,
+        "launches": 580,
+        "paired_issues": 385,
+        "paired": {
+          "branches": 192,
+          "taken": 191,
+          "waw": 0,
+          "war": 192,
+          "store_forward": 0,
+          "both_launch": 193,
+          "distinct_operands": 193,
+          "both_useful": 193
+        },
+        "rejected": {
+          "first_control_or_illegal": 3,
+          "older_pending": 1,
+          "second_control_or_illegal": 1
+        },
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.164807
+      },
+      "sum4": {
+        "cycles": 497,
+        "retired": 493,
+        "useful": 493,
+        "faults": 0,
+        "requests": 193,
+        "stalls": 2,
+        "redirects": 50,
+        "ipc": 0.991952,
+        "useful_ipc": 0.991952,
+        "peak": 6,
+        "mean": 2.975855,
+        "useful_peak": 6,
+        "useful_mean": 2.975855,
+        "launches": 442,
+        "paired_issues": 101,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 101,
+          "distinct_operands": 99,
+          "both_useful": 101
+        },
+        "rejected": {
+          "first_control_or_illegal": 51,
+          "two_memory": 144,
+          "older_pending": 96
+        },
+        "checksum": "9b3da560",
+        "words_per_cycle": 0.386318
+      },
+      "shadow": {
+        "cycles": 5279,
+        "retired": 7560,
+        "useful": 2268,
+        "faults": 972,
+        "requests": 828,
+        "stalls": 938,
+        "redirects": 108,
+        "ipc": 1.432089,
+        "useful_ipc": 0.429627,
+        "peak": 6,
+        "mean": 4.296268,
+        "useful_peak": 5,
+        "useful_mean": 1.28888,
+        "launches": 2628,
+        "paired_issues": 3440,
+        "paired": {
+          "branches": 9,
+          "taken": 9,
+          "waw": 0,
+          "war": 603,
+          "store_forward": 0,
+          "both_launch": 371,
+          "distinct_operands": 371,
+          "both_useful": 355
+        },
+        "rejected": {
+          "two_memory": 189,
+          "raw": 319,
+          "first_control_or_illegal": 99,
+          "older_pending": 72,
+          "end": 1
+        }
+      },
+      "accumulate": {
+        "cycles": 523,
+        "retired": 1032,
+        "useful": 1032,
+        "faults": 0,
+        "requests": 1,
+        "stalls": 2,
+        "redirects": 0,
+        "ipc": 1.973231,
+        "useful_ipc": 1.973231,
+        "peak": 6,
+        "mean": 5.919694,
+        "useful_peak": 6,
+        "useful_mean": 5.919694,
+        "launches": 1032,
+        "paired_issues": 516,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 516,
+          "distinct_operands": 516,
+          "both_useful": 516
+        },
+        "rejected": {},
+        "checksum": "00001200"
+      },
+      "pairs": {
+        "cycles": 41,
+        "retired": 36,
+        "useful": 29,
+        "faults": 6,
+        "requests": 8,
+        "stalls": 7,
+        "redirects": 2,
+        "ipc": 0.878049,
+        "useful_ipc": 0.707317,
+        "peak": 6,
+        "mean": 2.634146,
+        "useful_peak": 6,
+        "useful_mean": 2.121951,
+        "launches": 26,
+        "paired_issues": 11,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 1,
+          "war": 2,
+          "store_forward": 2,
+          "both_launch": 9,
+          "distinct_operands": 9,
+          "both_useful": 8
+        },
+        "rejected": {
+          "two_memory": 1,
+          "raw": 3,
+          "first_control_or_illegal": 8,
+          "second_control_or_illegal": 2
+        }
+      },
+      "branches": {
+        "cycles": 16,
+        "retired": 9,
+        "useful": 8,
+        "faults": 1,
+        "requests": 3,
+        "stalls": 2,
+        "redirects": 2,
+        "ipc": 0.5625,
+        "useful_ipc": 0.5,
+        "peak": 4,
+        "mean": 1.6875,
+        "useful_peak": 3,
+        "useful_mean": 1.5,
+        "launches": 5,
+        "paired_issues": 4,
+        "paired": {
+          "branches": 3,
+          "taken": 1,
+          "waw": 0,
+          "war": 0,
+          "store_forward": 1,
+          "both_launch": 1,
+          "distinct_operands": 1,
+          "both_useful": 1
+        },
+        "rejected": {
+          "first_control_or_illegal": 1
+        }
+      },
+      "waw": {
+        "cycles": 709,
+        "retired": 896,
+        "useful": 704,
+        "faults": 128,
+        "requests": 192,
+        "stalls": 256,
+        "redirects": 0,
+        "ipc": 1.263752,
+        "useful_ipc": 0.992948,
+        "peak": 6,
+        "mean": 3.791255,
+        "useful_peak": 6,
+        "useful_mean": 2.978843,
+        "launches": 768,
+        "paired_issues": 448,
+        "paired": {
+          "branches": 0,
+          "taken": 0,
+          "waw": 192,
+          "war": 0,
+          "store_forward": 64,
+          "both_launch": 320,
+          "distinct_operands": 320,
+          "both_useful": 192
+        },
+        "rejected": {},
+        "checksum": "00000063"
+      }
+    }
+  }
+}

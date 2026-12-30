@@ -1,0 +1,18 @@
+Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)
+1d8e5f2181b6cce505861430cb441cf3e134faf2aa54a4566a5f3a54f8bd7c9f surfing/dual/rv32_surf_dual.sv
+9842a212fa4b5d625bcba712adfbf2afc764d7a88821e02a810d55540716d8c0 surfing/control_burst/pair.sv
+b1886059029b57c98ef32110dcb0de582e7903dc794779d80acbbaa3f80e0302 formal/dual/isa.svh
+3364f110d241d806b373355cf20b1bc3295ab5d385649a80b5f4c4f348e06e5a formal/dual/monitor.sv
+e2f0e45dd7decc45c8da31e6756d8befe7077c15c94fc0dea9cad84746360f30 formal/dual/prove.py
+PASS DUAL=1 16 proofs
+PASS DUAL=0 16 proofs
+PASS DUAL=1 detected priority
+PASS DUAL=1 detected pair-raw
+PASS DUAL=1 detected poison
+PASS DUAL=1 detected capture
+PASS DUAL=1 detected store-partner
+PASS DUAL=1 detected store-wb
+PASS DUAL=1 detected waw
+PASS DUAL=1 detected escaped-store
+PASS DUAL=1 detected branch-fault
+PASS DUAL=1 detected lost-retirement
