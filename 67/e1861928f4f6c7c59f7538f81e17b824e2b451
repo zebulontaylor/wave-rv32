@@ -1,0 +1,101 @@
+README.md
+  s_f49d97ace27348::t_044c4b3d91b839 1-10
+  s_f49d97ace27348::t_7587d3b005b1a0 12-36,41,53,56-62,144-149,151-156,162-175
+  s_f49d97ace27348::t_f2ba27c8711406 91-92
+  s_9d039c2200d6b0::t_870566e38b296c 11,63-68,74-79,82,93,107-112,176-195
+surfing/dual/README.md
+  s_f49d97ace27348::t_34c46bc84c772c 16-20,34,59-62,95-98,136-137,146-148
+  s_f49d97ace27348::t_2ff2599763c69e 1-15,21-33,35-58,63-94,99-135,138-145
+surfing/dual/scoreboard/README.md
+  s_f49d97ace27348::t_213447e8b8f679 1-103
+surfing/dual/timing/README.md
+  s_f49d97ace27348::t_9f57ea9684fc41 1-193
+formal/dual/README.md
+  s_f49d97ace27348::t_7c3cfcbd7dd056 1-164
+formal/dual/compact.txt
+  s_f49d97ace27348::t_b5e9340d814470 1-18
+formal/dual/evidence.txt
+  s_f49d97ace27348::t_49cecfd65c24c6 1-18
+formal/dual/isa.svh
+  s_f49d97ace27348::t_e79e3475f766e0 1-125
+formal/dual/monitor.sv
+  s_f49d97ace27348::t_6619e7035c624e 1-303
+formal/dual/owners.svh
+  s_f49d97ace27348::t_b308fbec29345c 1-49
+formal/dual/prove.py
+  s_f49d97ace27348::t_fed2e606c00883 1-252
+formal/dual/scoreboard.txt
+  s_f49d97ace27348::t_eccb4ad393aab3 1-16
+surfing/dual/bench/README.md
+  s_f49d97ace27348::t_e10bb965951456 1-167
+surfing/dual/bench/report.py
+  s_f49d97ace27348::t_bd508a070c585b 1-224
+surfing/dual/bench/results.json
+  s_f49d97ace27348::t_267b29e4e42afd 1-3156
+surfing/dual/bench/run.py
+  s_f49d97ace27348::t_41e229878a469e 1-411
+surfing/dual/bench/rv32_dual_tb.sv
+  s_f49d97ace27348::t_1924be3510901b 1-253
+surfing/dual/bench/test_trace.py
+  s_f49d97ace27348::t_b91e19015f6a45 1-59
+surfing/dual/rv32_surf_dual.sv
+  s_f49d97ace27348::t_d2204af08fc84f 1-420
+surfing/dual/scoreboard/alternatives.py
+  s_f49d97ace27348::t_c84ba2e51647fc 1-60
+surfing/dual/scoreboard/generate.py
+  s_f49d97ace27348::t_cb6c61d8d5ec8d 1-62
+surfing/dual/scoreboard/owners.svh
+  s_f49d97ace27348::t_951e1fadc2906d 1-23
+surfing/dual/scoreboard/rv32_surf_busy.sv
+  s_f49d97ace27348::t_6b4dbda50c7925 1-434
+surfing/dual/scoreboard/rv32_surf_raw.sv
+  s_f49d97ace27348::t_65dbe11b4169be 1-421
+surfing/dual/scoreboard/rv32_surf_scoreboard.sv
+  s_f49d97ace27348::t_38494dfd3f0f52 1-439
+surfing/dual/scoreboard/test_generators.py
+  s_f49d97ace27348::t_7f73d37a71c486 1-91
+surfing/dual/scoreboard/waiting.svh
+  s_f49d97ace27348::t_dda2806af0869c 1-16
+surfing/dual/timing/before.json
+  s_f49d97ace27348::t_ed4eed5f7a1cbb 1-80
+surfing/dual/timing/compare.py
+  s_f49d97ace27348::t_bb4bba5140e4d0 1-463
+surfing/dual/timing/critical.rpt
+  s_f49d97ace27348::t_088ad6de3b6b89 1-78
+surfing/dual/timing/fixed.sv
+  s_f49d97ace27348::t_584a2a2f43eb77 1-14
+surfing/dual/timing/owner.rpt
+  s_f49d97ace27348::t_960259c30d3e49 1-75
+surfing/dual/timing/paths.tcl
+  s_f49d97ace27348::t_0a5402707aae6a 1-105
+surfing/dual/timing/proof.sv
+  s_f49d97ace27348::t_315d7b84993737 1-16
+surfing/dual/timing/results.json
+  s_f49d97ace27348::t_caf8d1e43f36d2 1-2184
+surfing/dual/timing/scoreboards.json
+  s_f49d97ace27348::t_e59c94f3d28c17 1-4493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67e1861928f4f6c7c59f7538f81e17b824e2b451",
+  "prompts": {},
+  "sessions": {
+    "s_9d039c2200d6b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c73c-ddfa-71d1-b85b-fd5bc309fe3b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    },
+    "s_f49d97ace27348": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2be1f-4247-73f0-a549-570ebc551191",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
